@@ -107559,8 +107559,8 @@
       <tuv lang="en">
         <seg>Fixed #SuspendExempt in an imported file to not affect Hotkey().</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172207Z" creationid="Ragnar-F" creationdate="20261206T172207Z">
-        <seg>Behoben: #SuspendExempt in einer importierten Datei hat nun keinen Einfluss mehr auf Hotkey().</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T175457Z" creationid="Ragnar-F" creationdate="20261206T172207Z">
+        <seg>Behoben: Ein in einer importierten Datei befindliches #SuspendExempt hat nun keinen Einfluss mehr auf Hotkey().</seg>
       </tuv>
     </tu>
     <tu>
