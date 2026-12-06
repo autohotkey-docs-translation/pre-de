@@ -7614,6 +7614,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>(Broken by v2.1-alpha.31)</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T170754Z" creationid="Ragnar-F" creationdate="20261206T170754Z">
+        <seg>(fehlerhaft seit v2.1-alpha.31)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>(Broken by v2.1-alpha.39)</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T171507Z" creationid="Ragnar-F" creationdate="20261206T171507Z">
+        <seg>(fehlerhaft seit v2.1-alpha.39)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>(Class objects are used in place of constructor functions.)</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20190820T102049Z" creationid="Ragnar-F" creationdate="20190820T102049Z">
@@ -11894,6 +11910,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>2.0.32 - November 21, 2026</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T082441Z" creationid="Ragnar-F" creationdate="20261121T082441Z">
+        <seg>2.0.32 - 21. November 2026</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>2.0.33 - November 28, 2026</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T105116Z" creationid="Ragnar-F" creationdate="20261129T105116Z">
+        <seg>2.0.33 - 28. November 2026</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>2.0.4 - July 3, 2023</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230709T071625Z" creationid="Ragnar-F" creationdate="20230709T071625Z">
@@ -12198,10 +12230,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>2.1-alpha.39 - November 14, 2026</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172221Z" creationid="Ragnar-F" creationdate="20261206T172221Z">
+        <seg>2.1-alpha.39 - 14. November 2026</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>2.1-alpha.4 - September 4, 2023</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260912T161441Z" creationid="Ragnar-F" creationdate="20260912T161441Z">
         <seg>2.1-alpha.4 - 4. September 2023</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>2.1-alpha.40 - December 6, 2026</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T162325Z" creationid="Ragnar-F" creationdate="20261206T162325Z">
+        <seg>2.1-alpha.40 - 6. Dezember 2026</seg>
       </tuv>
     </tu>
     <tu>
@@ -24528,8 +24576,9 @@
       <tuv lang="en">
         <seg>; This example also demonstrates one way to implement case conformity in a script.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20230907T201411Z" creationid="Ragnar-F" creationdate="20180410T184749Z">
-        <seg>; Zeigt auch die Implementierung von Groß-/Kleinschreibung-Anpassung.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261204T100455Z" creationid="Ragnar-F" creationdate="20180410T184749Z">
+        <seg>; Dieses Beispiel zeigt auch eine Möglichkeit, wie man die Groß-/Kleinschreibung
+; der Textausgabe an die der geschriebenen Abkürzung anpasst.</seg>
       </tuv>
     </tu>
     <tu>
@@ -27860,8 +27909,8 @@
       <tuv lang="en">
         <seg>; hs will hold the name of the hotstring which triggered the function.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20200613T090252Z" creationid="Ragnar-F" creationdate="20200613T090252Z">
-        <seg>; hs wird den Namen des Hotstrings enthalten, der die Funktion ausgelöst hat.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261204T110642Z" creationid="Ragnar-F" creationdate="20200613T090252Z">
+        <seg>; hs enthält den aktuell ausgelösten Hotstring.</seg>
       </tuv>
     </tu>
     <tu>
@@ -35008,6 +35057,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210725T072654Z" creationid="Ragnar-F" creationdate="20210725T072654Z">
         <seg>&lt;a0&gt;A_InitialWorkingDir&lt;/a0&gt; (siehe &lt;a1&gt;Standardeinstellungen&lt;/a1&gt; weiter unten)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;A_IsAdmin&lt;/a0&gt; now checks token elevation directly instead of opening the service control manager (a roundabout approach compatible with OS versions which are no longer supported).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T122615Z" creationid="Ragnar-F" creationdate="20261129T122615Z">
+        <seg>&lt;a0&gt;A_IsAdmin&lt;/a0&gt; prüft nun direkt die Rechteerhöhung von Tokens, anstatt den Dienststeuerungsmanager zu öffnen (eine Behelfslösung für nicht mehr unterstützte OS-Versionen).</seg>
       </tuv>
     </tu>
     <tu>
@@ -44936,6 +44993,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231103T081321Z" creationid="Ragnar-F" creationdate="20180816T104805Z">
         <seg>&lt;a3&gt;ProcessExist&lt;/a3&gt; kann ebenfalls verwendet werden, um eine PID zu ermitteln.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a3&gt;ProcessGetName&lt;/a3&gt; and &lt;a4&gt;ProcessGetPath&lt;/a4&gt; also rely on these functions to resolve a name to a process ID.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T101917Z" creationid="Ragnar-F" creationdate="20261130T101917Z">
+        <seg>&lt;a3&gt;ProcessGetName&lt;/a3&gt; und &lt;a4&gt;ProcessGetPath&lt;/a4&gt; nutzen diese Funktionen ebenfalls, um einen Namen in eine Prozess-ID aufzulösen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -57828,6 +57893,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;s0&gt;Code:&lt;/s0&gt; Code can be decompiled and analyzed by an automated process, or fed through machine learning models.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T071741Z" creationid="Ragnar-F" creationdate="20261130T070643Z">
+        <seg>&lt;s0&gt;Code:&lt;/s0&gt; Code kann automatisiert dekompiliert und analysiert oder an Machine-Learning-Modelle übergeben werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;s0&gt;Col:&lt;/s0&gt; Specify the word &lt;e1&gt;Col&lt;/e1&gt; followed immediately by the column number at which to begin applying the parameters &lt;e2&gt;Col1&lt;/e2&gt; and beyond.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230621T201234Z" creationid="Ragnar-F" creationdate="20230621T201234Z">
@@ -59278,8 +59351,8 @@
       <tuv lang="en">
         <seg>&lt;s0&gt;Hotkeys:&lt;/s0&gt; If a hotkey is implemented using the keyboard hook or mouse hook, the final keypress may be invisible to the active window and the system.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20230712T072208Z" creationid="Ragnar-F" creationdate="20171225T110055Z">
-        <seg>&lt;s0&gt;Hotkeys:&lt;/s0&gt; Wenn ein Hotkey via Tastatur- oder Maus-Hook implementiert ist, kann es vorkommen, dass der finale Tastendruck nicht vom aktiven Fenster und System gesehen wird.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261204T102759Z" creationid="Ragnar-F" creationdate="20171225T110055Z">
+        <seg>&lt;s0&gt;Hotkeys:&lt;/s0&gt; Wenn ein Hotkey den Tastatur- oder Maus-Hook nutzt, kann es vorkommen, dass das aktive Fenster und das System den finalen Tastendruck nicht sehen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -59456,6 +59529,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20211017T072634Z" creationid="Ragnar-F" creationdate="20211017T072634Z">
         <seg>&lt;s0&gt;ImageSearch&lt;/s0&gt; &amp;AusgabeVarX, &amp;AusgabeVarY, X1, Y1, X2, Y2, BildDatei</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s0&gt;Imports:&lt;/s0&gt; The function import table is a list of functions which the program imports from system components or other DLL files.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T214209Z" creationid="Ragnar-F" creationdate="20261129T214209Z">
+        <seg>&lt;s0&gt;Importe:&lt;/s0&gt; Die Funktionsimporttabelle ist eine Liste von Funktionen, die das Programm aus Systemkomponenten oder anderen DLL-Dateien importiert.</seg>
       </tuv>
     </tu>
     <tu>
@@ -60164,6 +60245,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;s0&gt;Match.N:&lt;/s0&gt; Shorthand for &lt;s1&gt;Match["N"]&lt;/s1&gt;, where &lt;e2&gt;N&lt;/e2&gt; is any unquoted name or number which does not conflict with a defined property (such as any of those listed above).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T143612Z" creationid="Ragnar-F" creationdate="20261129T143612Z">
+        <seg>&lt;s0&gt;Match.N:&lt;/s0&gt; Kurzform für &lt;s1&gt;Match["N"]&lt;/s1&gt;, wobei &lt;e2&gt;N&lt;/e2&gt; ein beliebiger anführungszeichenloser Name oder eine beliebige Zahl ist, der/die nicht in Konflikt mit einer definierten (z.B. oben aufgelisteten) Eigenschaft steht.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;s0&gt;Match.Name[N]&lt;/s0&gt; or &lt;s1&gt;Match.Name(N)&lt;/s1&gt;:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210419T123159Z" creationid="Ragnar-F" creationdate="20210419T123152Z">
@@ -60352,6 +60441,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20170807T140522Z" creationid="Ragnar-F" creationdate="20160802T172625Z">
         <seg>&lt;s0&gt;Modifikatoren:&lt;/s0&gt; Im Gegensatz zu normalen Hotkeys verhalten sich benutzerdefinierte Kombinationen so, als hätten sie standardmäßig den &lt;a1&gt;Platzhalter-Modifikator (*)&lt;/a1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s0&gt;More:&lt;/s0&gt; If the payload or code within the file can't be fully analyzed, it stands to reason that the file must be treated with caution.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T073034Z" creationid="Ragnar-F" creationdate="20261130T073017Z">
+        <seg>&lt;s0&gt;Mehr:&lt;/s0&gt; Wenn der Payload oder Code innerhalb der Datei nicht vollständig analysiert werden kann, liegt es nahe, die Datei mit Vorsicht zu behandeln.</seg>
       </tuv>
     </tu>
     <tu>
@@ -61480,6 +61577,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260918T124809Z" creationid="Ragnar-F" creationdate="20260918T124809Z">
         <seg>&lt;s0&gt;Hinweis:&lt;/s0&gt; Fensterklassen sind grundsätzlich nicht Groß-/Kleinschreibung-sensitiv.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s0&gt;Note:&lt;/s0&gt; Windows 7, 8 and 8.1 systems require specific updates or an additional installation.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T113558Z" creationid="Ragnar-F" creationdate="20261129T113558Z">
+        <seg>&lt;s0&gt;Hinweis:&lt;/s0&gt; Windows 7, 8 und 8.1 erfordern bestimmte Updates oder eine zusätzliche Installation.</seg>
       </tuv>
     </tu>
     <tu>
@@ -63120,6 +63225,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231201T094425Z" creationid="Ragnar-F" creationdate="20230623T152022Z">
         <seg>&lt;s0&gt;Werte in Variablen speichern:&lt;/s0&gt; Um eine Zeichenkette oder Zahl in eine Variable zu speichern, verwenden Sie den &lt;a1&gt;Doppelpunkt-Gleich-Operator (:=)&lt;/a1&gt;, gefolgt von einer Zahl, einer in Anführungszeichen gesetzten Zeichenkette oder einem &lt;a2&gt;Ausdruck&lt;/a2&gt; beliebigen Typs.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s0&gt;Strings:&lt;/s0&gt; Functions can be resolved at runtime, so analyzers also look for function names within the content of the file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T080817Z" creationid="Ragnar-F" creationdate="20261129T214613Z">
+        <seg>&lt;s0&gt;Zeichenketten:&lt;/s0&gt; Da Funktionen zur Laufzeit aufgelöst werden können, durchsuchen Analyzers (Prüfprogramme) auch den Inhalt der Datei nach Funktionsnamen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -66984,6 +67097,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230919T101521Z" creationid="Ragnar-F" creationdate="20210223T141048Z">
         <seg>Der Prototyp einer Klasse basiert normalerweise auf dem Prototyp ihrer Basisklasse, folglich ist &lt;c0&gt;ClassObj.Prototype.base == ClassObj.base.Prototype&lt;/c0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A cleaner method can be used since AutoHotkey dropped support for Windows XP and earlier.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T152445Z" creationid="Ragnar-F" creationdate="20261201T152445Z">
+        <seg>Inzwischen kann eine elegantere Methode verwendet werden, da AutoHotkey die Unterstützung für Windows XP und niedriger eingestellt hat.</seg>
       </tuv>
     </tu>
     <tu>
@@ -73092,6 +73213,46 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Adversaries may employ various means to detect and avoid debuggers.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T143236Z" creationid="Ragnar-F" creationdate="20261201T143236Z">
+        <seg>Angreifer können verschiedene Methoden nutzen, um Debugger zu erkennen und zu umgehen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Adversaries may interact with the Windows Registry as part of a variety of other techniques to aid in defense evasion, persistence, and execution.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T104609Z" creationid="Ragnar-F" creationdate="20261130T104609Z">
+        <seg>Angreifer können die Windows-Registry nutzen, um andere Techniken bezüglich Umgehung von Abwehrmaßnahmen, Persistenz und Ausführung zu unterstützen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Adversaries may leverage &lt;e0&gt;cmd&lt;/e0&gt; to execute various commands and payloads.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T102632Z" creationid="Ragnar-F" creationdate="20261130T102632Z">
+        <seg>Angreifer können &lt;e0&gt;cmd&lt;/e0&gt; ausnutzen, um verschiedene Befehle und Payloads auszuführen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Adversaries may modify access tokens to operate under a different user or system security context to perform actions and bypass access controls.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T112641Z" creationid="Ragnar-F" creationdate="20261130T112618Z">
+        <seg>Angreifer können Zugriffstoken verändern, um als anderer Benutzer oder unter einem anderen Sicherheitskontext Aktionen durchzuführen und Zugriffskontrollen zu umgehen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Adversaries may modify file time attributes to hide new files or changes to existing files.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T103056Z" creationid="Ragnar-F" creationdate="20261130T103056Z">
+        <seg>Angreifer können die Zeitstempel von Dateien ändern, um neue Dateien oder Änderungen an bestehenden Dateien zu verschleiern.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>African</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20171118T112214Z" creationid="Ragnar-F" creationdate="20171118T112214Z">
@@ -75190,8 +75351,8 @@
       <tuv lang="en">
         <seg>Although it is certainly possible that the file has been infected, most often these alerts are &lt;e0&gt;false positives&lt;/e0&gt;, meaning that the antivirus program is mistaken.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20230626T084149Z" creationid="Ragnar-F" creationdate="20160117T195523Z">
-        <seg>Es kann zwar nie ganz ausgeschlossen werden, dass die Datei infiziert ist, aber in den meisten Fällen handelt es sich bei solchen Warnungen um &lt;e0&gt;False-Positives&lt;/e0&gt; (Falschmeldungen), d.h. das Antivirenprogramm irrt sich.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T093909Z" creationid="Ragnar-F" creationdate="20160117T195523Z">
+        <seg>Es kann zwar nie ganz ausgeschlossen werden, dass die Datei infiziert ist, aber in den meisten Fällen handelt es sich bei solchen Warnungen um &lt;e0&gt;False Positives&lt;/e0&gt; (Falschmeldungen), d.h. das Antivirenprogramm irrt sich.</seg>
       </tuv>
     </tu>
     <tu>
@@ -77052,6 +77213,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>An indicator might be only a reason for an analyst to take a closer look at the file, but if it is of concern to security analysts, it could potentially contribute to heuristics or machine learning based detection.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T145521Z" creationid="Ragnar-F" creationdate="20261201T145521Z">
+        <seg>Manche Indikatoren geben einem Analysten lediglich Anlass, die Datei genauer unter die Lupe zu nehmen – doch wenn Sicherheitsanalysten einen Indikator als bedenklich einstufen, könnte er durchaus in heuristische oder Machine-Learning-basierte Erkennungsverfahren einfließen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>An indirect reference to the variable.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210419T121240Z" creationid="Ragnar-F" creationdate="20210419T121240Z">
@@ -77444,6 +77613,30 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Analyzers and sandboxes have several different ways to report that the file is packed, either generally or specifically with UPX.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T084234Z" creationid="Ragnar-F" creationdate="20261130T084234Z">
+        <seg>Analyzers und Sandboxes melden gepackte Dateien auf unterschiedliche Weise – entweder nur allgemein oder konkret mit dem Hinweis auf UPX.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Analyzers flag payloads which are executable or are suspected to be compressed, encrypted or obfuscated.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T080831Z" creationid="Ragnar-F" creationdate="20261130T073811Z">
+        <seg>Analyzers stufen Payloads als verdächtig ein, die ausführbar sind oder mutmaßlich komprimiert, verschlüsselt oder verschleiert wurden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Analyzers flag the presence of LoadLibrary and GetProcAddress.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T091548Z" creationid="Ragnar-F" creationdate="20261130T091548Z">
+        <seg>Analyzers stufen die Existenz von LoadLibrary und GetProcAddress als verdächtig ein.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>And for compiled scripts, the format is:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230821T135230Z" creationid="Ragnar-F" creationdate="20140312T124353Z">
@@ -77622,8 +77815,8 @@
       <tuv lang="en">
         <seg>Antivirus False Positives</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20221223T103529Z" creationid="Ragnar-F" creationdate="20221219T141806Z">
-        <seg>Antiviren-Falschmeldungen</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T092728Z" creationid="Ragnar-F" creationdate="20221219T141806Z">
+        <seg>Antivirus False Positives</seg>
       </tuv>
     </tu>
     <tu>
@@ -79668,6 +79861,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>As the process of compiling a script requires modifying the base executable file, the signature must be stripped from the file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T154623Z" creationid="Ragnar-F" creationdate="20261201T154623Z">
+        <seg>Da beim Kompilieren eines Skripts die Basis-EXE-Datei verändert werden muss, muss die Signatur aus der Datei entfernt werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>As the target of a direct, non-dynamic assignment such as &lt;c0&gt;MyVar := ""&lt;/c0&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230912T053140Z" creationid="Ragnar-F" creationdate="20200726T143732Z">
@@ -80044,6 +80245,30 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Associated with &lt;a0&gt;A_Clipboard&lt;/a0&gt;, &lt;a1&gt;ClipboardAll&lt;/a1&gt; and &lt;a2&gt;OnClipboardChange&lt;/a2&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T105539Z" creationid="Ragnar-F" creationdate="20261130T105523Z">
+        <seg>Im Zusammenhang mit &lt;a0&gt;A_Clipboard&lt;/a0&gt;, &lt;a1&gt;ClipboardAll&lt;/a1&gt; und &lt;a2&gt;OnClipboardChange&lt;/a2&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Associated with &lt;a0&gt;Download&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T103244Z" creationid="Ragnar-F" creationdate="20261130T103244Z">
+        <seg>Im Zusammenhang mit &lt;a0&gt;Download&lt;/a0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Associated with &lt;a0&gt;RegWrite&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T104618Z" creationid="Ragnar-F" creationdate="20261130T104618Z">
+        <seg>Im Zusammenhang mit &lt;a0&gt;RegWrite&lt;/a0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Assume there is a source line followed by two compiler directives as follows:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230825T083824Z" creationid="Ragnar-F" creationdate="20200622T075325Z">
@@ -80348,6 +80573,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Authors of compiled scripts have the option of signing compiled scripts using their own code signing certificate.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T154847Z" creationid="Ragnar-F" creationdate="20261201T154847Z">
+        <seg>Autoren haben die Möglichkeit, ihre kompilierten Skripte mit einem eigenen Zertifikat zu signieren.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Auto-Callout</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140311T002837Z" creationid="Ragnar-F" creationdate="20140311T002837Z">
@@ -80556,6 +80789,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>AutoHotkey executable files depend on a number of C runtime functions which were originally statically linked into each file to avoid the need to install an additional Visual C++ runtime.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T111244Z" creationid="Ragnar-F" creationdate="20261129T111244Z">
+        <seg>Die EXE-Dateien von AutoHotkey sind auf eine Reihe von C-Laufzeitfunktionen angewiesen, die ursprünglich fest in jede Datei verlinkt wurden, um die Installation einer zusätzlichen Visual C++-Laufzeit zu vermeiden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>AutoHotkey has only one &lt;e0&gt;ternary&lt;/e0&gt; operator, which takes the form &lt;a1&gt;&lt;c2&gt;condition ? valueIfTrue : valueIfFalse&lt;/c2&gt;&lt;/a1&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230327T171822Z" creationid="Ragnar-F" creationdate="20171228T113115Z">
@@ -80588,6 +80829,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>AutoHotkey installs a keyboard hook for &lt;a0&gt;various purposes&lt;/a0&gt;, when needed by the script.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T095804Z" creationid="Ragnar-F" creationdate="20261130T095804Z">
+        <seg>AutoHotkey installiert einen Tastatur-Hook für &lt;a0&gt;verschiedene Zwecke&lt;/a0&gt;, sofern vom Skript benötigt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>AutoHotkey is not intended to be used by directly launching the program file, except when using a &lt;a0&gt;portable copy&lt;/a0&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230902T090500Z" creationid="Ragnar-F" creationdate="20230902T090500Z">
@@ -80612,10 +80861,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>AutoHotkey might trigger this type of detection because of the nature and breadth of functionality included within each executable file, for potential use by scripts.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T143220Z" creationid="Ragnar-F" creationdate="20261129T141323Z">
+        <seg>Es kann passieren, dass AutoHotkey diese Art der Erkennung auslöst, weil jede EXE-Datei von Natur aus eine Vielzahl an Funktionen enthält, die ein Skript potenziell nutzt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>AutoHotkey no longer overrides the system &lt;c0&gt;ForegroundLockTimeout&lt;/c0&gt; setting at startup.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231130T122116Z" creationid="Ragnar-F" creationdate="20210706T115529Z">
         <seg>AutoHotkey überschreibt bei der Startphase nicht mehr die Systemeinstellung &lt;c0&gt;ForegroundLockTimeout&lt;/c0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>AutoHotkey now links to the Universal CRT instead, which is pre-installed and updated as a system component on Windows 10 and later.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T113542Z" creationid="Ragnar-F" creationdate="20261129T111843Z">
+        <seg>AutoHotkey verlinkt nun stattdessen auf die Universal CRT, die in Windows 10 und höher als Systemkomponente vorinstalliert ist und aktualisiert wird.</seg>
       </tuv>
     </tu>
     <tu>
@@ -80632,6 +80897,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231117T131404Z" creationid="Ragnar-F" creationdate="20191009T121021Z">
         <seg>AutoHotkey entfernt in den meisten Fällen die zweite Art der Limitierung, damit das Skript die erste Art der Limitierung umgehen kann.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>AutoHotkey resolves APIs at runtime, such as for &lt;a0&gt;DllCall&lt;/a0&gt; or when calling certain functions which can't be directly imported for whatever reason.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T085854Z" creationid="Ragnar-F" creationdate="20261130T085854Z">
+        <seg>AutoHotkey löst APIs zur Laufzeit auf, z.B. für &lt;a0&gt;DllCall&lt;/a0&gt; oder beim Aufruf bestimmter Funktionen, die aus irgendeinem Grund nicht direkt importiert werden können.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>AutoHotkey setup's uninstall routine uses ComSpec to self-delete.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T102837Z" creationid="Ragnar-F" creationdate="20261130T102837Z">
+        <seg>Die Deinstallationsroutine des AutoHotkey-Setups nutzt ComSpec, um sich selbst zu löschen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -80776,6 +81057,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230725T100922Z" creationid="Ragnar-F" creationdate="20180814T120405Z">
         <seg>AutoHotkey wäre nicht das, was es heute ist, ohne die Hilfe anderer.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>AutoHotkey's code contains timing checks via repeated tick count, such as to perform period message checks during execution of a script, or to stop waiting when a timeout has elapsed.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T114202Z" creationid="Ragnar-F" creationdate="20261130T114202Z">
+        <seg>Im Code von AutoHotkey gibt es Zeitprüfungen mittels wiederholter Abfrage des Tick-Counts, z.B. um regelmäßige Meldungsüberprüfungen während der Ausführung eines Skripts durchzuführen oder um ein Warten bei einer Zeitüberschreitung zu beenden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>AutoHotkey's executable files are occasionally flagged as malware, usually with vague labels such as "Trojan.Heur!" or "Malicious.high.ml.score", and sometimes more specific (but incorrect) labels such as "Trojan:Win32/Wacatac.H!ml".</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T185105Z" creationid="Ragnar-F" creationdate="20261129T185105Z">
+        <seg>Gelegentlich werden die EXE-Dateien von AutoHotkey als Malware (Schadprogramm) eingestuft, meist mit vagen Begriffen wie "Trojan.Heur!" oder "Malicious.high.ml.score" und manchmal auch mit spezifischeren (aber falschen) Begriffen wie "Trojan:Win32/Wacatac.H!ml".</seg>
       </tuv>
     </tu>
     <tu>
@@ -80976,6 +81273,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20191018T215923Z" creationid="Ragnar-F" creationdate="20180814T114155Z">
         <seg>Videospielaktionen auf dem Bildschirm automatisieren</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Automated analysis of a file cannot judge the intent of a program, only score risk based on various factors.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T203502Z" creationid="Ragnar-F" creationdate="20261129T203502Z">
+        <seg>Eine automatisierte Analyse einer Datei kann keinesfalls die Absicht eines Programms feststellen, sondern lediglich eine Risikobewertung anhand verschiedener Faktoren vornehmen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -85276,6 +85581,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>C Runtime Library</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T185753Z" creationid="Ragnar-F" creationdate="20261129T185753Z">
+        <seg>C-Laufzeitbibliothek</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>C0C0C0</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20160429T191740Z" creationid="Ragnar-F" creationdate="20160429T191740Z">
@@ -87700,6 +88013,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Changed error dialogs to show a function name when its opening brace is visible.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T162912Z" creationid="Ragnar-F" creationdate="20261206T162912Z">
+        <seg>Geändert: Fehlerdialogfenster zeigen nun einen Funktionsnamen an, wenn dessen geschweifte Startklammer sichtbar ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Changed error dialogs to use msftedit.dll instead of riched20.dll to fix the following issues:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260322T072151Z" creationid="Ragnar-F" creationdate="20260322T072151Z">
@@ -87728,6 +88049,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230902T092718Z" creationid="Ragnar-F" creationdate="20230902T092718Z">
         <seg>Geändert: Window Spy verwendet nun die Schriftart Segoe UI mit der Schriftgröße 9, in Übereinstimmung mit Dash.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Changed function definitions to be separated from the outer line list.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172440Z" creationid="Ragnar-F" creationdate="20261206T172440Z">
+        <seg>Geändert: Funktionsdefinitionen werden nun von der äußeren Zeilenliste separiert.</seg>
       </tuv>
     </tu>
     <tu>
@@ -90044,6 +90373,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Code Signing</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T115838Z" creationid="Ragnar-F" creationdate="20261130T115838Z">
+        <seg>Code Signing</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Code blocks</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230822T142249Z" creationid="Ragnar-F" creationdate="20150120T140826Z">
@@ -90072,6 +90409,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210704T091525Z" creationid="Ragnar-F" creationdate="20210704T091525Z">
         <seg>Code für v1.0, der diese Zeichen in einem Variablennamen verwendet, würde in v1.1 anders interpretiert und daher möglicherweise nicht als Fehler erkannt werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Code signing does not stop false positives, but the lack of a signature is almost always shown as a risk indicator.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T092909Z" creationid="Ragnar-F" creationdate="20261201T153737Z">
+        <seg>Codesignierung allein schützt nicht vor False Positives. Dennoch sollte man nicht darauf verzichten. Eine fehlende Signatur gilt fast immer als Risikoindikator.</seg>
       </tuv>
     </tu>
     <tu>
@@ -91388,10 +91733,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Compressed payloads are standard fare for EXE-based installers such as AutoHotkey setup.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T092328Z" creationid="Ragnar-F" creationdate="20261130T092328Z">
+        <seg>Komprimierte Payloads sind bei EXE-basierten Installern wie dem AutoHotkey-Setup gang und gäbe.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Compressing Compiled Scripts</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20220823T112224Z" creationid="Ragnar-F" creationdate="20160430T011533Z">
         <seg>Kompilierte Skripte komprimieren</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Compression</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093910Z" creationid="Ragnar-F" creationdate="20261130T091955Z">
+        <seg>Compression</seg>
       </tuv>
     </tu>
     <tu>
@@ -95452,6 +95813,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Current AutoHotkey releases are not signed but we are working on setting up code signing.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T154048Z" creationid="Ragnar-F" creationdate="20261201T154048Z">
+        <seg>Die aktuellen AutoHotkey-Releases sind nicht signiert, aber wir arbeiten bereits an einer Lösung.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Current day of the week's abbreviation in the current user's language, e.g. Sun</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230430T073306Z" creationid="Ragnar-F" creationdate="20180211T110508Z">
@@ -97968,6 +98337,30 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180412T155608Z" creationid="Ragnar-F" creationdate="20180412T155608Z">
         <seg>DetectHiddenWindows true</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Detection Methods</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T201420Z" creationid="Ragnar-F" creationdate="20261129T201335Z">
+        <seg>Erkennungsmethoden</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Detection based on a database of signatures only works if the signature of a file is already in the database.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T201408Z" creationid="Ragnar-F" creationdate="20261129T201408Z">
+        <seg>Eine Erkennung auf Basis einer Signaturdatenbank ist nur möglich, wenn die Signatur einer Datei bereits in der Datenbank hinterlegt ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Detection based on a database of signatures only works if the signature of the file is already in the database.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T133529Z" creationid="Ragnar-F" creationdate="20261129T133529Z">
+        <seg>Eine Erkennung auf Basis einer Signaturdatenbank ist nur möglich, wenn die Signatur der Datei bereits in der Datenbank hinterlegt ist.</seg>
       </tuv>
     </tu>
     <tu>
@@ -100764,6 +101157,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Dynamic API Resolution</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093914Z" creationid="Ragnar-F" creationdate="20261130T085718Z">
+        <seg>Dynamic API Resolution</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Dynamic Hotkeys.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20190930T121135Z" creationid="Ragnar-F" creationdate="20190930T121135Z">
@@ -101648,6 +102049,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20240327T215700Z" creationid="Ragnar-F" creationdate="20240327T215700Z">
         <seg>Jede verschachtelte Klassendefinition erzeugt eine dynamische Eigenschaft mit &lt;e0&gt;Get&lt;/e0&gt;- und &lt;e1&gt;Call&lt;/e1&gt;-Akzessorfunktionen anstelle einer einfachen Werteigenschaft.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Each new release or compiled script may have its own unique signature, making it less likely to match a signature already verified as safe, and more likely that it will be subject to error-prone heuristics or machine learning.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T072057Z" creationid="Ragnar-F" creationdate="20261129T202507Z">
+        <seg>Neue Releases oder kompilierte Skripte haben oft eine eigene, eindeutige Signatur, wodurch sie seltener mit einer bereits als sicher verifizierten Signatur übereinstimmen und somit eher auf Basis von Vermutungen bewertet werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Each new release or compiled script may have its own unique signature, making it less likely to match a signature already verified as safe, and more likely that it will be subjected to guesswork.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T135200Z" creationid="Ragnar-F" creationdate="20261129T135200Z">
+        <seg>Neue Releases oder kompilierte Skripte haben oft eine eigene, eindeutige Signatur, wodurch sie seltener mit einer bereits als sicher verifizierten Signatur übereinstimmen und somit eher auf Basis von Vermutungen bewertet werden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -103980,6 +104397,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Even so, analyzers and sandboxes report it as a risk indicator, so perhaps it also gets negative treatment by antivirus heuristics.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T085352Z" creationid="Ragnar-F" creationdate="20261130T085352Z">
+        <seg>Trotzdem stufen Analyzers und Sandboxes UPX als Risikoindikator ein, wodurch es vermutlich auch von Antiviren-Heuristiken negativ bewertet wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Even some free tools are able to automatically analyze the unpacked version of the file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T084655Z" creationid="Ragnar-F" creationdate="20261130T084655Z">
+        <seg>Selbst einige kostenlose Tools sind in der Lage, die entpackte Version der Datei automatisch zu analysieren.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Even then, any changes to the left/right modifier keys (e.g. RControl) can be detected only via their neutral counterparts (e.g. Control).</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230430T073306Z" creationid="Ragnar-F" creationdate="20180507T202950Z">
@@ -105144,6 +105577,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230505T105413Z" creationid="Ragnar-F" creationdate="20140305T142846Z">
         <seg>Falsch, wenn Zahlen, Leerzeichen, Tabulatorzeichen, Punkte oder andere Zeichen außer Großbuchstaben irgendwo in der Zeichenkette enthalten sind.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>False positives are more common for new files.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T092544Z" creationid="Ragnar-F" creationdate="20261129T133303Z">
+        <seg>False Positives treten bei neuen Dateien häufiger auf.</seg>
       </tuv>
     </tu>
     <tu>
@@ -107044,6 +107485,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed #Import in a function resolving wildcard exports of other modules incorrectly [#375].</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T174934Z" creationid="Ragnar-F" creationdate="20261206T174934Z">
+        <seg>Behoben: Ein in einer Funktion befindliches #Import löste Platzhalterexporte anderer Module falsch auf [#375].</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed #Import loading duplicate modules.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T144222Z" creationid="Ragnar-F" creationdate="20260911T144222Z">
@@ -107108,6 +107557,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed #SuspendExempt in an imported file to not affect Hotkey().</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172207Z" creationid="Ragnar-F" creationdate="20261206T172207Z">
+        <seg>Behoben: #SuspendExempt in einer importierten Datei hat nun keinen Einfluss mehr auf Hotkey().</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed #Warn LocalSameAsGlobal causing a load-time crash.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T204832Z" creationid="Ragnar-F" creationdate="20260911T204832Z">
@@ -107168,6 +107625,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T141754Z" creationid="Ragnar-F" creationdate="20260911T141754Z">
         <seg>Behoben: &lt;c0&gt;#Import __Init&lt;/c0&gt; schlägt nicht mehr fehl, wenn keine Untermodule vorhanden sind.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed &lt;c0&gt;#Include *resource&lt;/c0&gt; to not query the file system.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T131903Z" creationid="Ragnar-F" creationdate="20261129T131903Z">
+        <seg>Behoben: &lt;c0&gt;#Include *Ressource&lt;/c0&gt; fragt nicht mehr das Dateisystem ab.</seg>
       </tuv>
     </tu>
     <tu>
@@ -107432,6 +107897,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261011T080538Z" creationid="Ragnar-F" creationdate="20261011T080538Z">
         <seg>Behoben: &lt;c0&gt;a &amp; b::AltTabMenu&lt;/c0&gt; und Ähnliches verursachten bei Aktivierung einen Programmabsturz [fehlerhaft seit v2.0.20].</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed &lt;c0&gt;a ? b() : c()&lt;/c0&gt; to permit &lt;c1&gt;b()&lt;/c1&gt; to return &lt;c2&gt;unset&lt;/c2&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172017Z" creationid="Ragnar-F" creationdate="20261206T172017Z">
+        <seg>Behoben: &lt;c0&gt;a ? b() : c()&lt;/c0&gt; erlaubt nun &lt;c1&gt;b()&lt;/c1&gt; die Rückgabe von &lt;c2&gt;unset&lt;/c2&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -107728,6 +108201,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261006T122636Z" creationid="Ragnar-F" creationdate="20261006T122636Z">
         <seg>Behoben: CallbackCreate mit numerischen 64-Bit-Parametertypen unter 32-Bit.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed CallbackCreate with Float parameters and return values.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T171716Z" creationid="Ragnar-F" creationdate="20261206T171716Z">
+        <seg>Behoben: CallbackCreate mit Parametern und Rückgabewerten vom Typ Float.</seg>
       </tuv>
     </tu>
     <tu>
@@ -108056,6 +108537,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T185326Z" creationid="Ragnar-F" creationdate="20260911T185326Z">
         <seg>Behoben: HotIf(obj) findet nun vorhandene Kriterien.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed Hotkey On/Off/Toggle not working for AltTab hotkeys [broken by v2.0.13].</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T082816Z" creationid="Ragnar-F" creationdate="20261121T082816Z">
+        <seg>Behoben: Hotkey On/Off/Toggle funktioniert nun mit AltTab-Hotkeys [fehlerhaft seit v2.0.13].</seg>
       </tuv>
     </tu>
     <tu>
@@ -108500,6 +108989,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed WinGetTransparent to return explicit "" rather than blank-unset.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T173101Z" creationid="Ragnar-F" creationdate="20261206T173101Z">
+        <seg>Behoben: WinGetTransparent gibt nun explizit "" statt leer-ungesetzt zurück.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed WinTitle ignoring character 1 when "ahk_" is at character 2.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230623T173353Z" creationid="Ragnar-F" creationdate="20230623T173353Z">
@@ -108612,6 +109109,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed a reference-counting error in Module.__Ref (&lt;c0&gt;&amp;Module.Var&lt;/c0&gt;) [#381].</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T175043Z" creationid="Ragnar-F" creationdate="20261206T175043Z">
+        <seg>Behoben: Ein Referenzzählungsfehler in Modul.__Ref (&lt;c0&gt;&amp;Modul.Var&lt;/c0&gt;) [#381].</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed absent version download prompt to not show the UAC shield if UAC is disabled.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230623T184736Z" creationid="Ragnar-F" creationdate="20230623T183935Z">
@@ -108676,6 +109181,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed breakpoints on parameter default initializers.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T171500Z" creationid="Ragnar-F" creationdate="20261206T171500Z">
+        <seg>Behoben: Haltepunkte bei Parameter-Standardinitialisierern.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed breakpoints to work in arrow functions under a control flow statement without a block.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20240605T130453Z" creationid="Ragnar-F" creationdate="20240605T130453Z">
@@ -108712,6 +109225,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T205017Z" creationid="Ragnar-F" creationdate="20260911T205017Z">
         <seg>Behoben: Interne Imports und Platzhalter-Imports in Assume-Global-Funktionen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed characters with ordinal values between 0xFC00 and 0xFFFF incorrectly being treated as invalid when used at the start or end of a RegEx pattern or haystack [broken by v2.0.32].</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T132633Z" creationid="Ragnar-F" creationdate="20261129T132633Z">
+        <seg>Behoben: Zeichen mit Ordinalwerten zwischen 0xFC00 und 0xFFFF werden nicht mehr fälschlicherweise als ungültig behandelt, wenn sie am Anfang oder Ende eines RegEx-Musters oder Heuhaufens stehen [fehlerhaft seit v2.0.32].</seg>
       </tuv>
     </tu>
     <tu>
@@ -108812,6 +109333,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed crashes when matching RegEx with invalid UTF-16 at the start or end of a string or pattern.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T085941Z" creationid="Ragnar-F" creationdate="20261121T085941Z">
+        <seg>Behoben: Keine Abstürze mehr beim Abgleichen von RegEx mit ungültigem UTF-16 am Anfang oder Ende einer Zeichenkette oder eines Musters.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed crashing when a ComObject is passed to a for-loop with only the second variable specified.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230709T072828Z" creationid="Ragnar-F" creationdate="20230709T072828Z">
@@ -108848,6 +109377,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260427T100826Z" creationid="Ragnar-F" creationdate="20260425T081244Z">
         <seg>Behoben: Benutzerdefinierte Kombinations-Hotkeys funktionieren nun korrekt mit neutralen Modifikatoren (z.B. &lt;c0&gt;Alt &amp; Esc::&lt;/c0&gt;) [fehlerhaft seit v2.0.22].</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed debugger command &lt;c0&gt;source&lt;/c0&gt; to stop at end of file when &lt;c1&gt;-e&lt;/c1&gt; is omitted.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T091402Z" creationid="Ragnar-F" creationdate="20261121T091402Z">
+        <seg>Behoben: Debugger-Befehl &lt;c0&gt;source&lt;/c0&gt; stoppt nun am Dateiende, wenn &lt;c1&gt;-e&lt;/c1&gt; weggelassen wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed debugger corrupting large values returned by &lt;c0&gt;property_value&lt;/c0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T091529Z" creationid="Ragnar-F" creationdate="20261121T091529Z">
+        <seg>Behoben: Debugger korrumpierte große Werte, die von &lt;c0&gt;property_value&lt;/c0&gt; zurückgegeben wurden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -108904,6 +109449,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20240421T095445Z" creationid="Ragnar-F" creationdate="20240421T095445Z">
         <seg>Behoben: Der Debugger handhabt nun sicher das Löschen von Eigenschaften während einer Enumeration.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed default Gui font size when current DPI != logon DPI.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T175206Z" creationid="Ragnar-F" creationdate="20261206T175206Z">
+        <seg>Behoben: Standard-GUI-Schriftgröße, wenn aktuelle DPI != Anmelde-DPI.</seg>
       </tuv>
     </tu>
     <tu>
@@ -109116,10 +109669,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed freeze when debugger client disconnects without sending &lt;c0&gt;detach&lt;/c0&gt;/&lt;c1&gt;stop&lt;/c1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T090739Z" creationid="Ragnar-F" creationdate="20261121T090739Z">
+        <seg>Behoben: Kein Einfrieren mehr, wenn ein Debugger-Client sich ohne Senden von &lt;c0&gt;detach&lt;/c0&gt;/&lt;c1&gt;stop&lt;/c1&gt; trennt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed function definition expressions in "single-line" hotkeys.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T194504Z" creationid="Ragnar-F" creationdate="20260911T194504Z">
         <seg>Behoben: Funktionsdefinitionsausdrücke in "einzeiligen" Hotkeys.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed function definition expressions to be allowed under if/else/etc.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172840Z" creationid="Ragnar-F" creationdate="20261206T172840Z">
+        <seg>Behoben: Funktionsdefinitionsausdrücke dürfen nun unter if/else/etc. verwendet werden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -109148,10 +109717,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed hotstring S option causing the next character to be ignored (e.g. &lt;c0&gt;:S*:a::b&lt;/c0&gt; ignored &lt;c1&gt;*&lt;/c1&gt;).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T091741Z" creationid="Ragnar-F" creationdate="20261121T091741Z">
+        <seg>Behoben: Hotstring-Option S führte dazu, dass das nächste Zeichen ignoriert wurde (z.B. &lt;c0&gt;:S*:a::b&lt;/c0&gt; ignorierte &lt;c1&gt;*&lt;/c1&gt;).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed hotstring with escape sequence causing next line to be skipped.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230623T172803Z" creationid="Ragnar-F" creationdate="20230623T172803Z">
         <seg>Behoben: Ein Hotstring mit Escapesequenz führte dazu, dass die nächste Zeile übersprungen wurde.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed hotstrings and #Hotstring ignoring invalid options.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T092148Z" creationid="Ragnar-F" creationdate="20261121T092148Z">
+        <seg>Behoben: Hotstrings und #Hotstring ignorierten ungültige Optionen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -109168,6 +109753,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20240327T211601Z" creationid="Ragnar-F" creationdate="20240327T211601Z">
         <seg>Behoben: Der Symbol-Lader bevorzugt nun eine höhere Bittiefe, wenn mehrere Bitmaps gleicher Größe vorhanden sind.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed import resolution in nested functions which don't use #Import.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172955Z" creationid="Ragnar-F" creationdate="20261206T172955Z">
+        <seg>Behoben: Importauflösung in verschachtelten Funktionen, die #Import nicht verwenden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed imported function references not executing the module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T171607Z" creationid="Ragnar-F" creationdate="20261206T171607Z">
+        <seg>Behoben: Importierte Funktionsreferenzen führten nicht das Modul aus.</seg>
       </tuv>
     </tu>
     <tu>
@@ -109200,6 +109801,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230815T180358Z" creationid="Ragnar-F" creationdate="20230815T180358Z">
         <seg>Behoben: Falsche IEnumVARIANT-Rückgabeanzahl.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed incorrect line display or crashing in some cases where there are consecutive function definitions and one raises a load-time error [#370].</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T174057Z" creationid="Ragnar-F" creationdate="20261206T174057Z">
+        <seg>Behoben: Es wird nun weder eine inkorrekte Zeile angezeigt, noch kommt es zu einem Absturz, wenn bei aufeinanderfolgenden Funktionsdefinitionen eine davon einen Ladezeitfehler auslöst [#370].</seg>
       </tuv>
     </tu>
     <tu>
@@ -109572,6 +110181,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed re-throw not displaying the original line in the error dialog.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T170727Z" creationid="Ragnar-F" creationdate="20261206T170727Z">
+        <seg>Behoben: Bei einem Re-Throw wurde die Originalzeile im Fehlerdialogfenster nicht angezeigt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed remap with nonexistent source key causing silent exit.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260215T075038Z" creationid="Ragnar-F" creationdate="20260215T075038Z">
@@ -109632,6 +110249,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260903T052739Z" creationid="Ragnar-F" creationdate="20260903T052739Z">
         <seg>Behoben: Setter-Definition nach einem separaten Getter ist nun zulässig.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed several regressions relating to structs [#371, #372, #373, #374, #376, #377, #378, #379, #380].</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T174656Z" creationid="Ragnar-F" creationdate="20261206T174656Z">
+        <seg>Behoben: Mehrere Regressionen bezüglich Strukturen [#371, #372, #373, #374, #376, #377, #378, #379, #380].</seg>
       </tuv>
     </tu>
     <tu>
@@ -109872,6 +110497,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261020T181307Z" creationid="Ragnar-F" creationdate="20261020T181307Z">
         <seg>Behoben: Undefiniertes Verhalten beim Übergeben einer Struct-Klasse ohne Felder an DllCall.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed undefined behavior when Format is called with specific malformed placeholders.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T085818Z" creationid="Ragnar-F" creationdate="20261121T085818Z">
+        <seg>Behoben: Ein undefiniertes Verhalten beim Aufruf von Format mit bestimmten fehlerhaften Platzhaltern.</seg>
       </tuv>
     </tu>
     <tu>
@@ -111188,6 +111821,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>For Windows 7, 8 and 8.1 systems, refer to &lt;a0&gt;C Runtime Library&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T112836Z" creationid="Ragnar-F" creationdate="20261129T112836Z">
+        <seg>Für Windows 7, 8 und 8.1 siehe &lt;a0&gt;C-Laufzeitbibliothek&lt;/a0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>For X+ and Y+, the letter &lt;s0&gt;M&lt;/s0&gt; can be used as a substitute for the window's current &lt;a1&gt;margin&lt;/a1&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231202T192104Z" creationid="Ragnar-F" creationdate="20231202T192104Z">
@@ -111304,6 +111945,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230825T065916Z" creationid="Ragnar-F" creationdate="20140316T134857Z">
         <seg>Eine Beschreibung der anderen Operatoren finden Sie in den entsprechenden Einträgen dieser Tabelle.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For a detailed listing of indicators suspected to contribute to false positives, refer to &lt;a0&gt;Malware False Positives&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T184126Z" creationid="Ragnar-F" creationdate="20261129T141700Z">
+        <seg>Eine detaillierte Auflistung der Indikatoren, die vermutlich Falschmeldungen auslösen, finden Sie unter &lt;a0&gt;Malware False Positives&lt;/a0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -118436,6 +119085,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>For older supported Windows versions, the Universal CRT can be installed by the &lt;a0&gt;Microsoft Visual C++ Redistributable&lt;/a0&gt; or &lt;a1&gt;Windows update KB3118401&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T201318Z" creationid="Ragnar-F" creationdate="20261129T201318Z">
+        <seg>Für ältere, unterstützte Windows-Versionen kann die Universal CRT via &lt;a0&gt;Microsoft Visual C++ Redistributable&lt;/a0&gt; oder &lt;a1&gt;Windows-Update KB3118401&lt;/a1&gt; installiert werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>For operating upon everything on the clipboard (such as pictures and formatting).</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230912T055938Z" creationid="Ragnar-F" creationdate="20180816T201012Z">
@@ -118536,6 +119193,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230816T093220Z" creationid="Ragnar-F" creationdate="20140311T141945Z">
         <seg>Um eine Meldung an ein verstecktes Fenster zu senden, müssen Sie folgendes in Ihr Skript einfügen:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For practical reasons, a significant weight is likely placed on the file's static content:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T203512Z" creationid="Ragnar-F" creationdate="20261129T203512Z">
+        <seg>Aus praktischen Gründen wird wohl vor allem dem statischen Inhalt der Datei großes Gewicht beigemessen:</seg>
       </tuv>
     </tu>
     <tu>
@@ -118856,6 +119521,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260914T044142Z" creationid="Ragnar-F" creationdate="20260914T044142Z">
         <seg>Für v2.0 werden damit alle Warnungen aktiviert und der Modus auf MsgBox gesetzt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For v2.0.0 through v2.0.32, AutoHotkey setup is compressed with UPX.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T084403Z" creationid="Ragnar-F" creationdate="20261130T084403Z">
+        <seg>Die Setup-Datei von AutoHotkey v2.0.0 bis v2.0.32 ist mit UPX komprimiert.</seg>
       </tuv>
     </tu>
     <tu>
@@ -119484,6 +120157,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Function bodies which would be reached during execution of the outer block no longer need to be handled at runtime, and are not added to ListLines.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172743Z" creationid="Ragnar-F" creationdate="20261206T172743Z">
+        <seg>Funktionskörper, die während der Ausführung des äußeren Blocks erreicht werden, müssen nicht mehr zur Laufzeit behandelt werden und werden nicht zu ListLines hinzugefügt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Function call statements cannot be &lt;a0&gt;variadic&lt;/a0&gt;, although they can pass a fixed number of parameters to a variadic function.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210522T110152Z" creationid="Ragnar-F" creationdate="20210522T110152Z">
@@ -119520,6 +120201,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260913T053255Z" creationid="Ragnar-F" creationdate="20260912T160718Z">
         <seg>Funktionsdefinitionen, die innerhalb einer Fat-Arrow-Funktion oder eines Parameterinitialisierers beginnen, wurden fälschlicherweise im äußeren Gültigkeitsbereich definiert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Function imports can be matched to known attack techniques as a method of scoring risk, although in many cases a function can have both benign and malicious potential.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T213340Z" creationid="Ragnar-F" creationdate="20261129T213340Z">
+        <seg>Funktionsimporte können zur Risikobewertung mit bekannten Angriffstechniken abgeglichen werden, obwohl eine Funktion je nach Nutzung oft sowohl harmlos als auch schädlich sein kann.</seg>
       </tuv>
     </tu>
     <tu>
@@ -120268,6 +120957,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Generally no explanation or evidence is given as to why the file was classified as such, so all anyone can do is &lt;a0&gt;report each false positive&lt;/a0&gt; to the appropriate vendor.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T092738Z" creationid="Ragnar-F" creationdate="20261129T185632Z">
+        <seg>Grundsätzlich gibt es keine Erklärung oder Belege dafür, warum die Dateien diese Einstufung erhalten haben. Daher bleibt einem nichts anderes übrig, als dem jeweiligen Anbieter &lt;a0&gt;alle False Positives (Falschmeldungen) mitzuteilen&lt;/a0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Generally you can "unstick" the key by physically pressing it.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230908T132304Z" creationid="Ragnar-F" creationdate="20221219T220044Z">
@@ -120384,6 +121081,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20250926T155705Z" creationid="Ragnar-F" creationdate="20250926T155705Z">
         <seg>Abrufen (Get), Setzen (Set) oder Aufrufen (Call) einer Eigenschaft des Objekts &lt;i1&gt;x&lt;/i1&gt;, wobei &lt;i2&gt;y&lt;/i2&gt; ein direkt geschriebener Name und &lt;e3&gt;z&lt;/e3&gt; ein Ausdruck ist, dessen Auswertung einen Namen ergibt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>GetAsyncKeyState, which is used by &lt;a0&gt;GetKeyState&lt;/a0&gt; and to determine modifier state during &lt;a1&gt;Send&lt;/a1&gt; or hook hotkey recognition.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T181449Z" creationid="Ragnar-F" creationdate="20261130T095701Z">
+        <seg>GetAsyncKeyState, die von &lt;a0&gt;GetKeyState&lt;/a0&gt; und zur Ermittlung des Modifikatorstatus während &lt;a1&gt;Send&lt;/a1&gt; oder Hook-Hotkey-Erkennung verwendet wird.</seg>
       </tuv>
     </tu>
     <tu>
@@ -120520,6 +121225,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180816T081903Z" creationid="Ragnar-F" creationdate="20180816T081900Z">
         <seg>GetKeyVK - Syntax &amp; Verwendung | AutoHotkey v2</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>GetKeyboardState, which is used for more reliable changes in modifier state during &lt;a0&gt;ControlSend&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T095237Z" creationid="Ragnar-F" creationdate="20261130T095237Z">
+        <seg>GetKeyboardState, die für zuverlässigere Änderungen des Modifikatorstatus während &lt;a0&gt;ControlSend&lt;/a0&gt; verwendet wird.</seg>
       </tuv>
     </tu>
     <tu>
@@ -123936,6 +124649,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140310T141120Z" creationid="Ragnar-F" creationdate="20140310T141120Z">
         <seg>Hier die komplette Liste:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Heuristics are likely designed to detect signs of techniques used by malware, for use calculating the probability that a file is malware.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T143106Z" creationid="Ragnar-F" creationdate="20261129T135946Z">
+        <seg>Heuristiken dienen dazu, bestimmte Techniken zu erkennen, die auf Malware (Schadprogramm) schließen lassen. Anhand dessen lässt sich die Wahrscheinlichkeit berechnen, dass es sich bei einer Datei um Malware handelt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -132708,6 +133429,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>If in doubt, you could send the file to the vendor of your antivirus software for confirmation (&lt;a3&gt;Report False-Positives&lt;/a3&gt;).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T133038Z" creationid="Ragnar-F" creationdate="20261129T133038Z">
+        <seg>Im Zweifelsfall kann man die Datei an den Hersteller des Antivirenprogramms schicken und sich die Echtheit bestätigen lassen (siehe &lt;a3&gt;Report False-Positives&lt;/a3&gt;).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>If in doubt, you could send the file to the vendor of your antivirus software for confirmation.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230317T165410Z" creationid="Ragnar-F" creationdate="20160117T195916Z">
@@ -136760,6 +137489,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230825T093159Z" creationid="Ragnar-F" creationdate="20160802T195256Z">
         <seg>Wenn der Name einer DLL- oder EXE-Datei ohne Pfad angegeben ist, wird diese eventuell aus dem Verzeichnis der aktuellen Ausführungsdatei (AutoHotkey.exe oder ein kompiliertes Skript) oder aus einem Systemverzeichnis geladen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If the name of a sensitive API is found within the file but not in the import table, that could indicate an attempt to evade detection.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T215027Z" creationid="Ragnar-F" creationdate="20261129T215027Z">
+        <seg>Wird der Name einer heiklen API in der Datei, aber nicht in der Importtabelle gefunden, könnte dies auf den Versuch hindeuten, die Erkennung zu umgehen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -141164,6 +141901,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>In at least one instance (but not all), a sandbox flagged the use of the ShellLink COM object by AutoHotkey setup and erroneously described it as related to autostart.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T115031Z" creationid="Ragnar-F" creationdate="20261130T115031Z">
+        <seg>In mindestens einem Fall (jedoch nicht in allen) hat eine Sandbox die Verwendung des ShellLink-COM-Objekts im AutoHotkey-Setup als verdächtig eingestuft und fälschlicherweise mit dem Autostart in Verbindung gebracht.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>In both cases, one of the &lt;e3&gt;MatchList&lt;/e3&gt; phrases must be typed in full.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231202T124737Z" creationid="Ragnar-F" creationdate="20231202T124737Z">
@@ -141264,6 +142009,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230317T175140Z" creationid="Ragnar-F" creationdate="20140309T031933Z">
         <seg>Tatsächlich wird die Datei oft gar nicht auf das Laufwerk geschrieben, wenn sie sofort nach ihrer Verwendung gelöscht wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In future, &lt;a0&gt;signed releases&lt;/a0&gt; will obviate the need for the self-signed certificate.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T142749Z" creationid="Ragnar-F" creationdate="20261201T142749Z">
+        <seg>Dank &lt;a0&gt;signierter Releases&lt;/a0&gt; entfällt künftig die Notwendigkeit von selbstsignierten Zertifikaten.</seg>
       </tuv>
     </tu>
     <tu>
@@ -141504,6 +142257,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230914T094503Z" creationid="Ragnar-F" creationdate="20190513T132040Z">
         <seg>In den meisten Fällen ist die Übergabe eines Buffer-Objekts wesentlich sicherer als die Übergabe einer Adresse, da die Funktion durch Lesen der &lt;a0&gt;Puffergröße&lt;/a0&gt; verhindern kann, dass sie eventuell auf einen Speicherort außerhalb des Pufferspeichers zugreift.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In most cases, these are associated with functions which are imported for the purpose of potential use by scripts.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T082929Z" creationid="Ragnar-F" creationdate="20261130T082929Z">
+        <seg>In den meisten Fällen hängen diese mit importierten Funktionen zusammen, die ein Skript potenziell nutzen könnte.</seg>
       </tuv>
     </tu>
     <tu>
@@ -144572,6 +145333,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Inspecting a program's function imports can give an indication of its capabilities.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T204212Z" creationid="Ragnar-F" creationdate="20261129T204212Z">
+        <seg>Die Funktionsimporte eines Programms zu inspizieren, kann Aufschluss über dessen Funktionalität geben.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Install</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210404T094202Z" creationid="Ragnar-F" creationdate="20210404T094202Z">
@@ -145492,6 +146261,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Interacts with Services</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T152708Z" creationid="Ragnar-F" creationdate="20261201T152708Z">
+        <seg>Interaktion mit Diensten</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Interface := ComValue(13, InterfacePtr)</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210410T144912Z" creationid="Ragnar-F" creationdate="20210410T144912Z">
@@ -145792,6 +146569,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260224T182347Z" creationid="Ragnar-F" creationdate="20260224T182347Z">
         <seg>IstMarkiert := &lt;s0&gt;ControlGetChecked&lt;/s0&gt;(StrlmntID &lt;s1&gt;, FensterTitel, FensterText, AusnahmeTitel, AusnahmeText&lt;/s1&gt;)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>IsDebuggerPresent, which is called by the C runtime when specific unhandled errors occur.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T143836Z" creationid="Ragnar-F" creationdate="20261201T143836Z">
+        <seg>IsDebuggerPresent, die von der C-Laufzeitumgebung aufgerufen wird, wenn bestimmte unbehandelte Fehler auftreten.</seg>
       </tuv>
     </tu>
     <tu>
@@ -147164,6 +147949,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>It is possible to resolve APIs without these functions, but being caught doing so would be even more suspicious, as there is likely no purpose other than to evade detection.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T091914Z" creationid="Ragnar-F" creationdate="20261130T091914Z">
+        <seg>Es ist zwar möglich, APIs ohne diese Funktionen aufzulösen, aber wenn man dabei erwischt wird, wäre dies umso verdächtiger, da es wohl keinen anderen Zweck gibt, als die Erkennung zu umgehen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>It is possible to use norm to turn off all attributes and then selectively turn on others.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230425T131635Z" creationid="Ragnar-F" creationdate="20140303T191624Z">
@@ -147176,6 +147969,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231202T154850Z" creationid="Ragnar-F" creationdate="20231202T154804Z">
         <seg>Es wird empfohlen, das Skript unter UTF-8 mit BOM (Byte Order Mark) zu speichern, um sicherzustellen, dass Editoren (und möglicherweise andere Programme) zweifelsfrei erkennen können, dass die Datei UTF-8 ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>It is referenced by some PE analyzers and sandboxes.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093214Z" creationid="Ragnar-F" creationdate="20261130T080743Z">
+        <seg>Die Datenbank wird von einigen PE-Analyzers und Sandboxes herangezogen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -147456,6 +148257,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230919T094243Z" creationid="Ragnar-F" creationdate="20190820T190727Z">
         <seg>Sie führt die folgenden Funktionen aus:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>It poses no risk to users, but generally might look suspicious because developers of legitimate software usually choose to either sign with a paid certificate or not sign at all (i.e. when they don't need UI Access).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T141845Z" creationid="Ragnar-F" creationdate="20261201T141845Z">
+        <seg>Für Benutzer besteht zwar kein Risiko, doch insgesamt könnte das verdächtig wirken. Entwickler seriöser Software verwenden in der Regel entweder ein kostenpflichtiges Zertifikat zum Signieren oder verzichten ganz auf eine Signatur (weil sie kein UI-Access benötigen).</seg>
       </tuv>
     </tu>
     <tu>
@@ -150764,6 +151573,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Learn details about why AutoHotkey executables and compiled scripts may be detected as malware.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T184732Z" creationid="Ragnar-F" creationdate="20261129T184732Z">
+        <seg>Erfahren Sie mehr darüber, warum die EXE-Dateien von AutoHotkey und kompilierte Skripte manchmal als Malware (Schadprogramm) erkannt werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Learn how long paths are handled in AutoHotkey and which techniques are available to bypass path length limitations.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20191014T081606Z" creationid="Ragnar-F" creationdate="20191014T081606Z">
@@ -151564,6 +152381,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Lines outside the current function are no longer shown in error dialogs.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T172547Z" creationid="Ragnar-F" creationdate="20261206T172547Z">
+        <seg>Zeilen außerhalb der aktuellen Funktion werden nicht mehr in Fehlerdialogfenstern angezeigt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Lines starting with &lt;c0&gt;(&lt;/c0&gt; and ending with &lt;c1&gt;:&lt;/c1&gt; are no longer excluded from starting a continuation section on the basis of looking like a label, as &lt;c2&gt;(&lt;/c2&gt; is no longer valid in a label name.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231124T124502Z" creationid="Ragnar-F" creationdate="20210704T141342Z">
@@ -151688,6 +152513,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180412T143840Z" creationid="Ragnar-F" creationdate="20180412T143840Z">
         <seg>Link_Click(Ctrl, ID, HREF)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Linking to this allows the program a degree of portability while potentially reducing malware false positives, and reducing the size of the files as a bonus.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T184152Z" creationid="Ragnar-F" creationdate="20261129T200753Z">
+        <seg>Diese Laufzeit bewahrt die Portabilität des Programms, reduziert potenziell auftretende Malware False Positives und verringert sogar die Dateigröße.</seg>
       </tuv>
     </tu>
     <tu>
@@ -153524,6 +154357,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>MITRE ATT&amp;CK&lt;s0&gt;®&lt;/s0&gt; Indicators</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T093515Z" creationid="Ragnar-F" creationdate="20261130T074009Z">
+        <seg>MITRE ATT&amp;CK&lt;s0&gt;®&lt;/s0&gt; Indikatoren</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>MITRE ATT&amp;CK&lt;s0&gt;®&lt;/s0&gt; is a globally-accessible knowledge base of adversary tactics and techniques based on real-world observations.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T075141Z" creationid="Ragnar-F" creationdate="20261130T075141Z">
+        <seg>MITRE ATT&amp;CK&lt;s0&gt;®&lt;/s0&gt; ist eine öffentlich zugängliche Wissensdatenbank bösartiger Taktiken und Techniken auf Basis realer Beobachtungen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>MM</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140303T153232Z" creationid="Ragnar-F" creationdate="20140303T153232Z">
@@ -154120,6 +154969,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20171118T112433Z" creationid="Ragnar-F" creationdate="20171118T112433Z">
         <seg>Malgun Gothic</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Malware False Positives</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T184138Z" creationid="Ragnar-F" creationdate="20261129T184751Z">
+        <seg>Malware False Positives</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Malware False Positives | AutoHotkey v2</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T184132Z" creationid="Ragnar-F" creationdate="20261129T153139Z">
+        <seg>Malware False Positives | AutoHotkey v2</seg>
       </tuv>
     </tu>
     <tu>
@@ -162126,8 +162991,8 @@
       <tuv lang="en">
         <seg>My antivirus program flagged AutoHotkey or a compiled script as malware.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20230317T123123Z" creationid="Ragnar-F" creationdate="20160117T194921Z">
-        <seg>Mein Antivirenprogramm hat AutoHotkey oder ein kompiliertes Skript als Malware erkannt.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T142743Z" creationid="Ragnar-F" creationdate="20160117T194921Z">
+        <seg>Mein Antivirenprogramm hat AutoHotkey oder ein kompiliertes Skript als Malware (Schadprogramm) erkannt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -167014,8 +167879,8 @@
       <tuv lang="en">
         <seg>Note that the system implements its own timeout, defined by the DWORD value &lt;e0&gt;LowLevelHooksTimeout&lt;/e0&gt; in the following registry key:</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20220418T201742Z" creationid="Ragnar-F" creationdate="20150308T203818Z">
-        <seg>Beachten Sie, dass das System sein eigenes Zeitlimit implementiert, das im DWORD-Wert &lt;e0&gt;LowLevelHooksTimeout&lt;/e0&gt; des folgenden Registry-Schlüssels definiert ist:</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261204T101547Z" creationid="Ragnar-F" creationdate="20150308T203818Z">
+        <seg>Beachten Sie, dass das System ein eigenes Zeitlimit verwendet, das im DWORD-Wert &lt;e0&gt;LowLevelHooksTimeout&lt;/e0&gt; des folgenden Registry-Schlüssels definiert ist:</seg>
       </tuv>
     </tu>
     <tu>
@@ -168824,6 +169689,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20151001T132625Z" creationid="Ragnar-F" creationdate="20140316T133757Z">
         <seg>Von diesen drei Operatoren hat &lt;s3&gt;&amp;&lt;/s3&gt; die höchste Priorität und &lt;s4&gt;|&lt;/s4&gt; die niedrigste Priorität.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Official builds of AutoHotkey statically link the C runtime and therefore contain this code.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T143911Z" creationid="Ragnar-F" creationdate="20261201T143911Z">
+        <seg>Offizielle Builds von AutoHotkey sind statisch mit der C-Laufzeitumgebung verlinkt und enthalten daher diesen Code.</seg>
       </tuv>
     </tu>
     <tu>
@@ -171484,6 +172357,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Other Indicators</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T143918Z" creationid="Ragnar-F" creationdate="20261201T143918Z">
+        <seg>Sonstige Indikatoren</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Other Keys</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180814T115725Z" creationid="Ragnar-F" creationdate="20180814T115725Z">
@@ -171544,6 +172425,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T183642Z" creationid="Ragnar-F" creationdate="20260911T183633Z">
         <seg>Sonstige Änderungen, die nur für Alpha-Nutzer gelten:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Other changes:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20140227T181326Z" creationid="Ragnar-F" creationdate="20140227T175259Z">
+        <seg>Sonstige Änderungen:</seg>
       </tuv>
     </tu>
     <tu>
@@ -171696,6 +172585,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230506T101029Z" creationid="Ragnar-F" creationdate="20140314T141548Z">
         <seg>Die folgenden Dateitypen sind ebenfalls für Symbole geeignet:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Other strings within the file might have significance, such as specific environment variable names (&lt;a1&gt;T1059.003&lt;/a1&gt;), window classes or window titles (&lt;a2&gt;T1057&lt;/a2&gt;).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T215419Z" creationid="Ragnar-F" creationdate="20261129T215419Z">
+        <seg>Andere Zeichenketten in der Datei könnten ebenfalls Einfluss haben, z.B. bestimmte Namen von Umgebungsvariablen (&lt;a1&gt;T1059.003&lt;/a1&gt;), Fensterklassen oder Fenstertitel (&lt;a2&gt;T1057&lt;/a2&gt;).</seg>
       </tuv>
     </tu>
     <tu>
@@ -174392,6 +175289,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180716T110225Z" creationid="Ragnar-F" creationdate="20180716T110225Z">
         <seg>OutputDebug A_Now ':</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>OutputDebugString, which is not called directly by release builds of AutoHotkey except when the script calls &lt;a0&gt;OutputDebug&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T075554Z" creationid="Ragnar-F" creationdate="20261202T075554Z">
+        <seg>OutputDebugString, die von Release-Builds von AutoHotkey nicht direkt aufgerufen wird, es sei denn, das Skript ruft &lt;a0&gt;OutputDebug&lt;/a0&gt; auf.</seg>
       </tuv>
     </tu>
     <tu>
@@ -177724,6 +178629,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Proc Memory</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093906Z" creationid="Ragnar-F" creationdate="20261130T093906Z">
+        <seg>Proc Memory</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Process Functions</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180816T103716Z" creationid="Ragnar-F" creationdate="20180816T103716Z">
@@ -177752,6 +178665,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20221120T092643Z" creationid="Ragnar-F" creationdate="20221120T092643Z">
         <seg>Process-Funktionen</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Process-Launch APIs</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T145701Z" creationid="Ragnar-F" creationdate="20261201T145701Z">
+        <seg>Prozessstart-APIs</seg>
       </tuv>
     </tu>
     <tu>
@@ -188156,6 +189077,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Security products use a number of other strategies to catch new or unknown threats, such as rule-based heuristics and machine learning.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T071832Z" creationid="Ragnar-F" creationdate="20261129T133837Z">
+        <seg>Um neue oder unbekannte Bedrohungen zu identifizieren, greifen Sicherheitsprodukte auf zahlreiche weitere Strategien zurück, darunter regelbasierte Heuristik und Machine Learning.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>See &lt;a0&gt;#ErrorStdOut&lt;/a0&gt; for details.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230503T131022Z" creationid="Ragnar-F" creationdate="20140312T125106Z">
@@ -192748,6 +193677,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>SetWindowsHookEx is also used for journal playback hooks; i.e. &lt;a0&gt;SendPlay&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T100135Z" creationid="Ragnar-F" creationdate="20261130T100135Z">
+        <seg>SetWindowsHookEx wird außerdem für Journal-Playback-Hooks verwendet, also für &lt;a0&gt;SendPlay&lt;/a0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>SetWindowsHookEx, which can install keyboard hooks and other types of hooks.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T095211Z" creationid="Ragnar-F" creationdate="20261130T095110Z">
+        <seg>SetWindowsHookEx, die Tastatur-Hooks und andere Arten von Hooks installieren kann.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>SetWorkingDir</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140305T160030Z" creationid="Ragnar-F" creationdate="20140305T160030Z">
@@ -193476,6 +194421,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Setup creates a self-signed root certificate for the purpose of signing the UIA executable files for &lt;a0&gt;Run with UI access&lt;/a0&gt;, which requires a signed binary.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T182613Z" creationid="Ragnar-F" creationdate="20261130T120311Z">
+        <seg>Das Setup erstellt ein selbstsigniertes Stammzertifikat, um die UIA-EXE-Dateien für &lt;a0&gt;Mit UI-Access starten&lt;/a0&gt; zu signieren, wofür eine signierte Binärdatei erforderlich ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Several changes have been made in an effort to reduce &lt;a0&gt;malware false positives&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T184121Z" creationid="Ragnar-F" creationdate="20261129T105852Z">
+        <seg>Es wurden mehrere Änderungen vorgenommen, um &lt;a0&gt;Malware False Positives&lt;/a0&gt; zu reduzieren – also um die Problematik einzudämmen, dass AutoHotkey fälschlicherweise als Malware (Schadprogramm) erkannt wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Several changes have been made to the &lt;a0&gt;&lt;e1&gt;ControlID&lt;/e1&gt; parameter&lt;/a0&gt; used by the &lt;a2&gt;Control functions&lt;/a2&gt;, &lt;a3&gt;SendMessage&lt;/a3&gt; and &lt;a4&gt;PostMessage&lt;/a4&gt;:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260224T171228Z" creationid="Ragnar-F" creationdate="20260224T171228Z">
@@ -193624,6 +194585,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210410T202647Z" creationid="Ragnar-F" creationdate="20210410T202647Z">
         <seg>KurzeEigenschaft[&lt;i0&gt;Parameter&lt;/i0&gt;]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Shortcut Modification</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T114721Z" creationid="Ragnar-F" creationdate="20261130T114721Z">
+        <seg>Shortcut Modification</seg>
       </tuv>
     </tu>
     <tu>
@@ -194256,6 +195225,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230421T101404Z" creationid="Ragnar-F" creationdate="20141227T214049Z">
         <seg>Vorzeichenfähige Werte werden im &lt;c0&gt;f&lt;/c0&gt;- oder &lt;c1&gt;e&lt;/c1&gt;-Format angezeigt, je nachdem, welches Format den Wert und die Genauigkeit kompakter darstellen kann.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Signing AutoHotkey releases will not help authors of compiled scripts.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T154447Z" creationid="Ragnar-F" creationdate="20261201T154447Z">
+        <seg>Kompilierte Skripte profitieren nicht von signierten AutoHotkey-Releases.</seg>
       </tuv>
     </tu>
     <tu>
@@ -196204,6 +197181,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Socket (network) functions are used by the debugger backend to implement the DBGp protocol.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T103746Z" creationid="Ragnar-F" creationdate="20261130T103746Z">
+        <seg>Socket- bzw. Netzwerkfunktionen werden vom Debugger-Backend zur Implementierung des DBGp-Protokolls verwendet.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Software License</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140310T153840Z" creationid="Ragnar-F" creationdate="20140310T153840Z">
@@ -196216,6 +197201,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140317T024739Z" creationid="Ragnar-F" creationdate="20140313T153933Z">
         <seg>Software-Lizenz:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Software Packing</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093918Z" creationid="Ragnar-F" creationdate="20261130T082936Z">
+        <seg>Software Packing</seg>
       </tuv>
     </tu>
     <tu>
@@ -196372,6 +197365,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Some developers have observed a higher rate of false positives when the runtime is statically linked, including detections by Microsoft Defender.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T092746Z" creationid="Ragnar-F" creationdate="20261129T193353Z">
+        <seg>Einige Entwickler beobachten eine höhere Rate von False Positives, wenn die Laufzeit statisch verlinkt ist, einschließlich Erkennungen durch den Microsoft Defender.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Some elements may be scaled according to DPI regardless of this option.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260915T144759Z" creationid="Ragnar-F" creationdate="20260915T144759Z">
@@ -196456,6 +197457,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260920T092045Z" creationid="Ragnar-F" creationdate="20260920T084051Z">
         <seg>Einige Funktionen, die bisher immer "" zurückgaben (wo nicht dokumentiert), geben nun einen nützlicheren Wert zurück:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Some indicators might be individually benign and common, but the presence of several indicators likely raises the "malware score" of a file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T081713Z" creationid="Ragnar-F" creationdate="20261130T081713Z">
+        <seg>Manche Indikatoren sind für sich genommen harmlos und ganz normal, doch mehrere davon können den "Malware-Score" einer Datei in die Höhe treiben.</seg>
       </tuv>
     </tu>
     <tu>
@@ -196660,6 +197669,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Some sandboxes identified that the program "may try to detect the Windows Explorer process (often used for injection)".</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T102314Z" creationid="Ragnar-F" creationdate="20261130T102126Z">
+        <seg>Einige Sandboxes haben festgestellt, dass das Programm möglicherweise versucht, den Windows-Explorer-Prozess zu erkennen (was häufig für Injektionen verwendet wird).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Some special variables are not updated periodically, but rather their value is retrieved or calculated whenever the script references the variable.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20171226T120156Z" creationid="Ragnar-F" creationdate="20171226T120156Z">
@@ -196782,8 +197799,8 @@
       <tuv lang="en">
         <seg>Sometimes the download might be blocked due to an antivirus false-positive; in that case, see &lt;a0&gt;Antivirus&lt;/a0&gt; below.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20230908T074200Z" creationid="Ragnar-F" creationdate="20221219T140941Z">
-        <seg>Es kann vorkommen, dass der Download aufgrund einer Antivirus-Falschmeldung (False-Positive) blockiert wird; lesen Sie in diesem Fall den Abschnitt &lt;a0&gt;Antivirus&lt;/a0&gt;.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T093039Z" creationid="Ragnar-F" creationdate="20221219T140941Z">
+        <seg>Es kann vorkommen, dass der Download aufgrund von Antivirus False Positives (Falschmeldungen) blockiert wird; lesen Sie in diesem Fall den Abschnitt &lt;a0&gt;Antivirus&lt;/a0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -201620,6 +202637,150 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>T1027.002 Obfuscation:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093916Z" creationid="Ragnar-F" creationdate="20261130T082932Z">
+        <seg>T1027.002 Obfuscation:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1027.007 Obfuscation:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093912Z" creationid="Ragnar-F" creationdate="20261130T085634Z">
+        <seg>T1027.007 Obfuscation:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1027.015 Obfuscation:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093908Z" creationid="Ragnar-F" creationdate="20261130T091915Z">
+        <seg>T1027.015 Obfuscation:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1055.009 Process Injection:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093905Z" creationid="Ragnar-F" creationdate="20261130T093905Z">
+        <seg>T1055.009 Process Injection:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1056.001 Keylogging</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T094931Z" creationid="Ragnar-F" creationdate="20261130T094931Z">
+        <seg>T1056.001 Keylogging</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1057 Process Discovery</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T101249Z" creationid="Ragnar-F" creationdate="20261130T101249Z">
+        <seg>T1057 Process Discovery</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1059.003 Windows Command Shell</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T102537Z" creationid="Ragnar-F" creationdate="20261130T102537Z">
+        <seg>T1059.003 Windows Command Shell</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1070.006 Timestomp</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T102838Z" creationid="Ragnar-F" creationdate="20261130T102838Z">
+        <seg>T1070.006 Timestomp</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1071.001 Web Protocols</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T103212Z" creationid="Ragnar-F" creationdate="20261130T103212Z">
+        <seg>T1071.001 Web Protocols</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1095 Non-Application Layer Protocol</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T103312Z" creationid="Ragnar-F" creationdate="20261130T103312Z">
+        <seg>T1095 Non-Application Layer Protocol</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1112 Modify Registry</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T103747Z" creationid="Ragnar-F" creationdate="20261130T103747Z">
+        <seg>T1112 Modify Registry</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1113 Screen Capture</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T105058Z" creationid="Ragnar-F" creationdate="20261130T105058Z">
+        <seg>T1113 Screen Capture</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1115 Clipboard Data</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T105453Z" creationid="Ragnar-F" creationdate="20261130T105453Z">
+        <seg>T1115 Clipboard Data</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1134 Access Token Manipulation</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T105540Z" creationid="Ragnar-F" creationdate="20261130T105540Z">
+        <seg>T1134 Access Token Manipulation</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1497.003 Virtualization/Sandbox Evasion:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T113011Z" creationid="Ragnar-F" creationdate="20261130T113011Z">
+        <seg>T1497.003 Virtualization/Sandbox Evasion:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1547.009 Boot or Logon Autostart Execution:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T114720Z" creationid="Ragnar-F" creationdate="20261130T114720Z">
+        <seg>T1547.009 Boot or Logon Autostart Execution:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1553.002 Subvert Trust Controls:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T115824Z" creationid="Ragnar-F" creationdate="20261130T115824Z">
+        <seg>T1553.002 Subvert Trust Controls:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>T1622 Debugger Evasion</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T142750Z" creationid="Ragnar-F" creationdate="20261201T142750Z">
+        <seg>T1622 Debugger Evasion</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>TAB_ALT_SHORTCUT_CONTENT:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260902T083621Z" creationid="Ragnar-F" creationdate="20260902T083621Z">
@@ -202856,6 +204017,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230317T174828Z" creationid="Ragnar-F" creationdate="20140309T031923Z">
         <seg>Um die Ausgabe einer Befehlszeilenoperation abzurufen, können Sie eine temporäre Datei verwenden. Tests haben gezeigt, dass diese Methode bei relativ kleinen Ausgaben aufgrund von Datei-Caching sehr schnell sein kann.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Testing with AutoHotkey setup files based on v2.0.32 showed the method of packing to have no obvious impact on the rate of false positives.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T092800Z" creationid="Ragnar-F" creationdate="20261130T085627Z">
+        <seg>Tests mit AutoHotkey-Setup-Dateien auf Basis von v2.0.32 haben gezeigt, dass die Packing-Methode keinen spürbaren Einfluss auf die Rate von False Positives hat.</seg>
       </tuv>
     </tu>
     <tu>
@@ -204312,6 +205481,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260214T212231Z" creationid="Ragnar-F" creationdate="20260214T212231Z">
         <seg>Die &lt;a0&gt;TV_SetImageList&lt;/a0&gt;-Methode kann als Alternative zur &lt;a1&gt;ImageList&lt;/a1&gt;-Option verwendet werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The &lt;a0&gt;Shutdown&lt;/a0&gt; function requires the use of access token manipulation to get the shutdown privilege.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T113010Z" creationid="Ragnar-F" creationdate="20261130T113010Z">
+        <seg>Die &lt;a0&gt;Shutdown&lt;/a0&gt;-Funktion benötigt Zugriffstoken-Manipulation, um das System herunterfahren zu dürfen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -209020,6 +210197,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The analyzer flagged the functions used by &lt;a0&gt;Run&lt;/a0&gt;, &lt;a1&gt;RunWait&lt;/a1&gt; and menu options such as for opening the help file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T150301Z" creationid="Ragnar-F" creationdate="20261201T150301Z">
+        <seg>Der Analyzer hat Funktionen als verdächtig eingestuft, die von &lt;a0&gt;Run&lt;/a0&gt;, &lt;a1&gt;RunWait&lt;/a1&gt; und Menüoptionen (z.B. zum Öffnen der Hilfedatei) verwendet werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The analyzer flagged these because timing checks can be used for anti-analysis purposes.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T114719Z" creationid="Ragnar-F" creationdate="20261130T114719Z">
+        <seg>Analyzers stufen solche Zeitprüfungen als verdächtig ein, weil damit Analysen umgangen werden können.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The app can't keep up with a rapid stream of keystrokes, and you need to slow them all down.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230908T180334Z" creationid="Ragnar-F" creationdate="20221220T171021Z">
@@ -209104,6 +210297,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260214T153451Z" creationid="Ragnar-F" creationdate="20260214T153451Z">
         <seg>Der Hintergrundmischmodus ist transparent.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The base AutoHotkey executable file used to compile AutoHotkey_setup.exe has several features stripped out to reduce &lt;a0&gt;risk indicators&lt;/a0&gt; which might contribute to false positives, such as functions associated with keylogging, screen capture, network access, clipboard access, debugger evasion or access token manipulation.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T092508Z" creationid="Ragnar-F" creationdate="20261129T131543Z">
+        <seg>Die zum Kompilieren von "AutoHotkey_setup.exe" verwendete AutoHotkey-EXE-Datei wurde um mehrere Features erleichtert, um &lt;a0&gt;Risikoindikatoren&lt;/a0&gt; zu reduzieren, die False Positives auslösen könnten. Zum Beispiel Funktionen bezüglich Keylogging, Bildschirmüberwachung, Netzwerkzugriff, Zwischenablagezugriff, Debugger-Umgehung oder Zugriffstoken-Manipulation.</seg>
       </tuv>
     </tu>
     <tu>
@@ -209728,6 +210929,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230906T125707Z" creationid="Ragnar-F" creationdate="20210307T123240Z">
         <seg>Grundsätzlich sollte der Aufrufer einer Funktion vor dem Funktionsaufruf wissen, was jeder Parameter bedeutet und wie viele es gibt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The capability to launch other programs is common and probably only affects detection rate when combined with other factors, if at all.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T150951Z" creationid="Ragnar-F" creationdate="20261201T150951Z">
+        <seg>Die Fähigkeit, andere Programme zu starten, ist nichts Ungewöhnliches. Daher wirkt sich das vermutlich – wenn überhaupt – nur in Kombination mit anderen Faktoren auf die Erkennungsrate aus.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The capability to resolve an API at runtime can be detected, and is an indicator of risk because the program might be hiding which functions it imports.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T091237Z" creationid="Ragnar-F" creationdate="20261130T091237Z">
+        <seg>Die Fähigkeit, eine API zur Laufzeit aufzulösen, lässt sich feststellen. Dies gilt als Risikoindikator, da das Programm potenziell verschleiert, welche Funktionen es importiert.</seg>
       </tuv>
     </tu>
     <tu>
@@ -212884,6 +214101,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The former is used to find the taskbar for various benign purposes (check the source code for details), and the latter is used to exclude the desktop window from &lt;a0&gt;GroupAdd&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T102536Z" creationid="Ragnar-F" creationdate="20261130T102536Z">
+        <seg>Ersteres wird verwendet, um die Taskleiste für verschiedene harmlose Zwecke zu ermitteln (Einzelheiten finden Sie im Quellcode). Letzteres wird verwendet, um das Desktop-Fenster bei &lt;a0&gt;GroupAdd&lt;/a0&gt; auszuschließen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The fourth button (XButton1) and the fifth button (XButton2) might be assignable if your mouse driver allows their clicks to be &lt;a0&gt;seen&lt;/a0&gt; by the system.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230318T075442Z" creationid="Ragnar-F" creationdate="20180507T194901Z">
@@ -213156,6 +214381,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The function import was not directly flagged by the analyzer, but the presence of a loop which "logs keystrokes by polling key state" was flagged.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T100621Z" creationid="Ragnar-F" creationdate="20261130T100621Z">
+        <seg>Der Funktionsimport wurde vom Analyzer nicht direkt als verdächtig eingestuft, wohl aber die Existenz einer Schleife, die "Tastendrücke durch Abfragen des Tastenstatus protokolliert".</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The function is always &lt;a4&gt;assume-local&lt;/a4&gt;, since declarations cannot be used.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210307T190224Z" creationid="Ragnar-F" creationdate="20210307T190145Z">
@@ -213312,6 +214545,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231124T121814Z" creationid="Ragnar-F" creationdate="20210704T135058Z">
         <seg>In der Regel (sowohl in v1 als auch in v2) sind nur Leer- und Tabulatorzeichen erlaubt, aber in einigen Fällen werden andere Leerraumzeichen zugunsten von C-Laufzeitbibliothek-Konventionen toleriert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The getaddrinfo function is now linked statically rather than dynamically (an obsolete SDK header had been used for pre-XP compatibility).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T114724Z" creationid="Ragnar-F" creationdate="20261129T114724Z">
+        <seg>Die getaddrinfo-Funktion wird nun statisch statt dynamisch verlinkt (es wurde ein veralteter SDK-Header für Vor-XP-Kompatibilität verwendet).</seg>
       </tuv>
     </tu>
     <tu>
@@ -214612,6 +215853,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The methods we use are easily reversed by existing PE analyzers, but might still contribute to risk scoring by heuristics or machine learning models in some antivirus engines.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093210Z" creationid="Ragnar-F" creationdate="20261130T093210Z">
+        <seg>Die von uns verwendeten Methoden lassen sich mit herkömmlichen PE-Analyzers leicht zurückverfolgen, könnten aber dennoch bei einigen Antiviren-Engines die Risikobewertung durch Heuristiken oder Machine-Learning-Modelle beeinflussen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The minimum and maximum may be swapped to cause the arrows to move in the opposite of their normal direction.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260214T134247Z" creationid="Ragnar-F" creationdate="20140304T140328Z">
@@ -215200,6 +216449,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20171230T235457Z" creationid="Ragnar-F" creationdate="20171230T235457Z">
         <seg>Die Namen der Menüpunkte können bis zu 260 Zeichen lang sein.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The native GetKeyState function has also been associated with keylogging, but is widely used for benign purposes.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T100231Z" creationid="Ragnar-F" creationdate="20261130T100231Z">
+        <seg>Die native GetKeyState-Funktion wurde ebenfalls mit Keylogging in Verbindung gebracht, wird jedoch überwiegend für harmlose Zwecke genutzt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -217924,6 +219181,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The shortcut file is created in &lt;c0&gt;A_Programs&lt;/c0&gt; or &lt;c1&gt;A_ProgramsCommon&lt;/c1&gt;, not the Startup subfolder.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T115112Z" creationid="Ragnar-F" creationdate="20261130T115112Z">
+        <seg>Die Verknüpfungsdatei wird in &lt;c0&gt;A_Programs&lt;/c0&gt; oder &lt;c1&gt;A_ProgramsCommon&lt;/c1&gt; erstellt, nicht im Startup-Unterordner.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The shortcut key (&lt;e0&gt;ShortcutKey&lt;/e0&gt;) of a newly created shortcut will have no effect unless the shortcut file resides on the desktop or somewhere in the Start Menu.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231103T085415Z" creationid="Ragnar-F" creationdate="20230830T112112Z">
@@ -218216,6 +219481,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260921T204359Z" creationid="Ragnar-F" creationdate="20260915T134431Z">
         <seg>Das Standardfehlerdialogfenster erfordert, dass Message, Extra, File, Line und Hint &lt;a0&gt;eigene Werteigenschaften&lt;/a0&gt; sind.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The standard interpreter binaries (such as AutoHotkey64.exe) contain only common resources, such as icons, dialogs and menus.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T093557Z" creationid="Ragnar-F" creationdate="20261130T093557Z">
+        <seg>Die Standard-Interpreter-Binärdateien (wie z.B. AutoHotkey64.exe) enthalten ausschließlich gewöhnliche Ressourcen wie Symbole, Dialogfenster und Menüs.</seg>
       </tuv>
     </tu>
     <tu>
@@ -220556,6 +221829,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>There are many legitimate reasons to write to the registry, so this probably only affects detection rate when combined with other factors, if at all.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T105057Z" creationid="Ragnar-F" creationdate="20261130T105057Z">
+        <seg>Es gibt viele legitime Gründe, die Registry zu bearbeiten. Daher wirkt sich das vermutlich – wenn überhaupt – nur in Kombination mit anderen Faktoren auf die Erkennungsrate aus.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>There are many variations of this problem, such as:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230317T133815Z" creationid="Ragnar-F" creationdate="20160117T184022Z">
@@ -220912,6 +222193,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180101T004133Z" creationid="Ragnar-F" creationdate="20180101T004133Z">
         <seg>Ein Beispiel dazu finden Sie auf der &lt;a0&gt;GUI-Objekt-Seite ganz unten&lt;/a0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>There is anecdotal evidence that unsigned files are more likely to be flagged as malware.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T153856Z" creationid="Ragnar-F" creationdate="20261201T153856Z">
+        <seg>Erfahrungsberichte deuten darauf hin, dass unsignierte Dateien häufiger als Malware eingestuft werden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -221516,6 +222805,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>These are more general indicators which weren't explicitly associated with specific MITRE ATT&amp;CK&lt;s0&gt;®&lt;/s0&gt; techniques in the analyzer's output.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T145216Z" creationid="Ragnar-F" creationdate="20261201T145137Z">
+        <seg>Das sind eher allgemeine Indikatoren, die in den Berichten der Analyzers nicht ausdrücklich bestimmten Techniken von MITRE ATT&amp;CK&lt;s0&gt;®&lt;/s0&gt; zugeordnet wurden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>These are similar to XM and YM except that they refer to coordinates that were saved by having previously added a control with the word &lt;a5&gt;Section&lt;/a5&gt; in its options (the first control of the window always starts a new section, even if that word isn't specified in its options).</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230621T131022Z" creationid="Ragnar-F" creationdate="20230621T131022Z">
@@ -222060,6 +223357,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>These risk indicators were detected by running AutoHotkey executable files through PE analyzers.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T144542Z" creationid="Ragnar-F" creationdate="20261201T144542Z">
+        <seg>Diese Risikoindikatoren zeigten sich bei der Analyse von AutoHotkey-EXE-Dateien mit PE-Analyzers.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>These separators are returned by the Edit control but not by the UpDown control.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260216T175927Z" creationid="Ragnar-F" creationdate="20170614T173215Z">
@@ -222216,6 +223521,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231118T085605Z" creationid="Ragnar-F" creationdate="20210404T144924Z">
         <seg>Solche Objekte unterstützen Ad-hoc-Eigenschaften, und haben Methoden, um herauszufinden, welche Eigenschaften existieren.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>These tactics and techniques are likely what antivirus heuristics are designed to detect.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T081237Z" creationid="Ragnar-F" creationdate="20261130T081237Z">
+        <seg>Diese Taktiken und Techniken sind vermutlich genau das, worauf Antiviren-Heuristiken ausgelegt sind.</seg>
       </tuv>
     </tu>
     <tu>
@@ -223268,6 +224581,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This appeared to be pointing to &lt;a0&gt;calls within the message loop&lt;/a0&gt;, which check the modifier keystate and do not poll for keys.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T180430Z" creationid="Ragnar-F" creationdate="20261130T101249Z">
+        <seg>Wahrscheinlich sind &lt;a0&gt;Aufrufe innerhalb der Meldungsschleife&lt;/a0&gt; gemeint, die keine Tastenabfrage durchführen, sondern lediglich den Status der Modifikatortasten prüfen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This applies only to tail calls of functions and methods, not properties.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T120539Z" creationid="Ragnar-F" creationdate="20260911T120539Z">
@@ -223296,6 +224617,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230524T144626Z" creationid="Ragnar-F" creationdate="20210212T192625Z">
         <seg>Diese Methode kann auch bei AutoHotkey-fremden Mitteilungsfenstern angewendet werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This approach was likely used for compatibility with older systems.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T151347Z" creationid="Ragnar-F" creationdate="20261201T151347Z">
+        <seg>Dieser Ansatz wurde vermutlich aus Kompatibilitätsgründen mit älteren Systemen gewählt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -223916,6 +225245,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This can detect patterns which aren't as simple as importing a specific function.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T071746Z" creationid="Ragnar-F" creationdate="20261130T071338Z">
+        <seg>Dadurch lassen sich Muster erkennen, die weit über das bloße Importieren einer bestimmten Funktion hinausgehen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This can generally be applied regardless of where the uncounted reference is stored and what it is used for.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20240421T093709Z" creationid="Ragnar-F" creationdate="20240421T093709Z">
@@ -224380,6 +225717,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This document offers some potential explanations as to why this happens.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T185741Z" creationid="Ragnar-F" creationdate="20261129T185741Z">
+        <seg>Dieses Dokument liefert einige mögliche Erklärungen dafür, warum das passiert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This documentation is for v2, so choose that option or switch to the v1 documentation.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20220907T123550Z" creationid="Ragnar-F" creationdate="20220907T123550Z">
@@ -224568,6 +225913,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230719T193235Z" creationid="Ragnar-F" creationdate="20140307T194200Z">
         <seg>Und genau diese Fehlerseite wird anstelle von &lt;e0&gt;DateiName&lt;/e0&gt; gespeichert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This essentially includes C runtime functions in the executable file itself in order to make the file more portable.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T190955Z" creationid="Ragnar-F" creationdate="20261129T190955Z">
+        <seg>Dies hat praktisch den Effekt, dass C-Laufzeitfunktionen in die EXE-Datei selbst integriert werden, um die Portabilität der Datei zu verbessern.</seg>
       </tuv>
     </tu>
     <tu>
@@ -226700,6 +228053,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This is Microsoft code and not indicative of any behavior or intent of the program itself.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T191854Z" creationid="Ragnar-F" creationdate="20261129T191854Z">
+        <seg>Hierbei handelt es sich um Microsoft-Code. Allein daraus lässt sich jedoch nicht auf das Verhalten oder die Absicht des Programms schließen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This is a boon, for instance, when moving a GUI window between a large external screen with 100 % DPI and a smaller screen with 200 % DPI.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230731T112405Z" creationid="Ragnar-F" creationdate="20230620T212305Z">
@@ -226744,6 +228105,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261012T091003Z" creationid="Ragnar-F" creationdate="20260914T164048Z">
         <seg>Dies ist eine statische Methode in dem Sinne, dass sie zu einer Klasse (z.B. Object) gehört, gleichzeitig ist sie aber auch eine Instanzmethode des Klassenobjekts, das eine Instanz von Class ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is a very common action for an installer.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T115216Z" creationid="Ragnar-F" creationdate="20261130T115216Z">
+        <seg>Dies ist eine häufig vorkommende Aktion für einen Installer.</seg>
       </tuv>
     </tu>
     <tu>
@@ -227476,6 +228845,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This is implemented dynamically via &lt;a5&gt;__Get&lt;/a5&gt;; i.e. &lt;c6&gt;match.0&lt;/c6&gt; returns the captured value but does not actually exist as a property.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T184033Z" creationid="Ragnar-F" creationdate="20261129T143909Z">
+        <seg>Dies wird dynamisch via &lt;a5&gt;__Get&lt;/a5&gt; umgesetzt; das heißt, &lt;c6&gt;Match.0&lt;/c6&gt; gibt den erfassten Wert zurück, existiert aber nicht wirklich als Eigenschaft.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This is inherent to the &lt;a0&gt;EnumWindows&lt;/a0&gt; function, which most likely creates an internal list of windows in Z order before beginning enumeration.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260918T155829Z" creationid="Ragnar-F" creationdate="20260918T140640Z">
@@ -227560,6 +228937,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200620T063410Z" creationid="Ragnar-F" creationdate="20200620T063410Z">
         <seg>Dies muss angegeben werden, sobald mindestens einer der anderen Parameter verwendet wird, es sei denn, es wird &lt;c0&gt;/gui&lt;/c0&gt; verwendet.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is more likely to be detected by a sandbox than by static analysis.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T120426Z" creationid="Ragnar-F" creationdate="20261130T120426Z">
+        <seg>Dies wird eher von einer Sandbox als durch eine statische Analyse erkannt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -227840,6 +229225,54 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231117T171405Z" creationid="Ragnar-F" creationdate="20210216T113813Z">
         <seg>Dies ist hauptsächlich nützlich, wenn ahk_-Kriterien in Kombination mit Variablen angegeben werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is raised by a combination of GDI functions used by &lt;a0&gt;ImageSearch&lt;/a0&gt; and &lt;a1&gt;PixelSearch&lt;/a1&gt;, which technically do capture an image of the screen into a temporary buffer in order to perform the search.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T105451Z" creationid="Ragnar-F" creationdate="20261130T105451Z">
+        <seg>Dies wird durch eine Kombination von GDI-Funktionen ausgelöst, die von &lt;a0&gt;ImageSearch&lt;/a0&gt; und &lt;a1&gt;PixelSearch&lt;/a1&gt; verwendet werden. Technisch gesehen erfassen diese Funktionen ein Bild des Bildschirms und schreiben es in einen temporären Puffer, um die Suche durchzuführen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is raised by the presence of SetFileTime, which is called only when the script calls &lt;a0&gt;FileSetTime&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T103312Z" creationid="Ragnar-F" creationdate="20261130T103211Z">
+        <seg>Dies wird durch die Existenz von SetFileTime ausgelöst. SetFileTime wird nur aufgerufen, wenn das Skript &lt;a0&gt;FileSetTime&lt;/a0&gt; aufruft.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is raised by the presence of functions used to implement &lt;a0&gt;ListViewGetContent&lt;/a0&gt; and &lt;a1&gt;StatusBarGetText&lt;/a1&gt;, which require writing to a struct in the remote process.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T094956Z" creationid="Ragnar-F" creationdate="20261130T094928Z">
+        <seg>Dies wird durch die Existenz von Funktionen zur Umsetzung von &lt;a0&gt;ListViewGetContent&lt;/a0&gt; und &lt;a1&gt;StatusBarGetText&lt;/a1&gt; ausgelöst, da diese in eine Datenstruktur des Zielprozesses schreiben müssen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is raised by the presence of functions used to implement &lt;a0&gt;ProcessExist&lt;/a0&gt;, &lt;a1&gt;ProcessWait&lt;/a1&gt; and &lt;a2&gt;ProcessGetParent&lt;/a2&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T101635Z" creationid="Ragnar-F" creationdate="20261130T101331Z">
+        <seg>Dies wird durch die Existenz von Funktionen zur Umsetzung von &lt;a0&gt;ProcessExist&lt;/a0&gt;, &lt;a1&gt;ProcessWait&lt;/a1&gt; und &lt;a2&gt;ProcessGetParent&lt;/a2&gt; ausgelöst.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is raised by the presence of the following functions:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T095024Z" creationid="Ragnar-F" creationdate="20261130T095024Z">
+        <seg>Dies wird durch die Existenz von folgenden Funktionen ausgelöst:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is raised by the presence of the variable name &lt;a0&gt;ComSpec&lt;/a0&gt; and the functions used to implement &lt;a1&gt;Run&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T102805Z" creationid="Ragnar-F" creationdate="20261130T102805Z">
+        <seg>Dies wird durch die Existenz des Variablennamens &lt;a0&gt;ComSpec&lt;/a0&gt; und durch die Existenz von Funktionen zur Umsetzung von &lt;a1&gt;Run&lt;/a1&gt; ausgelöst:</seg>
       </tuv>
     </tu>
     <tu>
@@ -228588,6 +230021,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This may have been triggered by the strings "Shell_TrayWnd" and "Program Manager".</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T102344Z" creationid="Ragnar-F" creationdate="20261130T102344Z">
+        <seg>Dies könnte durch die Zeichenketten "Shell_TrayWnd" und "Program Manager" ausgelöst worden sein.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This may lead to unexpected results.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230316T133826Z" creationid="Ragnar-F" creationdate="20171227T181152Z">
@@ -229206,8 +230647,8 @@
       <tuv lang="en">
         <seg>This might also help us and other AutoHotkey users, as the vendor may confirm it is a false positive and fix their product to play nice with AutoHotkey.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20230317T170044Z" creationid="Ragnar-F" creationdate="20160117T200958Z">
-        <seg>Das würde auch uns und anderen AutoHotkey-Benutzern helfen, da der Hersteller diese Warnung möglicherweise als False-Positive einstuft und sein Programm so anpasst, dass es reibungslos mit AutoHotkey funktioniert.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261202T094405Z" creationid="Ragnar-F" creationdate="20160117T200958Z">
+        <seg>Das würde auch uns und anderen AutoHotkey-Benutzern helfen, da der Anbieter diese Warnung möglicherweise als False Positive einstuft und sein Programm so anpasst, dass es reibungslos mit AutoHotkey funktioniert.</seg>
       </tuv>
     </tu>
     <tu>
@@ -231332,6 +232773,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This was an error in the sandbox's recognition and likely would not affect false positive rates.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T115822Z" creationid="Ragnar-F" creationdate="20261130T115822Z">
+        <seg>Hierbei handelt es sich um einen Erkennungsfehler vonseiten der Sandbox, der vermutlich kaum Einfluss auf die False-Positive-Rate haben dürfte.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This was an unintuitive way to detect when GroupActivate fails to find any matching windows; GroupActivate's return value should be used instead.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231126T151507Z" creationid="Ragnar-F" creationdate="20210704T190730Z">
@@ -231864,6 +233313,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140303T160204Z" creationid="Ragnar-F" creationdate="20140303T160204Z">
         <seg>Time</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Time Based Checks</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T113014Z" creationid="Ragnar-F" creationdate="20261130T113014Z">
+        <seg>Time Based Checks</seg>
       </tuv>
     </tu>
     <tu>
@@ -237740,6 +239197,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Two separate functions raise this:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T143308Z" creationid="Ragnar-F" creationdate="20261201T143308Z">
+        <seg>Zwei verschiedene Funktionen lösen das aus:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Two(param1, param2) {</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180411T211608Z" creationid="Ragnar-F" creationdate="20180411T211608Z">
@@ -238320,6 +239785,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140310T125159Z" creationid="Ragnar-F" creationdate="20140310T125159Z">
         <seg>UP</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>UPX is open source and reversible.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261130T084532Z" creationid="Ragnar-F" creationdate="20261130T084532Z">
+        <seg>UPX ist Open Source und entpackbar.</seg>
       </tuv>
     </tu>
     <tu>
@@ -239664,6 +241137,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260216T163941Z" creationid="Ragnar-F" creationdate="20260216T163941Z">
         <seg>Es können bis zu zwei Tabulatorzeichen (`t) im neuen Text verwendet werden:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Up to v2.0.32, &lt;a0&gt;A_IsAdmin&lt;/a0&gt; was implemented by querying the service control manager.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T151310Z" creationid="Ragnar-F" creationdate="20261201T151310Z">
+        <seg>In v2.0.32 und niedriger erfolgte die Umsetzung von &lt;a0&gt;A_IsAdmin&lt;/a0&gt; durch Abfragen des Dienststeuerungsmanagers.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Up to v2.0.32, AutoHotkey executable files were built with the statically linked C runtime library.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T191007Z" creationid="Ragnar-F" creationdate="20261129T190121Z">
+        <seg>In v2.0.32 und niedriger wurden die EXE-Dateien von AutoHotkey mit der statisch verlinkten C-Laufzeitbibliothek erstellt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -243104,6 +244593,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261107T092749Z" creationid="Ragnar-F" creationdate="20261107T092749Z">
         <seg>Version &lt;a0&gt;&lt;c1/&gt;2.1-alpha.38&lt;c2/&gt;&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Version &lt;a0&gt;&lt;c1/&gt;2.1-alpha.40&lt;c2/&gt;&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261206T175211Z" creationid="Ragnar-F" creationdate="20261206T175211Z">
+        <seg>Version &lt;a0&gt;&lt;c1/&gt;2.1-alpha.40&lt;c2/&gt;&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -251464,6 +252961,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200622T124246Z" creationid="Ragnar-F" creationdate="20200622T124246Z">
         <seg>WindowProcAlt := DllCall(SetWindowLong, "Ptr", MeineGui.Hwnd, "Int", -4</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Windows 10 and later include the "Universal CRT".</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T200823Z" creationid="Ragnar-F" creationdate="20261129T193739Z">
+        <seg>Windows 10 und höher enthalten die "Universal CRT".</seg>
       </tuv>
     </tu>
     <tu>
@@ -268804,6 +270309,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>[PR #366]</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T085818Z" creationid="Ragnar-F" creationdate="20261121T085818Z">
+        <seg>[PR #366]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>[PR #368]</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261121T090740Z" creationid="Ragnar-F" creationdate="20261121T090740Z">
+        <seg>[PR #368]</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>[PR UX/#4]</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230623T183130Z" creationid="Ragnar-F" creationdate="20230623T183130Z">
@@ -273264,6 +274785,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180411T211556Z" creationid="Ragnar-F" creationdate="20180411T211556Z">
         <seg>FunkArray}</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>function imports, strings, code and other indicators.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T203550Z" creationid="Ragnar-F" creationdate="20261129T203550Z">
+        <seg>Funktionsimporte, Zeichenketten, Code und andere Indikatoren.</seg>
       </tuv>
     </tu>
     <tu>
@@ -285131,6 +286660,17 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231117T084538Z" creationid="Ragnar-F" creationdate="20170615T091803Z">
         <seg>Leerzeichen (Space)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="file">docs/misc/FalsePositives.htm</prop>
+      <prop type="prev">A cleaner method can be used since AutoHotkey dropped support for Windows XP and earlier.</prop>
+      <prop type="next">Code signing does not stop false positives, but the lack of a signature is almost always shown as a risk indicator.</prop>
+      <tuv lang="en">
+        <seg>Code Signing</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T153743Z" creationid="Ragnar-F" creationdate="20261201T153743Z">
+        <seg>Codesignierung</seg>
       </tuv>
     </tu>
     <tu>
