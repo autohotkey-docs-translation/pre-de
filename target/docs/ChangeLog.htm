@@ -21,6 +21,50 @@
 </ul>
 <p>Alle technischen Einzelheiten zu den Änderungen finden Sie auf <a href="https://github.com/AutoHotkey/AutoHotkey">GitHub</a>.</p>
 
+<h2 id="v2.1-alpha.40">2.1-alpha.40 - 6. Dezember 2026</h2>
+<p>Geändert: Fehlerdialogfenster zeigen nun einen Funktionsnamen an, wenn dessen geschweifte Startklammer sichtbar ist.</p>
+<p><strong>Änderungen, die nur für Alpha-Nutzer gelten:</strong></p>
+<p>Behoben: Bei einem Re-Throw wurde die Originalzeile im Fehlerdialogfenster nicht angezeigt. (fehlerhaft seit v2.1-alpha.31)</p>
+<p>Behoben: Haltepunkte bei Parameter-Standardinitialisierern. (fehlerhaft seit v2.1-alpha.39)</p>
+<p>Behoben: Importierte Funktionsreferenzen führten nicht das Modul aus.</p>
+<p>Behoben: CallbackCreate mit Parametern und Rückgabewerten vom Typ Float.</p>
+<p>Behoben: <code>a ? b() : c()</code> erlaubt nun <code>b()</code> die Rückgabe von <code>unset</code>.</p>
+<p>Behoben: Ein in einer importierten Datei befindliches #SuspendExempt hat nun keinen Einfluss mehr auf Hotkey().</p>
+
+<h2 id="v2.0.33">2.0.33 - 28. November 2026</h2>
+<p>Es wurden mehrere Änderungen vorgenommen, um <a href="misc/FalsePositives.htm">Malware False Positives</a> zu reduzieren – also um die Problematik einzudämmen, dass AutoHotkey fälschlicherweise als Malware (Schadprogramm) erkannt wird.</p>
+<p>Die EXE-Dateien von AutoHotkey sind auf eine Reihe von C-Laufzeitfunktionen angewiesen, die ursprünglich fest in jede Datei verlinkt wurden, um die Installation einer zusätzlichen Visual C++-Laufzeit zu vermeiden. AutoHotkey verlinkt nun stattdessen auf die Universal CRT, die in Windows 10 und höher als Systemkomponente vorinstalliert ist und aktualisiert wird. Für Windows 7, 8 und 8.1 siehe <a href="misc/FalsePositives.htm#crt">C-Laufzeitbibliothek</a>.</p>
+<p class="warning"><strong>Hinweis:</strong> Windows 7, 8 und 8.1 erfordern bestimmte Updates oder eine zusätzliche Installation.</p>
+<p>Die getaddrinfo-Funktion wird nun statisch statt dynamisch verlinkt (es wurde ein veralteter SDK-Header für Vor-XP-Kompatibilität verwendet).</p>
+<p><a href="Variables.htm#IsAdmin">A_IsAdmin</a> prüft nun direkt die Rechteerhöhung von Tokens, anstatt den Dienststeuerungsmanager zu öffnen (eine Behelfslösung für nicht mehr unterstützte OS-Versionen).</p>
+<p>Die zum Kompilieren von "AutoHotkey_setup.exe" verwendete AutoHotkey-EXE-Datei wurde um mehrere Features erleichtert, um <a href="misc/FalsePositives.htm#MITRE">Risikoindikatoren</a> zu reduzieren, die False Positives auslösen könnten. Zum Beispiel Funktionen bezüglich Keylogging, Bildschirmüberwachung, Netzwerkzugriff, Zwischenablagezugriff, Debugger-Umgehung oder Zugriffstoken-Manipulation.</p>
+
+<p><strong>Sonstige Änderungen:</strong></p>
+<p>Behoben: <code>#Include *Ressource</code> fragt nicht mehr das Dateisystem ab.</p>
+<p>Behoben: Zeichen mit Ordinalwerten zwischen 0xFC00 und 0xFFFF werden nicht mehr fälschlicherweise als ungültig behandelt, wenn sie am Anfang oder Ende eines RegEx-Musters oder Heuhaufens stehen [fehlerhaft seit v2.0.32].</p>
+
+<h2 id="v2.0.32">2.0.32 - 21. November 2026</h2>
+<p>Behoben: Hotkey On/Off/Toggle funktioniert nun mit AltTab-Hotkeys [fehlerhaft seit v2.0.13].</p>
+<p>Behoben: Ein undefiniertes Verhalten beim Aufruf von Format mit bestimmten fehlerhaften Platzhaltern. [PR #366]</p>
+<p>Behoben: Keine Abstürze mehr beim Abgleichen von RegEx mit ungültigem UTF-16 am Anfang oder Ende einer Zeichenkette oder eines Musters.</p>
+<p>Behoben: Kein Einfrieren mehr, wenn ein Debugger-Client sich ohne Senden von <code>detach</code>/<code>stop</code> trennt. [PR #368]</p>
+<p>Behoben: Debugger-Befehl <code>source</code> stoppt nun am Dateiende, wenn <code>-e</code> weggelassen wird. [PR #368]</p>
+<p>Behoben: Debugger korrumpierte große Werte, die von <code>property_value</code> zurückgegeben wurden.</p>
+<p>Behoben: Hotstring-Option S führte dazu, dass das nächste Zeichen ignoriert wurde (z.B. <code>:S*:a::b</code> ignorierte <code>*</code>).</p>
+<p>Behoben: Hotstrings und #Hotstring ignorierten ungültige Optionen.</p>
+
+<h2 id="v2.1-alpha.39">2.1-alpha.39 - 14. November 2026</h2>
+<p>Geändert: Funktionsdefinitionen werden nun von der äußeren Zeilenliste separiert. Zeilen außerhalb der aktuellen Funktion werden nicht mehr in Fehlerdialogfenstern angezeigt. Funktionskörper, die während der Ausführung des äußeren Blocks erreicht werden, müssen nicht mehr zur Laufzeit behandelt werden und werden nicht zu ListLines hinzugefügt.</p>
+<p><strong>Änderungen, die nur für Alpha-Nutzer gelten:</strong></p>
+<p>Behoben: Funktionsdefinitionsausdrücke dürfen nun unter if/else/etc. verwendet werden.</p>
+<p>Behoben: Importauflösung in verschachtelten Funktionen, die #Import nicht verwenden.</p>
+<p>Behoben: WinGetTransparent gibt nun explizit "" statt leer-ungesetzt zurück.</p>
+<p>Behoben: Es wird nun weder eine inkorrekte Zeile angezeigt, noch kommt es zu einem Absturz, wenn bei aufeinanderfolgenden Funktionsdefinitionen eine davon einen Ladezeitfehler auslöst [#370].</p>
+<p>Behoben: Mehrere Regressionen bezüglich Strukturen [#371, #372, #373, #374, #376, #377, #378, #379, #380].</p>
+<p>Behoben: Ein in einer Funktion befindliches #Import löste Platzhalterexporte anderer Module falsch auf [#375].</p>
+<p>Behoben: Ein Referenzzählungsfehler in Modul.__Ref (<code>&amp;Modul.Var</code>) [#381].</p>
+<p>Behoben: Standard-GUI-Schriftgröße, wenn aktuelle DPI != Anmelde-DPI.</p>
+
 <h2 id="v2.1-alpha.38">2.1-alpha.38 - 7. November 2026</h2>
 <p><strong>Änderungen, die nur für Alpha-Nutzer gelten:</strong></p>
 <p>Geändert: ObjCreateWithDataPtr und Struct.At erlauben nun ein Objekt mit einer Ptr-Eigenschaft.</p>
