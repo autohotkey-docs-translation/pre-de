@@ -44221,6 +44221,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a1&gt;#Hotstring Options&lt;/a1&gt;, &lt;a2&gt;#InputLevel&lt;/a2&gt;, &lt;a3&gt;#MaxThreadsBuffer&lt;/a3&gt;, &lt;a4&gt;#MaxThreadsPerHotkey&lt;/a4&gt;, &lt;a5&gt;#SuspendExempt&lt;/a5&gt; and &lt;a6&gt;#UseHook&lt;/a6&gt; apply to &lt;a7&gt;hotkey definitions&lt;/a7&gt; and &lt;a8&gt;hotstring definitions&lt;/a8&gt; only within the current module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T212215Z" creationid="Ragnar-F" creationdate="20270101T212215Z">
+        <seg>&lt;a1&gt;#Hotstring Optionen&lt;/a1&gt;, &lt;a2&gt;#InputLevel&lt;/a2&gt;, &lt;a3&gt;#MaxThreadsBuffer&lt;/a3&gt;, &lt;a4&gt;#MaxThreadsPerHotkey&lt;/a4&gt;, &lt;a5&gt;#SuspendExempt&lt;/a5&gt; und &lt;a6&gt;#UseHook&lt;/a6&gt; werden nur auf &lt;a7&gt;Hotkey-Definitionen&lt;/a7&gt; und &lt;a8&gt;Hotstring-Definitionen&lt;/a8&gt; innerhalb des aktuellen Moduls angewendet.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a1&gt;#StructPack&lt;/a1&gt; does not affect classes defined outside the current module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T213358Z" creationid="Ragnar-F" creationdate="20270101T213358Z">
+        <seg>&lt;a1&gt;#StructPack&lt;/a1&gt; hat keinen Einfluss auf Klassen, die außerhalb des aktuellen Moduls definiert sind.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a1&gt;A_InitialWorkingDir&lt;/a1&gt; contains the working directory which was set by the process which launched AutoHotkey.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210725T074530Z" creationid="Ragnar-F" creationdate="20210725T074530Z">
@@ -49775,7 +49791,7 @@
       <tuv lang="en">
         <seg>&lt;e0&gt;Body&lt;/e0&gt;, sometimes referred to as an auto-execute section.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20260918T161004Z" creationid="Ragnar-F" creationdate="20260918T161004Z">
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T210417Z" creationid="Ragnar-F" creationdate="20260918T161004Z">
         <seg>&lt;e0&gt;Körper&lt;/e0&gt;, der manchmal auch als automatischer Ausführungsbereich bezeichnet wird.</seg>
       </tuv>
     </tu>
@@ -50311,7 +50327,7 @@
       <tuv lang="en">
         <seg>&lt;e0&gt;Global namespace&lt;/e0&gt; for variables, functions and classes.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20260918T160809Z" creationid="Ragnar-F" creationdate="20260918T160809Z">
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T210412Z" creationid="Ragnar-F" creationdate="20260918T160809Z">
         <seg>&lt;e0&gt;Globalen Namensraum&lt;/e0&gt; für Variablen, Funktionen und Klassen.</seg>
       </tuv>
     </tu>
@@ -56221,6 +56237,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;s0&gt;#Import &lt;s1&gt;Export&lt;/s1&gt;&lt;/s0&gt; ModuleName &lt;s2&gt;&lt;s3&gt;as&lt;/s3&gt; ModuleAlias&lt;/s2&gt; &lt;s4&gt;*Option&lt;/s4&gt; &lt;s5&gt;{ *, ExportName ... }&lt;/s5&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T193236Z" creationid="Ragnar-F" creationdate="20270101T193210Z">
+        <seg>&lt;s0&gt;#Import &lt;s1&gt;Export&lt;/s1&gt;&lt;/s0&gt; ModulName &lt;s2&gt;&lt;s3&gt;as&lt;/s3&gt; ModulAlias&lt;/s2&gt; &lt;s4&gt;*Option&lt;/s4&gt; &lt;s5&gt;{ *, ExportName ... }&lt;/s5&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;s0&gt;#Import &lt;s1&gt;Export&lt;/s1&gt;&lt;/s0&gt; ModuleName &lt;s2&gt;&lt;s3&gt;as&lt;/s3&gt; ModuleAlias&lt;/s2&gt; &lt;s4&gt;{ *, ExportName ... }&lt;/s4&gt;</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260913T114754Z" creationid="Ragnar-F" creationdate="20260913T114742Z">
@@ -56273,6 +56297,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260913T133959Z" creationid="Ragnar-F" creationdate="20260913T133954Z">
         <seg>&lt;s0&gt;#Module&lt;/s0&gt; ModulName</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s0&gt;#Module&lt;/s0&gt; ModuleName &lt;s1&gt;*Option&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201808Z" creationid="Ragnar-F" creationdate="20270101T201800Z">
+        <seg>&lt;s0&gt;#Module&lt;/s0&gt; ModulName &lt;s1&gt;*Option&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -65253,6 +65285,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T202929Z" creationid="Ragnar-F" creationdate="20270101T202929Z">
+        <seg>&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;s1&gt;\b&lt;/s1&gt; is used to exclude incomplete words in matches such as &lt;e2&gt;The quic&lt;/e2&gt;, &lt;e3&gt;The qui&lt;/e3&gt;, &lt;e4&gt;The qu&lt;/e4&gt;, etc.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230809T130018Z" creationid="Ragnar-F" creationdate="20140311T002746Z">
@@ -65489,6 +65529,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260921T131034Z" creationid="Ragnar-F" creationdate="20260921T131034Z">
         <seg>&lt;s4&gt;[v2.1-alpha.22+]&lt;/s4&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s4&gt;[v2.1-alpha.41+]&lt;/s4&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T204202Z" creationid="Ragnar-F" creationdate="20270101T204202Z">
+        <seg>&lt;s4&gt;[v2.1-alpha.41+]&lt;/s4&gt;:</seg>
       </tuv>
     </tu>
     <tu>
@@ -68329,6 +68377,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210212T164414Z" creationid="Ragnar-F" creationdate="20210212T164414Z">
         <seg>Ein modales Eingabefenster hindert den Benutzer daran, mit dem GUI-Fenster zu interagieren, bis er das Eingabefenster wieder schließt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A module can be imported by just its name only within the same group, but can be imported anywhere by a path-qualified name of the form "Path:ModuleName".</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T215812Z" creationid="Ragnar-F" creationdate="20270101T215812Z">
+        <seg>Ein Modul kann nur innerhalb derselben Gruppe allein über seinen Namen importiert werden; von überall sonst aus erfolgt der Import über einen pfadqualifizierten Namen in Form "Pfad:ModulName".</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A module is a subdivision of the script.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T204413Z" creationid="Ragnar-F" creationdate="20270101T204413Z">
+        <seg>Ein Modul ist ein Teilbereich des Skripts.</seg>
       </tuv>
     </tu>
     <tu>
@@ -102311,7 +102375,7 @@
       <tuv lang="en">
         <seg>Each module has its own:</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20260918T160748Z" creationid="Ragnar-F" creationdate="20260918T160748Z">
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T210407Z" creationid="Ragnar-F" creationdate="20260918T160748Z">
         <seg>Jedes Modul hat einen eigenen:</seg>
       </tuv>
     </tu>
@@ -102601,6 +102665,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260913T173125Z" creationid="Ragnar-F" creationdate="20260913T173125Z">
         <seg>Jedes Strukturfeld, das innerhalb einer Klassendefinition deklariert ist, verwendet den Pack-Wert, der von der jüngsten #StructPack-Direktive innerhalb der aktuellen Klasse, der umschließenden Klasse oder des Moduls gesetzt wurde.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Each sub-module must have a name unique within the group.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T214259Z" creationid="Ragnar-F" creationdate="20270101T214259Z">
+        <seg>Jedes Untermodul muss einen einzigartigen Namen innerhalb der Gruppe haben.</seg>
       </tuv>
     </tu>
     <tu>
@@ -115181,6 +115253,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>For example, &lt;c2&gt;#Hotstring T&lt;/c2&gt; affects subsequent hotstrings within the current module, but does not affect double-colon hotstrings in other modules.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T192102Z" creationid="Ragnar-F" creationdate="20270101T192102Z">
+        <seg>Zum Beispiel beeinflusst &lt;c2&gt;#Hotstring T&lt;/c2&gt; nachfolgende Hotstrings innerhalb des aktuellen Moduls, nicht jedoch Doppelpunktpaar-Hotstrings in anderen Modulen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>For example, &lt;c2&gt;(x + 1) ? y : z&lt;/c2&gt; and &lt;c3&gt;x+1 ? y : z &lt;/c3&gt; are expression statements but &lt;c4&gt;x + 1 ? y : z&lt;/c4&gt; is a function call statement.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230624T203641Z" creationid="Ragnar-F" creationdate="20190506T175405Z">
@@ -118649,6 +118729,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260214T081021Z" creationid="Ragnar-F" creationdate="20260214T081021Z">
         <seg>Bei horizontalen Fortschrittsbalken ist die Dicke des Balkens identisch zur Höhe des Steuerelements.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>For hotkeys, the &lt;c5&gt;T&lt;/c5&gt; option overrides the default; but hotstrings use &lt;c6&gt;T&lt;/c6&gt; for a different purpose and have no option to override this setting.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201753Z" creationid="Ragnar-F" creationdate="20270101T201753Z">
+        <seg>Bei Hotkeys überschreibt die &lt;c6&gt;T&lt;/c6&gt;-Option die Standardeinstellung; Hotstrings verwenden &lt;c5&gt;T&lt;/c5&gt; für etwas anderes und haben keine Option zum Überschreiben dieser Einstellung.</seg>
       </tuv>
     </tu>
     <tu>
@@ -134229,6 +134317,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>If neither option is used, the current module attempts to run the imported module prior to executing its own body, or the first time an imported name is referenced.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201204Z" creationid="Ragnar-F" creationdate="20270101T201204Z">
+        <seg>Wenn keine dieser Optionen verwendet wird, versucht das aktuelle Modul, das importierte Modul auszuführen, bevor es seinen eigenen Körper ausführt oder sobald zum ersten Mal ein importierter Name referenziert wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>If no &lt;e0&gt;Call&lt;/e0&gt; is defined or inherited, &lt;e1&gt;Get&lt;/e1&gt; may be called to retrieve a function object, which is then called.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210307T165942Z" creationid="Ragnar-F" creationdate="20210307T165942Z">
@@ -140393,6 +140489,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230927T083039Z" creationid="Ragnar-F" creationdate="20210508T102500Z">
         <seg>Wenn Exit direkt in so einer Funktion (oder in &lt;a5&gt;globalem Code&lt;/a5&gt;) verwendet wird, ist Exit äquivalent zu &lt;a6&gt;Return&lt;/a6&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If used in the __Main module, they can also affect the defaults of the &lt;a9&gt;Hotkey&lt;/a9&gt; and &lt;a10&gt;Hotstring&lt;/a10&gt; functions, which are not affected by directives in other modules.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T212927Z" creationid="Ragnar-F" creationdate="20270101T212927Z">
+        <seg>Wenn diese im __Main-Modul verwendet werden, beeinflussen sie auch die Standardeinstellungen der Funktionen &lt;a9&gt;Hotkey&lt;/a9&gt; und &lt;a10&gt;Hotstring&lt;/a10&gt;, die von Direktiven in anderen Modulen nicht beeinflusst werden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -147709,6 +147813,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>It can be overridden with the &lt;c4&gt;B&lt;/c4&gt; option.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201720Z" creationid="Ragnar-F" creationdate="20270101T201720Z">
+        <seg>Dies kann mit der &lt;c4&gt;B&lt;/c4&gt;-Option überschrieben werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>It can be replicated in script easily:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231130T123141Z" creationid="Ragnar-F" creationdate="20210706T115717Z">
@@ -153413,6 +153525,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Literally specify &lt;c1&gt;*NoRun&lt;/c1&gt; or &lt;c2&gt;*Lazy&lt;/c2&gt; to prevent the sub-module from automatically running after __Init runs.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T202143Z" creationid="Ragnar-F" creationdate="20270101T202143Z">
+        <seg>Geben Sie &lt;c1&gt;*NoRun&lt;/c1&gt; oder &lt;c2&gt;*Lazy&lt;/c2&gt; an, um zu verhindern, dass das Untermodul nach dem Ausführen von __Init automatisch ausgeführt wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Ln</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20160802T170556Z" creationid="Ragnar-F" creationdate="20160802T170556Z">
@@ -157377,6 +157497,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261006T123114Z" creationid="Ragnar-F" creationdate="20261006T123114Z">
         <seg>Module-Klasse</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Module Group &lt;s0&gt;[v2.1-alpha.21+]&lt;/s0&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T213414Z" creationid="Ragnar-F" creationdate="20270101T213406Z">
+        <seg>Modulgruppe &lt;s0&gt;[v2.1-alpha.21+]&lt;/s0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -171725,6 +171853,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>One of the following option keywords, optionally with a leading asterisk (&lt;c1&gt;*&lt;/c1&gt;):</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T193737Z" creationid="Ragnar-F" creationdate="20270101T193737Z">
+        <seg>Eines der folgenden Wörter, optional vorangestellt mit einem Sternchen (&lt;c1&gt;*&lt;/c1&gt;):</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>One of the following strings:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200606T175028Z" creationid="Ragnar-F" creationdate="20200606T175028Z">
@@ -172001,6 +172137,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153821Z" creationid="Ragnar-F" creationdate="20270101T153821Z">
         <seg>Nur Direktiven im __Main-Modul haben diesen Effekt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Only directives within the __Main module affect the default options for this function.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T204335Z" creationid="Ragnar-F" creationdate="20270101T204335Z">
+        <seg>Nur Direktiven innerhalb des __Main-Moduls haben Einfluss auf die Standardoptionen dieser Funktion.</seg>
       </tuv>
     </tu>
     <tu>
@@ -172729,6 +172873,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230704T140426Z" creationid="Ragnar-F" creationdate="20230704T140426Z">
         <seg>Optionen (Groß-/Kleinschreibung-sensitiv)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Options are tracked separately for each &lt;a1&gt;module&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T191005Z" creationid="Ragnar-F" creationdate="20270101T191005Z">
+        <seg>Optionen werden für jedes &lt;a1&gt;Modul&lt;/a1&gt; getrennt verwaltet.</seg>
       </tuv>
     </tu>
     <tu>
@@ -189789,6 +189941,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>See &lt;a0&gt;Execution&lt;/a0&gt; for further details.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201243Z" creationid="Ragnar-F" creationdate="20270101T201243Z">
+        <seg>Weitere Informationen finden Sie unter &lt;a0&gt;Ausführung&lt;/a0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>See &lt;a0&gt;Expressions&lt;/a0&gt; for a structured overview and further explanation.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230824T072443Z" creationid="Ragnar-F" creationdate="20171230T131942Z">
@@ -190601,6 +190761,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230419T103532Z" creationid="Ragnar-F" creationdate="20140303T132518Z">
         <seg>Siehe &lt;a3&gt;Code Page Identifiers&lt;/a3&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>See &lt;a3&gt;Execution&lt;/a3&gt; for further details.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T202926Z" creationid="Ragnar-F" creationdate="20270101T202926Z">
+        <seg>Weitere Informationen finden Sie unter &lt;a3&gt;Ausführung&lt;/a3&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -200909,6 +201077,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>State or settings related to certain directives.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T210424Z" creationid="Ragnar-F" creationdate="20270101T210245Z">
+        <seg>Zustand oder eigene Einstellungen bezüglich bestimmter Direktiven.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Statement</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20171226T213222Z" creationid="Ragnar-F" creationdate="20171226T213222Z">
@@ -210797,6 +210973,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The asterisk is optional.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T202151Z" creationid="Ragnar-F" creationdate="20270101T202151Z">
+        <seg>Das Sternchen ist optional.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The asterisk must immediately precede the closing parenthesis at the end of the function's parameter list.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20171228T141528Z" creationid="Ragnar-F" creationdate="20171228T141528Z">
@@ -212877,6 +213061,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The effect is limited to the current module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T203210Z" creationid="Ragnar-F" creationdate="20270101T203210Z">
+        <seg>Der Effekt beschränkt sich auf das aktuelle Modul.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The effect is similar to pasting by pressing &lt;k0&gt;Ctrl&lt;/k0&gt;+&lt;k1&gt;V&lt;/k1&gt;, but this function does not affect the contents of the &lt;a2&gt;clipboard&lt;/a2&gt; or require the control to have the keyboard focus.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230925T175359Z" creationid="Ragnar-F" creationdate="20180815T081812Z">
@@ -213481,6 +213673,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20151003T142743Z" creationid="Ragnar-F" creationdate="20140316T140351Z">
         <seg>Der letzte umgekehrte Schrägstrich wird weggelassen (auch bei Stammverzeichnissen).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The final set of options in effect at the end of the __Main module become the initial defaults for the &lt;a3&gt;Hotstring&lt;/a3&gt; function, regardless of which module it is called from.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T193204Z" creationid="Ragnar-F" creationdate="20270101T193204Z">
+        <seg>Die am Ende des __Main-Moduls geltenden Optionen bilden die anfänglichen Standardwerte für die &lt;a3&gt;Hotstring&lt;/a3&gt;-Funktion, unabhängig davon, in welchem Modul die Funktion aufgerufen wird.</seg>
       </tuv>
     </tu>
     <tu>
@@ -215341,6 +215541,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The initial default options are as set by the &lt;a2&gt;#Hotstring&lt;/a2&gt; directive.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T204133Z" creationid="Ragnar-F" creationdate="20270101T204133Z">
+        <seg>Die anfänglichen Standardoptionen sind jene, die via &lt;a2&gt;#Hotstring&lt;/a2&gt;-Direktive festgelegt wurden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The initial focus is still set to the first input-capable control with the WS_TABSTOP style (as per default message processing by the system), unless that's a Button control, in which case focus is now shifted to the Default button.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210706T100723Z" creationid="Ragnar-F" creationdate="20210706T100723Z">
@@ -215649,6 +215857,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231117T173117Z" creationid="Ragnar-F" creationdate="20210216T114654Z">
         <seg>Das zuletzt gefundene Fenster kann von allen fensterspezifischen Funktionen außer &lt;a0&gt;WinWait&lt;/a0&gt;, &lt;a1&gt;WinActivateBottom&lt;/a1&gt;, &lt;a2&gt;GroupAdd&lt;/a2&gt;, &lt;a3&gt;WinGetCount&lt;/a3&gt; und &lt;a4&gt;WinGetList&lt;/a4&gt; verwendet werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The last occurrence of this directive (&lt;s2&gt;[v2.1-alpha.41+]&lt;/s2&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T203248Z" creationid="Ragnar-F" creationdate="20270101T203248Z">
+        <seg>Das letzte Vorkommen dieser Direktive (&lt;s2&gt;[v2.1-alpha.41+]&lt;/s2&gt;:</seg>
       </tuv>
     </tu>
     <tu>
@@ -216657,6 +216873,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230815T163325Z" creationid="Ragnar-F" creationdate="20230815T163325Z">
         <seg>Der Name (oder ein Präfix des Namens) des Top-Level-Menüpunkts, z.B. &lt;c0&gt;"Datei"&lt;/c0&gt;, &lt;c1&gt;"Bearbeiten"&lt;/c1&gt;, &lt;c2&gt;"Ansicht"&lt;/c2&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The name &lt;c1&gt;__Init&lt;/c1&gt; is reserved for the initial module of each group.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T214516Z" creationid="Ragnar-F" creationdate="20270101T214516Z">
+        <seg>Der Name &lt;c1&gt;__Init&lt;/c1&gt; ist für das initiale Modul jeder Gruppe reserviert.</seg>
       </tuv>
     </tu>
     <tu>
@@ -219173,6 +219397,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The same options are used regardless of which &lt;a3&gt;module&lt;/a3&gt; the function is called from.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T204201Z" creationid="Ragnar-F" creationdate="20270101T204201Z">
+        <seg>Es werden dieselben Optionen verwendet, unabhängig davon, in welchem &lt;a3&gt;Modul&lt;/a3&gt; die Funktion aufgerufen wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The same syntax is used as for normal function calls; the only apparent difference is that certain error-checking is performed at load time for non-dynamic calls but only at run time for dynamic calls.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230910T104821Z" creationid="Ragnar-F" creationdate="20210307T121455Z">
@@ -221569,6 +221801,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230709T113921Z" creationid="Ragnar-F" creationdate="20140307T172756Z">
         <seg>Der Wert von pi (ca. 3.141592653589793) ist das 4-fache von Arkustangens 1.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The value of the last occurrence of this directive (&lt;s2&gt;[v2.1-alpha.41+]&lt;/s2&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201428Z" creationid="Ragnar-F" creationdate="20270101T201352Z">
+        <seg>Der Wert des letzten Vorkommens dieser Direktive (&lt;s2&gt;[v2.1-alpha.41+]&lt;/s2&gt;:</seg>
       </tuv>
     </tu>
     <tu>
@@ -226049,6 +226289,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230722T090410Z" creationid="Ragnar-F" creationdate="20180212T002718Z">
         <seg>Diese Kopie wird vom System zerstört, wenn das Skript beendet wird, wodurch andere Skripte nicht mehr darauf zugreifen können.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This corresponds to the Hotkey function's &lt;c5&gt;I&lt;/c5&gt; option, but the Hotstring function has no such option.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201551Z" creationid="Ragnar-F" creationdate="20270101T201551Z">
+        <seg>Dies entspricht der &lt;c5&gt;I&lt;/c5&gt;-Option der Hotkey-Funktion. Die Hotstring-Funktion hat keine derartige Option.</seg>
       </tuv>
     </tu>
     <tu>
@@ -248793,6 +249041,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20220208T081702Z" creationid="Ragnar-F" creationdate="20190510T173938Z">
         <seg>Wenn eine ListView diesen Style verwendet, wird die LVN_GETINFOTIP-Benachrichtigung an das übergeordnete Fenster gesendet, bevor der Tooltip eines Elements angezeigt wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>When a module is loaded from file, either as the main script file or with the #Import directive, it forms a module group encompassing the module itself and all &lt;a0&gt;sub-modules&lt;/a0&gt; defined within the file or an included file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T214207Z" creationid="Ragnar-F" creationdate="20270101T214207Z">
+        <seg>Wenn ein Modul aus einer Datei geladen wird, entweder als Hauptskriptdatei oder mit der #Import-Direktive, wird eine Modulgruppe erstellt, die das Modul selbst sowie alle &lt;a0&gt;Untermodule&lt;/a0&gt;, die in dieser Datei oder einer inkludierten Datei definiert sind, umfasst.</seg>
       </tuv>
     </tu>
     <tu>
@@ -278797,10 +279053,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>it affects all hotkeys and hotstrings between it and the next #InputLevel directive (&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201317Z" creationid="Ragnar-F" creationdate="20270101T201317Z">
+        <seg>d.h. sie beeinflusst nur Hotkeys und Hotstrings, die zwischen dieser und der nächsten #InputLevel-Direktive liegen (&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>it affects all hotkeys and hotstrings between it and the next #InputLevel directive.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230821T093433Z" creationid="Ragnar-F" creationdate="20140313T161045Z">
         <seg>d.h. sie beeinflusst nur Hotkeys und Hotstrings, die zwischen dieser und der nächsten #InputLevel-Direktive liegen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>it affects all hotkeys and hotstrings between it and the next #MaxThreadsPerHotkey directive (&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201746Z" creationid="Ragnar-F" creationdate="20270101T201746Z">
+        <seg>d.h. sie beeinflusst nur Hotkeys und Hotstrings, die zwischen dieser und der nächsten #MaxThreadsPerHotkey-Direktive liegen (&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
       </tuv>
     </tu>
     <tu>
@@ -278817,6 +279089,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230821T093638Z" creationid="Ragnar-F" creationdate="20200612T104908Z">
         <seg>d.h. sie beeinflusst nur Hotkeys und Hotstrings, die sich im Skript physisch darunter befinden, bis zur nächsten #HotIf-Direktive.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>it affects all hotkeys between it and the next #MaxThreadsBuffer directive (&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201614Z" creationid="Ragnar-F" creationdate="20270101T201614Z">
+        <seg>d.h. sie beeinflusst nur Hotkeys, die zwischen dieser und der nächsten #MaxThreadsBuffer-Direktive liegen (&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>it affects all hotkeys between it and the next #UseHook directive (&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T203225Z" creationid="Ragnar-F" creationdate="20270101T203225Z">
+        <seg>d.h. sie beeinflusst nur Hotkeys, die zwischen dieser und der nächsten #UseHook-Direktive liegen (&lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;:</seg>
       </tuv>
     </tu>
     <tu>
@@ -284298,6 +284586,38 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20201103T143553Z" creationid="Ragnar-F" creationdate="20200809T073416Z">
         <seg>windows := ""</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>within the __Main module) also applies to every hotkey created by the &lt;a3&gt;Hotkey&lt;/a3&gt; function.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T203349Z" creationid="Ragnar-F" creationdate="20270101T203349Z">
+        <seg>innerhalb des __Main-Moduls) hat zudem Einfluss auf jeden Hotkey, der mit der &lt;a3&gt;Hotkey&lt;/a3&gt;-Funktion erstellt wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>within the __Main module) also becomes the default for hotkeys and hotstrings created by the &lt;a3&gt;Hotkey&lt;/a3&gt; and &lt;a4&gt;Hotstring&lt;/a4&gt; functions.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201533Z" creationid="Ragnar-F" creationdate="20270101T201533Z">
+        <seg>innerhalb des __Main-Moduls) wird zudem zur Standardeinstellung für Hotkeys und Hotstrings, die mit den Funktionen &lt;a3&gt;Hotkey&lt;/a3&gt; und &lt;a4&gt;Hotstring&lt;/a4&gt; erstellt werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>within the __Main module) also becomes the default for hotkeys created by the &lt;a3&gt;Hotkey&lt;/a3&gt; function.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201714Z" creationid="Ragnar-F" creationdate="20270101T201714Z">
+        <seg>innerhalb des __Main-Moduls) wird zudem zur Standardeinstellung für Hotkeys, die mit der &lt;a3&gt;Hotkey&lt;/a3&gt;-Funktion erstellt werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>within the same module).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T201339Z" creationid="Ragnar-F" creationdate="20270101T201339Z">
+        <seg>innerhalb desselben Moduls).</seg>
       </tuv>
     </tu>
     <tu>
