@@ -6062,6 +6062,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>#InputLevel 2</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T095918Z" creationid="Ragnar-F" creationdate="20270101T095918Z">
+        <seg>#InputLevel 2</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>#InstallKeybdHook</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140305T161049Z" creationid="Ragnar-F" creationdate="20140305T161049Z">
@@ -11922,6 +11930,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261129T105116Z" creationid="Ragnar-F" creationdate="20261129T105116Z">
         <seg>2.0.33 - 28. November 2026</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>2.0.34 - December 11, 2026</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261211T130951Z" creationid="Ragnar-F" creationdate="20261211T130951Z">
+        <seg>2.0.34 - 11. Dezember 2026</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>2.0.35 - December 19, 2026</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T141955Z" creationid="Ragnar-F" creationdate="20270101T141955Z">
+        <seg>2.0.35 - 19. Dezember 2026</seg>
       </tuv>
     </tu>
     <tu>
@@ -19217,6 +19241,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>; Has no effect because it is overridden below.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T100008Z" creationid="Ragnar-F" creationdate="20270101T100008Z">
+        <seg>; Wirkungslos, da es unten überschrieben wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>; Have an "Enter" keystroke open the selected reminder rather than snoozing it.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230402T134918Z" creationid="Ragnar-F" creationdate="20180410T220742Z">
@@ -19510,6 +19542,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260310T103209Z" creationid="Ragnar-F" creationdate="20260310T102002Z">
         <seg>; Wenn das Objekt nicht der Event-Sink der Gui ist, kann es auch wie unten erfolgen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>; If there are many lines between these two sets of hotkeys,</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T100819Z" creationid="Ragnar-F" creationdate="20270101T100819Z">
+        <seg>; Sind viele Zeilen zwischen diesen beiden Gruppen von Hotkeys,</seg>
       </tuv>
     </tu>
     <tu>
@@ -23320,6 +23360,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231002T094215Z" creationid="Ragnar-F" creationdate="20180411T104829Z">
         <seg>; Dateinamen in der Titelleiste anzeigen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>; Show how the directives have applied (see Level).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T095913Z" creationid="Ragnar-F" creationdate="20270101T095913Z">
+        <seg>; Zeigt, wie die Direktiven angewendet wurden (siehe Level).</seg>
       </tuv>
     </tu>
     <tu>
@@ -28175,6 +28223,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230814T184011Z" creationid="Ragnar-F" creationdate="20230814T184011Z">
         <seg>; it</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>; it can be very important that the setting was reverted above.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T100839Z" creationid="Ragnar-F" creationdate="20270101T100839Z">
+        <seg>; kann es sehr wichtig sein, dass die Einstellung oben zurückgesetzt wurde.</seg>
       </tuv>
     </tu>
     <tu>
@@ -34621,6 +34677,30 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;#HotIf&lt;/a0&gt; and &lt;a1&gt;#SuspendExempt&lt;/a1&gt; do not affect run-time defaults.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153900Z" creationid="Ragnar-F" creationdate="20270101T153900Z">
+        <seg>&lt;a0&gt;#HotIf&lt;/a0&gt; und &lt;a1&gt;#SuspendExempt&lt;/a1&gt; haben keinen Einfluss auf Standardeinstellungen während der Skriptausführung.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;#HotIf&lt;/a0&gt;, &lt;a1&gt;#InputLevel&lt;/a1&gt;, &lt;a2&gt;#MaxThreadsPerHotkey&lt;/a2&gt; and &lt;a3&gt;#SuspendExempt&lt;/a3&gt; also affect hotstring definitions.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T093945Z" creationid="Ragnar-F" creationdate="20270101T093945Z">
+        <seg>&lt;a0&gt;#HotIf&lt;/a0&gt;, &lt;a1&gt;#InputLevel&lt;/a1&gt;, &lt;a2&gt;#MaxThreadsPerHotkey&lt;/a2&gt; und &lt;a3&gt;#SuspendExempt&lt;/a3&gt; beeinflussen auch Hotstring-Definitionen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;#HotIf&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T082726Z" creationid="Ragnar-F" creationdate="20270101T082726Z">
+        <seg>&lt;a0&gt;#HotIf&lt;/a0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;#HotIfTimeout&lt;/a0&gt; may be used to override the default timeout value.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230911T095337Z" creationid="Ragnar-F" creationdate="20200612T113530Z">
@@ -34685,6 +34765,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;#InputLevel&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T082756Z" creationid="Ragnar-F" creationdate="20270101T082756Z">
+        <seg>&lt;a0&gt;#InputLevel&lt;/a0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;#MaxThreads&lt;/a0&gt; and &lt;a1&gt;#MaxThreadsPerHotkey&lt;/a1&gt; no longer make exceptions for any subroutine whose first line is one of the following functions:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210725T074440Z" creationid="Ragnar-F" creationdate="20210725T074440Z">
@@ -34709,10 +34797,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;#MaxThreadsBuffer&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083026Z" creationid="Ragnar-F" creationdate="20270101T083026Z">
+        <seg>&lt;a0&gt;#MaxThreadsBuffer&lt;/a0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;#MaxThreadsPerHotkey&lt;/a0&gt;, &lt;a1&gt;Threads&lt;/a1&gt;, &lt;a2&gt;A_MaxHotkeysPerInterval&lt;/a2&gt;, &lt;a3&gt;ListHotkeys&lt;/a3&gt;</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210404T075533Z" creationid="Ragnar-F" creationdate="20210404T075533Z">
         <seg>&lt;a0&gt;#MaxThreadsPerHotkey&lt;/a0&gt;, &lt;a1&gt;Threads&lt;/a1&gt;, &lt;a2&gt;A_MaxHotkeysPerInterval&lt;/a2&gt;, &lt;a3&gt;ListHotkeys&lt;/a3&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;#MaxThreadsPerHotkey&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083140Z" creationid="Ragnar-F" creationdate="20270101T083140Z">
+        <seg>&lt;a0&gt;#MaxThreadsPerHotkey&lt;/a0&gt;:</seg>
       </tuv>
     </tu>
     <tu>
@@ -34789,10 +34893,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;#SuspendExempt&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083519Z" creationid="Ragnar-F" creationdate="20270101T083519Z">
+        <seg>&lt;a0&gt;#SuspendExempt&lt;/a0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;#UseHook&lt;/a0&gt; and &lt;a1&gt;#MaxThreadsBuffer&lt;/a1&gt; allow &lt;c2&gt;1&lt;/c2&gt;, &lt;c3&gt;0&lt;/c3&gt;, &lt;c4&gt;True&lt;/c4&gt; and &lt;c5&gt;False&lt;/c5&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210705T195853Z" creationid="Ragnar-F" creationdate="20210705T195853Z">
         <seg>&lt;a0&gt;#UseHook&lt;/a0&gt; und &lt;a1&gt;#MaxThreadsBuffer&lt;/a1&gt; erlauben &lt;c2&gt;1&lt;/c2&gt;, &lt;c3&gt;0&lt;/c3&gt;, &lt;c4&gt;True&lt;/c4&gt; und &lt;c5&gt;False&lt;/c5&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;#UseHook&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083543Z" creationid="Ragnar-F" creationdate="20270101T083543Z">
+        <seg>&lt;a0&gt;#UseHook&lt;/a0&gt;:</seg>
       </tuv>
     </tu>
     <tu>
@@ -62533,6 +62653,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;s0&gt;Related:&lt;/s0&gt; &lt;a1&gt;Hotkeys&lt;/a1&gt; (full details)</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T110523Z" creationid="Ragnar-F" creationdate="20270101T110454Z">
+        <seg>&lt;s0&gt;Siehe auch:&lt;/s0&gt; &lt;a1&gt;Hotkeys&lt;/a1&gt; (alle Details)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s0&gt;Related:&lt;/s0&gt; &lt;a1&gt;Hotstrings&lt;/a1&gt; (full details)</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T112401Z" creationid="Ragnar-F" creationdate="20270101T112401Z">
+        <seg>&lt;s0&gt;Siehe auch:&lt;/s0&gt; &lt;a1&gt;Hotstrings&lt;/a1&gt; (alle Details)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;s0&gt;Related:&lt;/s0&gt; &lt;a1&gt;Script Startup (the Auto-execute Thread)&lt;/a1&gt;</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20220420T105508Z" creationid="Ragnar-F" creationdate="20200713T102024Z">
@@ -64797,6 +64933,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;s0&gt;[v2.1-alpha.41+]&lt;/s0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153726Z" creationid="Ragnar-F" creationdate="20270101T153726Z">
+        <seg>&lt;s0&gt;[v2.1-alpha.41+]&lt;/s0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;s0&gt;[v2.1-alpha.5+]&lt;/s0&gt;:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260916T173126Z" creationid="Ragnar-F" creationdate="20260916T173126Z">
@@ -65393,6 +65537,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20201103T124314Z" creationid="Ragnar-F" creationdate="20200612T134942Z">
         <seg>&lt;s6&gt;HotIfWinNotExist&lt;/s6&gt; &lt;s7&gt;FensterTitel, FensterText&lt;/s7&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s6&gt;[v2.1-alpha.41+]&lt;/s6&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153745Z" creationid="Ragnar-F" creationdate="20270101T153745Z">
+        <seg>&lt;s6&gt;[v2.1-alpha.41+]&lt;/s6&gt;:</seg>
       </tuv>
     </tu>
     <tu>
@@ -66133,6 +66285,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>A &lt;a0&gt;block&lt;/a0&gt; to become the function's body, with the opening brace either on the same line or on the next line.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T145356Z" creationid="Ragnar-F" creationdate="20270101T103005Z">
+        <seg>Ein &lt;a0&gt;Block&lt;/a0&gt;, der den Funktionskörper bildet, wobei die geschweifte Startklammer entweder auf derselben Zeile oder auf der nächsten Zeile stehen muss.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A &lt;a0&gt;block&lt;/a0&gt; to become the function's body.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T111615Z" creationid="Ragnar-F" creationdate="20270101T111548Z">
+        <seg>Ein &lt;a0&gt;Block&lt;/a0&gt;, der den Funktionskörper bildet.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>A &lt;a0&gt;callback&lt;/a0&gt; can convert an incoming pointer value to a boxed pointer when the parameter type is a pointer type such as &lt;c1&gt;Int32.Ptr&lt;/c1&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260921T143207Z" creationid="Ragnar-F" creationdate="20260919T084741Z">
@@ -66201,6 +66369,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230328T102832Z" creationid="Ragnar-F" creationdate="20171229T115203Z">
         <seg>Ein &lt;a0&gt;Label&lt;/a0&gt; kann verwendet werden, um eine Schleife für &lt;a1&gt;Continue&lt;/a1&gt; und &lt;a2&gt;Break&lt;/a2&gt; zu "benennen".</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A &lt;a0&gt;named function definition&lt;/a0&gt; to associate with the hotkey.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T103109Z" creationid="Ragnar-F" creationdate="20270101T103109Z">
+        <seg>Eine &lt;a0&gt;benannte Funktionsdefinition&lt;/a0&gt;, die dem Hotkey zugeordnet werden soll.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A &lt;a0&gt;named function definition&lt;/a0&gt; to associate with the hotstring.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T112001Z" creationid="Ragnar-F" creationdate="20270101T112001Z">
+        <seg>Eine &lt;a0&gt;benannte Funktionsdefinition&lt;/a0&gt;, die dem Hotstring zugeordnet werden soll.</seg>
       </tuv>
     </tu>
     <tu>
@@ -67677,6 +67861,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>A hotkey definition or "double-colon hotkey" is a type of declaration which defines a hotkey and a function to execute when the hotkey is activated.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T101759Z" creationid="Ragnar-F" creationdate="20270101T101759Z">
+        <seg>Eine Hotkey-Definition bzw. ein "Doppelpunktpaar-Hotkey" ist eine Art von Deklaration, die einen Hotkey und eine Funktion, die bei Aktivierung des Hotkeys ausgeführt werden soll, definiert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>A hotkey is a key or key combination that triggers an action.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20221220T183413Z" creationid="Ragnar-F" creationdate="20221220T183413Z">
@@ -67753,6 +67945,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200815T151140Z" creationid="Ragnar-F" creationdate="20180218T160300Z">
         <seg>Um einen Hotkey/Hotstring vor einer Suspension zu schützen, stellen Sie ihm die Direktive &lt;a0&gt;#SuspendExempt&lt;/a0&gt; voran.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A hotstring definition consists of a single colon (&lt;c0&gt;:&lt;/c0&gt;), zero or more &lt;a1&gt;options&lt;/a1&gt;, another colon, a triggering abbrevation (or other text), and a pair of colons (&lt;c2&gt;::&lt;/c2&gt;).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T111119Z" creationid="Ragnar-F" creationdate="20270101T111119Z">
+        <seg>Eine Hotstring-Definition besteht aus einem einzelnen Doppelpunkt (&lt;c0&gt;:&lt;/c0&gt;), beliebig vielen &lt;a1&gt;Optionen&lt;/a1&gt;, einem weiteren Doppelpunkt, einer auslösenden Abkürzung (oder einem anderen Text) und einem Doppelpunktpaar (&lt;c2&gt;::&lt;/c2&gt;).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A hotstring definition or "double-colon hotstring" is a type of declaration which defines a hotstring and either replacement text or a function to execute when the hotstring is activated.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T110705Z" creationid="Ragnar-F" creationdate="20270101T110705Z">
+        <seg>Eine Hotstring-Definition bzw. ein "Doppelpunktpaar-Hotstring" ist eine Art von Deklaration, die einen Hotstring und entweder einen Ersatztext oder eine Funktion, die bei Aktivierung des Hotstrings ausgeführt werden soll, definiert.</seg>
       </tuv>
     </tu>
     <tu>
@@ -68941,6 +69149,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>A single &lt;a0&gt;statement&lt;/a0&gt; to the right of &lt;c1&gt;::&lt;/c1&gt;, to become the function's body.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T102824Z" creationid="Ragnar-F" creationdate="20270101T102824Z">
+        <seg>Eine einzelne &lt;a0&gt;Anweisung&lt;/a0&gt; rechts von &lt;c1&gt;::&lt;/c1&gt;, die den Funktionskörper bildet.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>A single delimiting space is ignored, if present, and the remainder of &lt;e0&gt;Target&lt;/e0&gt; is passed as-is to CreateProcess or ShellExecuteEx as command-line parameters.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231202T140655Z" creationid="Ragnar-F" creationdate="20231202T140655Z">
@@ -69377,6 +69593,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210216T130850Z" creationid="Ragnar-F" creationdate="20210216T130850Z">
         <seg>Ein typischer Funktionsaufruf sieht wie folgt aus:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A typical hotkey definition consists of optional &lt;a0&gt;modifier symbols&lt;/a0&gt; and a &lt;a1&gt;key name&lt;/a1&gt; or character, followed immediately by a pair of colons (&lt;c2&gt;::&lt;/c2&gt;).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T102034Z" creationid="Ragnar-F" creationdate="20270101T102034Z">
+        <seg>Eine typische Hotkey-Definition besteht aus optionalen &lt;a0&gt;Modifikatorsymbolen&lt;/a0&gt; und einem &lt;a1&gt;Tastennamen&lt;/a1&gt; oder Zeichen, unmittelbar gefolgt von zwei Doppelpunkten (&lt;c2&gt;::&lt;/c2&gt;).</seg>
       </tuv>
     </tu>
     <tu>
@@ -75909,6 +76133,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>An &lt;a0&gt;Alt-Tab action&lt;/a0&gt; to the right of &lt;c1&gt;::&lt;/c1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T103142Z" creationid="Ragnar-F" creationdate="20270101T103142Z">
+        <seg>Eine &lt;a0&gt;Alt-Tab-Aktion&lt;/a0&gt; rechts von &lt;c1&gt;::&lt;/c1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>An &lt;a0&gt;Array&lt;/a0&gt; of parameters.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231119T132232Z" creationid="Ragnar-F" creationdate="20190820T120225Z">
@@ -80633,6 +80865,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230613T084900Z" creationid="Ragnar-F" creationdate="20140307T020210Z">
         <seg>Automatisch-ersetzende &lt;a0&gt;Hotstrings&lt;/a0&gt; erzeugen immer Tastendrücke mit Level 0, da es in der Regel unerwünscht ist, dass der Ersatztext einen anderen Hotstring oder Hotkey auslöst.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Auto-replace hotstrings and alt-tab hotkeys are not permitted in this context.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T104208Z" creationid="Ragnar-F" creationdate="20270101T104208Z">
+        <seg>Automatisch-ersetzende Hotstrings und Alt-Tab-Hotkeys sind in diesem Kontext nicht zulässig.</seg>
       </tuv>
     </tu>
     <tu>
@@ -87073,6 +87313,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230402T125557Z" creationid="Ragnar-F" creationdate="20210212T102319Z">
         <seg>Veranlasst die ersten beiden Hotkeys, den Tastatur-Hook zu verwenden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Causes the hotkey to buffer rather than ignore keypresses when its thread limit has been reached.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083138Z" creationid="Ragnar-F" creationdate="20270101T083138Z">
+        <seg>Veranlasst den Hotkey, Tastendrücke zu puffern statt zu ignorieren, wenn sein Thread-Limit erreicht wurde.</seg>
       </tuv>
     </tu>
     <tu>
@@ -93821,6 +94069,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Controls which artificial keyboard and mouse events are ignored by the hotkey.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083021Z" creationid="Ragnar-F" creationdate="20270101T083021Z">
+        <seg>Bestimmt, welche künstlichen Tastatur- oder Mausereignisse vom Hotkey ignoriert werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Conventionally, an occurrence of an empty string (&lt;c0&gt;""&lt;/c0&gt;) can be found at any position.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231017T084209Z" creationid="Ragnar-F" creationdate="20200622T143656Z">
@@ -96381,6 +96637,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Custom combinations replace the single key name/character with a pair of keys separated by &lt;c0&gt;&amp;&lt;/c0&gt; (with at least one space on either side).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T110214Z" creationid="Ragnar-F" creationdate="20270101T110214Z">
+        <seg>Bei benutzerdefinierten Kombinationen werden anstelle des einzelnen Tastennamens oder -zeichens zwei Tasten angegeben, die mit einem &lt;c0&gt;&amp;&lt;/c0&gt; (links und rechts mindestens ein Leerzeichen) voneinander getrennt sind.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Custom's N and Normal events were replaced with &lt;a0&gt;GuiControl.OnNotify()&lt;/a0&gt; and &lt;a1&gt;GuiControl.OnCommand()&lt;/a1&gt;, which can be used with any control.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231204T120537Z" creationid="Ragnar-F" creationdate="20231204T120537Z">
@@ -98865,6 +99129,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230815T170352Z" creationid="Ragnar-F" creationdate="20230815T170352Z">
         <seg>DirSelect("::{20D04FE0-3AEA-1069-A2D8-08002B30309D}")</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Directives</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20140227T223743Z" creationid="Ragnar-F" creationdate="20140227T223743Z">
+        <seg>Direktiven</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Directives are permitted within a stack of hotkeys, as shown in the example below.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T095135Z" creationid="Ragnar-F" creationdate="20270101T095135Z">
+        <seg>Direktiven sind innerhalb gestapelter Hotkeys zulässig, wie im Beispiel unten gezeigt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -101781,6 +102061,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Each directive affects the behavior of all hotkey definitions between that directive and the next occurrence of the same directive.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T090134Z" creationid="Ragnar-F" creationdate="20270101T090134Z">
+        <seg>Jede Direktive beeinflusst das Verhalten aller Hotkey-Definitionen zwischen dieser Direktive und dem nächsten Vorkommen derselben Direktive.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Each event callback is called in a new &lt;a0&gt;thread&lt;/a0&gt;, and therefore starts off fresh with the default values for settings such as &lt;a1&gt;SendMode&lt;/a1&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231009T111954Z" creationid="Ragnar-F" creationdate="20170515T195419Z">
@@ -101889,6 +102177,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20241022T163016Z" creationid="Ragnar-F" creationdate="20170610T165138Z">
         <seg>Jede Zeile endet mit einem Wagenrücklauf-Zeilenvorschub-Paar (&lt;c0&gt;`r`n&lt;/c0&gt;), die sich aber über mehrere Zeilen erstrecken kann, wenn die Variable &lt;c1&gt;`r`n&lt;/c1&gt; enthält.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Each key may be prefixed with &lt;a1&gt;tilde (~)&lt;/a1&gt;, but no other modifiers are permitted.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T110341Z" creationid="Ragnar-F" creationdate="20270101T110341Z">
+        <seg>Jeder Taste kann ein &lt;a1&gt;Tildezeichen (~)&lt;/a1&gt; vorangestellt werden, aber andere Modifikatoren sind nicht zulässig.</seg>
       </tuv>
     </tu>
     <tu>
@@ -102433,6 +102729,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260214T115433Z" creationid="Ragnar-F" creationdate="20260214T115433Z">
         <seg>Jedes Fenster kann maximal 255 Tab-Steuerelemente enthalten.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Earlier OS versions are not fully supported and may require specific updates.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261211T132006Z" creationid="Ragnar-F" creationdate="20261211T132006Z">
+        <seg>Ältere OS-Versionen werden nicht vollständig unterstützt und erfordern möglicherweise spezielle Updates.</seg>
       </tuv>
     </tu>
     <tu>
@@ -104845,6 +105149,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Excluding comments, directives and empty lines, a hotkey definition must be followed by one of the following:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T102703Z" creationid="Ragnar-F" creationdate="20270101T102703Z">
+        <seg>Abgesehen von Kommentaren, Direktiven und Leerzeilen darf nur Folgendes nach einer Hotkey-Definition angegeben werden:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Excluding comments, directives and empty lines, a hotstring definition must be followed by one of the following:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T111131Z" creationid="Ragnar-F" creationdate="20270101T111131Z">
+        <seg>Abgesehen von Kommentaren, Direktiven und Leerzeilen darf nur Folgendes nach einer Hotstring-Definition angegeben werden:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Excluding tabs and spaces, &lt;c0&gt;&lt;e1&gt;</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230909T085304Z" creationid="Ragnar-F" creationdate="20200713T093958Z">
@@ -104953,6 +105273,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200815T151824Z" creationid="Ragnar-F" creationdate="20180218T131815Z">
         <seg>Schützt nachfolgende &lt;a0&gt;Hotkeys&lt;/a0&gt; und &lt;a1&gt;Hotstrings&lt;/a1&gt; vor einer &lt;a2&gt;Suspension&lt;/a2&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Exempts the hotkey from &lt;a1&gt;suspension&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083541Z" creationid="Ragnar-F" creationdate="20270101T083541Z">
+        <seg>Schützt den Hotkey vor einer &lt;a1&gt;Suspension&lt;/a1&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -107781,6 +108109,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed &lt;c0&gt;Mod(-0x8000000000000000, -1)&lt;/c0&gt; raising a Critical Error on x64.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T142410Z" creationid="Ragnar-F" creationdate="20270101T142410Z">
+        <seg>Behoben: &lt;c0&gt;Mod(-0x8000000000000000, -1)&lt;/c0&gt; löst unter x64 keinen kritischen Fehler mehr aus.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed &lt;c0&gt;ModuleA.B&lt;/c0&gt; to initialize classes and imported modules.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T132512Z" creationid="Ragnar-F" creationdate="20260911T132512Z">
@@ -108373,10 +108709,34 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed FileExist returning blank when file is locked.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T142036Z" creationid="Ragnar-F" creationdate="20270101T142036Z">
+        <seg>Behoben: FileExist gibt nicht mehr leer zurück, wenn eine Datei gesperrt ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed FileExist/DirExist leaking handles when &lt;c0&gt;emptydir\*&lt;/c0&gt; is used.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230924T095012Z" creationid="Ragnar-F" creationdate="20230924T094631Z">
         <seg>Behoben: FileExist/DirExist gab Handles nicht frei, wenn &lt;c0&gt;LeeresVerz\*&lt;/c0&gt; verwendet wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed FileGetAttrib failing when file is locked.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T142220Z" creationid="Ragnar-F" creationdate="20270101T142220Z">
+        <seg>Behoben: FileGetAttrib schlägt nicht mehr fehl, wenn eine Datei gesperrt ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed FileGetTime and FileGetSize to reject paths with wildcards.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T142438Z" creationid="Ragnar-F" creationdate="20270101T142204Z">
+        <seg>Behoben: FileGetTime und FileGetSize weisen nun Pfade mit Platzhaltern zurück.</seg>
       </tuv>
     </tu>
     <tu>
@@ -108969,6 +109329,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230904T084904Z" creationid="Ragnar-F" creationdate="20230831T220157Z">
         <seg>Behoben: TypeError, ausgelöst durch &lt;c0&gt;x is y&lt;/c0&gt;, zeigt nun "Class" statt "Object" an.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed UX\install-ahk2exe.ahk and UX\install-version.ahk to fall back to Expand-Archive (PowerShell 5.0+) on systems where ZIP folder support is disabled.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261211T131836Z" creationid="Ragnar-F" creationdate="20261211T131836Z">
+        <seg>Behoben: UX\install-ahk2exe.ahk und UX\install-version.ahk fallen nun auf Expand-Archive (PowerShell 5.0+) zurück, wenn die Zip-Ordner-Unterstützung auf dem System deaktiviert ist.</seg>
       </tuv>
     </tu>
     <tu>
@@ -110253,6 +110621,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed setup.exe failing on systems where ZIP folder support is disabled (since v2.0.33).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261211T131649Z" creationid="Ragnar-F" creationdate="20261211T131649Z">
+        <seg>Behoben: setup.exe funktioniert nun auf Systemen ohne aktivierter ZIP-Ordner-Unterstützung (das Problem bestand seit v2.0.33).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed several regressions relating to structs [#371, #372, #373, #374, #376, #377, #378, #379, #380].</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261206T174656Z" creationid="Ragnar-F" creationdate="20261206T174656Z">
@@ -111141,6 +111517,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>For &lt;a0&gt;#InputLevel&lt;/a0&gt;, &lt;a1&gt;#MaxThreadsBuffer&lt;/a1&gt;, &lt;a2&gt;#MaxThreadsPerHotkey&lt;/a2&gt; and &lt;a3&gt;#UseHook&lt;/a3&gt;, the last occurrence of each directive sets the default value for the &lt;a4&gt;Hotkey&lt;/a4&gt; function (or the &lt;a5&gt;Hotstring&lt;/a5&gt; function, where applicable).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T114353Z" creationid="Ragnar-F" creationdate="20270101T094406Z">
+        <seg>Bei &lt;a0&gt;#InputLevel&lt;/a0&gt;, &lt;a1&gt;#MaxThreadsBuffer&lt;/a1&gt;, &lt;a2&gt;#MaxThreadsPerHotkey&lt;/a2&gt; und &lt;a3&gt;#UseHook&lt;/a3&gt; bestimmt das letzte Vorkommen der Direktive die Standardeinstellung für die &lt;a4&gt;Hotkey&lt;/a4&gt;-Funktion (oder &lt;a5&gt;Hotstring&lt;/a5&gt;-Funktion, sofern zutreffend).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>For &lt;a0&gt;DropDownList&lt;/a0&gt;, &lt;a1&gt;ComboBox&lt;/a1&gt;, &lt;a2&gt;ListBox&lt;/a2&gt; and &lt;a3&gt;Tab&lt;/a3&gt;, the text of the selected item or tab is stored instead of its index if the control &lt;u4&gt;lacks&lt;/u4&gt; the &lt;a5&gt;AltSubmit&lt;/a5&gt; option, or if the &lt;a6&gt;ComboBox&lt;/a6&gt;'s text does not match a list item.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260216T082521Z" creationid="Ragnar-F" creationdate="20260216T082521Z">
@@ -111951,8 +112335,8 @@
       <tuv lang="en">
         <seg>For a detailed listing of indicators suspected to contribute to false positives, refer to &lt;a0&gt;Malware False Positives&lt;/a0&gt;.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20261201T184126Z" creationid="Ragnar-F" creationdate="20261129T141700Z">
-        <seg>Eine detaillierte Auflistung der Indikatoren, die vermutlich Falschmeldungen auslösen, finden Sie unter &lt;a0&gt;Malware False Positives&lt;/a0&gt;.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261211T132258Z" creationid="Ragnar-F" creationdate="20261129T141700Z">
+        <seg>Eine detaillierte Auflistung der Indikatoren, die vermutlich False Positives auslösen, finden Sie unter &lt;a0&gt;Malware False Positives&lt;/a0&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -119677,6 +120061,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Forces the use of the keyboard hook to implement the hotkey, if applicable.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083756Z" creationid="Ragnar-F" creationdate="20270101T083756Z">
+        <seg>Bewirkt, dass der Hotkey mit dem Tastatur-Hook implementiert wird, falls nötig.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Forces windowing functions to operate upon windows whose titles contain &lt;v0&gt;WinTitle&lt;/v0&gt; at the beginning instead of anywhere.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231110T074532Z" creationid="Ragnar-F" creationdate="20210223T145526Z">
@@ -120961,6 +121353,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261202T092738Z" creationid="Ragnar-F" creationdate="20261129T185632Z">
         <seg>Grundsätzlich gibt es keine Erklärung oder Belege dafür, warum die Dateien diese Einstufung erhalten haben. Daher bleibt einem nichts anderes übrig, als dem jeweiligen Anbieter &lt;a0&gt;alle False Positives (Falschmeldungen) mitzuteilen&lt;/a0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Generally the sequence of directives and hotkey definitions strictly corresponds to source code lines, with the exception that the &lt;a0&gt;#Include&lt;/a0&gt; directive behaves as though the file's contents are present at the exact position of the directive (unless the directive was skipped because file had already been included).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T093659Z" creationid="Ragnar-F" creationdate="20270101T093659Z">
+        <seg>Grundsätzlich entspricht die Reihenfolge der Direktiven und Hotkey-Definitionen genau den Quellcodezeilen, außer dass sich die &lt;a0&gt;#Include&lt;/a0&gt;-Direktive so verhält, als befände sich der Inhalt der Datei genau an der Position der Direktive (es sei denn, die Direktive wurde übersprungen, weil die Datei bereits inkludiert wurde).</seg>
       </tuv>
     </tu>
     <tu>
@@ -124655,8 +125055,8 @@
       <tuv lang="en">
         <seg>Heuristics are likely designed to detect signs of techniques used by malware, for use calculating the probability that a file is malware.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20261129T143106Z" creationid="Ragnar-F" creationdate="20261129T135946Z">
-        <seg>Heuristiken dienen dazu, bestimmte Techniken zu erkennen, die auf Malware (Schadprogramm) schließen lassen. Anhand dessen lässt sich die Wahrscheinlichkeit berechnen, dass es sich bei einer Datei um Malware handelt.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261211T132400Z" creationid="Ragnar-F" creationdate="20261129T135946Z">
+        <seg>Heuristiken dienen dazu, bestimmte Techniken zu erkennen, die auf Malware schließen lassen. Anhand dessen lässt sich die Wahrscheinlichkeit berechnen, dass es sich bei einer Datei um Malware handelt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -125413,6 +125813,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Hotkey Definitions</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T100917Z" creationid="Ragnar-F" creationdate="20270101T100917Z">
+        <seg>Hotkey-Definitionen</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Hotkey Modifier Symbols</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180814T115209Z" creationid="Ragnar-F" creationdate="20180814T115209Z">
@@ -125465,6 +125873,30 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230909T121035Z" creationid="Ragnar-F" creationdate="20200623T080506Z">
         <seg>Hotkey- und Hotstring-Definitionen sehen aus wie Labels, sind aber keine.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Hotkey definitions are affected by &lt;a0&gt;positional directives&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T110451Z" creationid="Ragnar-F" creationdate="20270101T110451Z">
+        <seg>&lt;a0&gt;Positionelle Direktiven&lt;/a0&gt; haben Einfluss auf Hotkey-Definitionen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Hotkey definitions are affected by the following positional directives:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T082724Z" creationid="Ragnar-F" creationdate="20270101T082724Z">
+        <seg>Folgende positionellen Direktiven haben Einfluss auf Hotkey-Definitionen:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Hotkey definitions take effect before &lt;a0&gt;script startup&lt;/a0&gt;, and cannot be executed conditionally.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T101934Z" creationid="Ragnar-F" creationdate="20270101T101913Z">
+        <seg>Hotkey-Definitionen werden vor der &lt;a0&gt;Startphase des Skripts&lt;/a0&gt; wirksam und können nicht bedingt ausgeführt werden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -125749,6 +126181,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Hotstring Definitions</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T100927Z" creationid="Ragnar-F" creationdate="20270101T100927Z">
+        <seg>Hotstring-Definitionen</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Hotstring Entered.Label, Entered.Replacement</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20220926T090056Z" creationid="Ragnar-F" creationdate="20220926T085918Z">
@@ -125769,6 +126209,22 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20190929T075802Z" creationid="Ragnar-F" creationdate="20190929T075802Z">
         <seg>Hotstring Helper.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Hotstring definitions are affected by the &lt;a0&gt;#Hotstring Options&lt;/a0&gt; directive and several other &lt;a1&gt;positional directives&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153916Z" creationid="Ragnar-F" creationdate="20270101T153916Z">
+        <seg>Die &lt;a0&gt;#Hotstring&lt;/a0&gt;-Direktive und einige andere &lt;a1&gt;positionelle Direktiven&lt;/a1&gt; haben Einfluss auf Hotstring-Definitionen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Hotstring definitions take effect before &lt;a0&gt;script startup&lt;/a0&gt;, and cannot be executed conditionally.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T110717Z" creationid="Ragnar-F" creationdate="20270101T110717Z">
+        <seg>Hotstring-Definitionen werden vor der &lt;a0&gt;Startphase des Skripts&lt;/a0&gt; wirksam und können nicht bedingt ausgeführt werden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -131573,6 +132029,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>If a single statement or block is used, a function is implicitly defined with a parameter named &lt;c0&gt;ThisHotkey&lt;/c0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T151236Z" creationid="Ragnar-F" creationdate="20270101T104400Z">
+        <seg>Verwendet man eine einzelne Anweisung oder einen Block, wird implizit eine Funktion mit einem Parameter namens &lt;c0&gt;ThisHotkey&lt;/c0&gt; definiert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>If a string is specified (even a numeric string), UseTab iterates through the tab names until it finds a match.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260218T123257Z" creationid="Ragnar-F" creationdate="20260218T123257Z">
@@ -135853,6 +136317,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>If the &lt;a0&gt;X option&lt;/a0&gt; is in effect, a single &lt;a1&gt;statement&lt;/a1&gt; to the right of &lt;c2&gt;::&lt;/c2&gt;, to become the function's body.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T111557Z" creationid="Ragnar-F" creationdate="20270101T111443Z">
+        <seg>Ist die &lt;a0&gt;X-Option&lt;/a0&gt; wirksam, eine einzelne &lt;a1&gt;Anweisung&lt;/a1&gt; rechts von &lt;c2&gt;::&lt;/c2&gt;, die den Funktionskörper bildet.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>If the &lt;a0&gt;keyboard hook&lt;/a0&gt; is installed, this is the number of milliseconds that have elapsed since the system last received physical keyboard input.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230826T125434Z" creationid="Ragnar-F" creationdate="20180211T111259Z">
@@ -138313,6 +138785,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230508T080429Z" creationid="Ragnar-F" creationdate="20150211T111721Z">
         <seg>Wenn die Sektion bereits existiert, wird alles bis zum letzten Schlüssel-Wert-Paar überschrieben.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>If the setting is true, it cannot be overridden at runtime.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T120104Z" creationid="Ragnar-F" creationdate="20270101T120104Z">
+        <seg>Wenn die Einstellung True ist, kann sie während der Skriptausführung nicht überschrieben werden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -154853,6 +155333,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Makes the hotkey context-sensitive.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T082804Z" creationid="Ragnar-F" creationdate="20270101T082755Z">
+        <seg>Macht den Hotkey kontextabhängig.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Makes the middle button behave like &lt;k0&gt;Shift&lt;/k0&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20220201T192027Z" creationid="Ragnar-F" creationdate="20210211T202408Z">
@@ -170157,6 +170645,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>On a separate line, another hotkey or &lt;a0&gt;hotstring definition&lt;/a0&gt; to associate with the same function.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T104018Z" creationid="Ragnar-F" creationdate="20270101T104018Z">
+        <seg>Auf einer separaten Zeile eine weitere Hotkey- oder &lt;a0&gt;Hotstring-Definition&lt;/a0&gt;, die derselben Funktion zugeordnet werden soll.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>On a separate line, another hotstring or &lt;a0&gt;hotkey definition&lt;/a0&gt; to associate with the same function.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T112045Z" creationid="Ragnar-F" creationdate="20270101T112045Z">
+        <seg>Auf einer separaten Zeile eine weitere Hotstring- oder &lt;a0&gt;Hotkey-Definition&lt;/a0&gt;, die derselben Funktion zugeordnet werden soll.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>On and Off would typically be replaced with &lt;c0&gt;True&lt;/c0&gt; and &lt;c1&gt;False&lt;/c1&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210705T195815Z" creationid="Ragnar-F" creationdate="20210705T195815Z">
@@ -171489,6 +171993,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210522T084314Z" creationid="Ragnar-F" creationdate="20210522T084303Z">
         <seg>Mit dieser Methode kann nur eine einzelne Datei inkludiert werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Only directives in the __Main module have this effect.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153821Z" creationid="Ragnar-F" creationdate="20270101T153821Z">
+        <seg>Nur Direktiven im __Main-Modul haben diesen Effekt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -176993,6 +177505,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210212T114409Z" creationid="Ragnar-F" creationdate="20210212T114409Z">
         <seg>Platziert Tooltips auf absolute Bildschirmkoordinaten.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Placing a directive between the braces of a hotkey's body is permitted, but does not affect that hotkey.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T095317Z" creationid="Ragnar-F" creationdate="20270101T095317Z">
+        <seg>Eine Direktive zwischen den geschweiften Klammern des Körpers eines Hotkeys zu platzieren, ist zulässig, hat jedoch keinen Einfluss auf diesen Hotkey.</seg>
       </tuv>
     </tu>
     <tu>
@@ -182537,6 +183057,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140306T234342Z" creationid="Ragnar-F" creationdate="20140306T234342Z">
         <seg>Ersatz</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Replacement text to the right of &lt;c0&gt;::&lt;/c0&gt;, to create an auto-replace hotstring.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T111251Z" creationid="Ragnar-F" creationdate="20270101T111251Z">
+        <seg>Ersatztext rechts von &lt;c0&gt;::&lt;/c0&gt;, um einen automatisch-ersetzenden Hotstring zu erstellen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -194069,6 +194597,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Sets the hotkey's maximum number of simultaneous &lt;a1&gt;threads&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T083517Z" creationid="Ragnar-F" creationdate="20270101T083517Z">
+        <seg>Bestimmt für den Hotkey die maximale Anzahl gleichzeitig vorhandener &lt;a1&gt;Threads&lt;/a1&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Sets the hotstring to the opposite state (enabled or disabled).</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230503T093909Z" creationid="Ragnar-F" creationdate="20180211T155431Z">
@@ -200471,8 +201007,8 @@
       <tuv lang="en">
         <seg>Static/class variable initializers are now executed within the context of a &lt;c0&gt;static __Init&lt;/c0&gt; method, so &lt;c1&gt;this&lt;/c1&gt; refers to the class and the initializers can create local variables.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20260913T055323Z" creationid="Ragnar-F" creationdate="20210704T153333Z">
-        <seg>Statische Initialisierer und Klassenvariableninitialisierer werden jetzt im Kontext einer &lt;c0&gt;static __Init&lt;/c0&gt;-Methode ausgeführt, d.h. &lt;c1&gt;this&lt;/c1&gt; verweist auf die Klasse und die Initialisierer können lokale Variablen erstellen.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T141423Z" creationid="Ragnar-F" creationdate="20210704T153333Z">
+        <seg>Initialisierer von statischen Variablen bzw. Klassenvariablen werden jetzt im Kontext einer &lt;c0&gt;static __Init&lt;/c0&gt;-Methode ausgeführt, d.h. &lt;c1&gt;this&lt;/c1&gt; verweist auf die Klasse und die Initialisierer können lokale Variablen erstellen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -204737,6 +205273,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200612T104733Z" creationid="Ragnar-F" creationdate="20200612T104733Z">
         <seg>Die #HotIf-Direktive erstellt kontextabhängige Hotkeys und Hotstrings.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The #HotIf directive is &lt;a0&gt;positional&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T112438Z" creationid="Ragnar-F" creationdate="20270101T112438Z">
+        <seg>Die #HotIf-Direktive ist &lt;a0&gt;positionsabhängig&lt;/a0&gt;,</seg>
       </tuv>
     </tu>
     <tu>
@@ -214413,6 +214957,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The function itself has no name and can't be called directly.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T104412Z" creationid="Ragnar-F" creationdate="20270101T104412Z">
+        <seg>Die Funktion selbst hat keinen Namen und kann nicht direkt aufgerufen werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The function name is not required to be at the start of a line, but can be when the function definition is enclosed in &lt;c0&gt;()&lt;/c0&gt;, &lt;c1&gt;[]&lt;/c1&gt; or &lt;c2&gt;{}&lt;/c2&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260913T082611Z" creationid="Ragnar-F" creationdate="20260913T082611Z">
@@ -217057,6 +217609,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230909T070651Z" creationid="Ragnar-F" creationdate="20221220T185132Z">
         <seg>Die geschweifte Startklammer kann auf derselben Zeile wie der Hotkey stehen, nach &lt;c0&gt;::&lt;/c0&gt;.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The opening brace can optionally be on the same line, unless the &lt;a1&gt;Text&lt;/a1&gt; option or &lt;a2&gt;Raw&lt;/a2&gt; option is in effect.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T111932Z" creationid="Ragnar-F" creationdate="20270101T111932Z">
+        <seg>Die geschweifte Startklammer kann optional auf derselben Zeile stehen, es sei denn, die &lt;a1&gt;Text-Option&lt;/a1&gt; oder &lt;a2&gt;Raw-Option&lt;/a2&gt; ist wirksam.</seg>
       </tuv>
     </tu>
     <tu>
@@ -221901,6 +222461,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>There are no functional changes to the main AutoHotkey binaries in this release.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261211T131208Z" creationid="Ragnar-F" creationdate="20261211T131208Z">
+        <seg>Dieser Release enthält keine funktionalen Änderungen an den Haupt-Binärdateien von AutoHotkey.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>There are no menu names; &lt;a0&gt;MenuFromHandle&lt;/a0&gt; is the closest replacement.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20241102T141202Z" creationid="Ragnar-F" creationdate="20241102T141202Z">
@@ -225149,6 +225717,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This can be used to undo a previous directive, but it is usually better to use the directive outside the braces.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T095452Z" creationid="Ragnar-F" creationdate="20270101T095452Z">
+        <seg>Damit lässt sich eine vorherige Direktive rückgängig machen, doch meist ist es besser, die Direktive außerhalb der geschweiften Klammern zu verwenden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This can be used when writing a non-contiguous sequence of numbers, such as in a structure for use with &lt;a0&gt;DllCall&lt;/a0&gt;, where some fields are not being set.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231028T103518Z" creationid="Ragnar-F" creationdate="20200701T072820Z">
@@ -225605,6 +226181,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This directive is &lt;a0&gt;positional&lt;/a0&gt;:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T112455Z" creationid="Ragnar-F" creationdate="20270101T112455Z">
+        <seg>Diese Direktive ist &lt;a0&gt;positionsabhängig&lt;/a0&gt;,</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This directive is for specialised use only.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230726T095628Z" creationid="Ragnar-F" creationdate="20200622T103857Z">
@@ -225785,6 +226369,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260918T172430Z" creationid="Ragnar-F" creationdate="20260918T172430Z">
         <seg>Das funktioniert jedoch weniger gut, wenn Module zirkuläre Abhängigkeiten aufweisen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This effect is limited to the current module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153743Z" creationid="Ragnar-F" creationdate="20270101T153743Z">
+        <seg>Dieser Effekt beschränkt sich auf das aktuelle Modul.</seg>
       </tuv>
     </tu>
     <tu>
@@ -228769,6 +229361,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230425T144009Z" creationid="Ragnar-F" creationdate="20140303T193710Z">
         <seg>Diese Option ist besonders nützlich, um die Eigenschaften des Fensters vor dem Anzeigen zu ändern.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is expected to work by default on Windows 10 and later.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20261211T131931Z" creationid="Ragnar-F" creationdate="20261211T131931Z">
+        <seg>Dies sollte standardmäßig unter Windows 10 und höher funktionieren.</seg>
       </tuv>
     </tu>
     <tu>
@@ -243013,6 +243613,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Using this directive to force the use of the hook is equivalent to using the &lt;a0&gt;$ prefix&lt;/a0&gt; in the definition of each affected hotkey, except that the hotkey's &lt;a1&gt;name&lt;/a1&gt; includes a dollar sign only if it was literally present when the hotkey was created.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T115545Z" creationid="Ragnar-F" creationdate="20270101T115545Z">
+        <seg>Die Verwendung dieser Direktive zum Erzwingen des Hooks entspricht der Verwendung des &lt;a0&gt;$-Präfixes&lt;/a0&gt; in der Definition jedes betroffenen Hotkeys, außer dass der &lt;a1&gt;Name&lt;/a1&gt; des Hotkeys nur dann ein Dollarzeichen enthält, wenn es beim Erstellen des Hotkeys tatsächlich vorhanden war.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Using this registry value may be more future-proof.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231120T125316Z" creationid="Ragnar-F" creationdate="20220605T112643Z">
@@ -244601,6 +245209,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261206T175211Z" creationid="Ragnar-F" creationdate="20261206T175211Z">
         <seg>Version &lt;a0&gt;&lt;c1/&gt;2.1-alpha.40&lt;c2/&gt;&lt;/a0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Version &lt;a0&gt;&lt;c1/&gt;2.1-alpha.41&lt;c2/&gt;&lt;/a0&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153902Z" creationid="Ragnar-F" creationdate="20270101T153902Z">
+        <seg>Version &lt;a0&gt;&lt;c1/&gt;2.1-alpha.41&lt;c2/&gt;&lt;/a0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -270717,6 +271333,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>^1::</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T095914Z" creationid="Ragnar-F" creationdate="20270101T095914Z">
+        <seg>^1::</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>^1::MsgBox "This hotkey is affected by Suspend."</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200815T152236Z" creationid="Ragnar-F" creationdate="20180412T131758Z">
@@ -270757,10 +271381,34 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>^2::{</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T095916Z" creationid="Ragnar-F" creationdate="20270101T095916Z">
+        <seg>^2::{</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>^3::</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T100840Z" creationid="Ragnar-F" creationdate="20270101T100840Z">
+        <seg>^3::</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>^3::{</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20221220T142244Z" creationid="Ragnar-F" creationdate="20221220T142244Z">
         <seg>^3::{</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>^4::</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T100842Z" creationid="Ragnar-F" creationdate="20270101T100842Z">
+        <seg>^4::</seg>
       </tuv>
     </tu>
     <tu>
@@ -278157,10 +278805,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>it affects all hotkeys and hotstrings between it and the next #SuspendExempt directive.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T114513Z" creationid="Ragnar-F" creationdate="20270101T114513Z">
+        <seg>d.h. sie beeinflusst nur Hotkeys und Hotstrings, die zwischen dieser und der nächsten #SuspendExempt-Direktive liegen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>it affects all hotkeys and hotstrings physically beneath it in the script, until the next #HotIf directive.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230821T093638Z" creationid="Ragnar-F" creationdate="20200612T104908Z">
         <seg>d.h. sie beeinflusst nur Hotkeys und Hotstrings, die sich im Skript physisch darunter befinden, bis zur nächsten #HotIf-Direktive.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>it affects all hotkeys/hotstrings between it and the next #HotIf directive (within the same module).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270101T154526Z" creationid="Ragnar-F" creationdate="20270101T154526Z">
+        <seg>d.h. sie beeinflusst nur Hotkeys/Hotstrings, die zwischen dieser und der nächsten #HotIf-Direktive liegen (innerhalb desselben Moduls).</seg>
       </tuv>
     </tu>
     <tu>
