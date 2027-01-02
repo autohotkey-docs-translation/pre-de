@@ -37525,6 +37525,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Execution&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120831Z" creationid="Ragnar-F" creationdate="20270102T120827Z">
+        <seg>&lt;a0&gt;Ausführung&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Exit&lt;/a0&gt; or &lt;a1&gt;ExitApp&lt;/a1&gt; was used (includes &lt;a2&gt;custom menu items&lt;/a2&gt;).</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230622T095246Z" creationid="Ragnar-F" creationdate="20230622T095246Z">
@@ -40453,6 +40461,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Module Group&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.21+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120818Z" creationid="Ragnar-F" creationdate="20270102T120810Z">
+        <seg>&lt;a0&gt;Modulgruppe&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.21+]&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Module&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.11+]&lt;/s1&gt;</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261020T175358Z" creationid="Ragnar-F" creationdate="20261020T175358Z">
@@ -40649,6 +40665,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180921T094445Z" creationid="Ragnar-F" creationdate="20171225T204803Z">
         <seg>&lt;a0&gt;Zahlen&lt;/a0&gt; (Integer und Floating-Point-Zahlen)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Numeric Types&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.23+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120946Z" creationid="Ragnar-F" creationdate="20270102T120940Z">
+        <seg>&lt;a0&gt;Zahlentypen&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.23+]&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -41117,6 +41141,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Open Structures&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.38+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120952Z" creationid="Ragnar-F" creationdate="20270102T120946Z">
+        <seg>&lt;a0&gt;Offene Strukturen&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.38+]&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Operators for Objects&lt;/a0&gt;, &lt;a1&gt;Names (Changes from v1.1 to v2.0)&lt;/a1&gt;</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210706T123335Z" creationid="Ragnar-F" creationdate="20210704T091610Z">
@@ -41153,6 +41185,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20220418T144220Z" creationid="Ragnar-F" creationdate="20220418T144220Z">
         <seg>&lt;a0&gt;OwnProps&lt;/a0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Parse Order&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120826Z" creationid="Ragnar-F" creationdate="20270102T120819Z">
+        <seg>&lt;a0&gt;Reihenfolge beim Parsen&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.41+]&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -41225,6 +41265,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260920T090958Z" creationid="Ragnar-F" creationdate="20260920T090958Z">
         <seg>&lt;a0&gt;PixelSearch&lt;/a0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Pointers to Structs&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.22+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120959Z" creationid="Ragnar-F" creationdate="20270102T120953Z">
+        <seg>&lt;a0&gt;Pointer auf Strukturen&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.22+]&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -41873,6 +41921,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20171230T002009Z" creationid="Ragnar-F" creationdate="20171230T002009Z">
         <seg>&lt;a0&gt;Skriptsprache&lt;/a0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Search Path&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.35+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120842Z" creationid="Ragnar-F" creationdate="20270102T120832Z">
+        <seg>&lt;a0&gt;Suchpfad&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.35+]&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -42733,6 +42789,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Structured Arrays&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.23+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T121009Z" creationid="Ragnar-F" creationdate="20270102T121001Z">
+        <seg>&lt;a0&gt;Strukturierte Arrays&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.23+]&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Sub-modules&lt;/a0&gt; of the current module which haven't yet run.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20270102T082206Z" creationid="Ragnar-F" creationdate="20270102T082206Z">
@@ -43157,6 +43221,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Type Specifiers&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.30+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120938Z" creationid="Ragnar-F" creationdate="20270102T120930Z">
+        <seg>&lt;a0&gt;Typbezeichner&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.30+]&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Type&lt;/a0&gt;, &lt;a1&gt;Float&lt;/a1&gt;, &lt;a2&gt;Integer&lt;/a2&gt;, &lt;a3&gt;String&lt;/a3&gt;, &lt;a4&gt;Values&lt;/a4&gt;, &lt;a5&gt;Expressions&lt;/a5&gt;, &lt;a6&gt;Is functions&lt;/a6&gt;</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210404T110826Z" creationid="Ragnar-F" creationdate="20210404T110807Z">
@@ -43213,6 +43285,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Union Block&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.34+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120928Z" creationid="Ragnar-F" creationdate="20270102T120920Z">
+        <seg>&lt;a0&gt;Unionsblock&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.34+]&lt;/s1&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Unset (technical details)&lt;/a0&gt;, &lt;a1&gt;Unset (concept)&lt;/a1&gt;</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260921T065639Z" creationid="Ragnar-F" creationdate="20260921T065615Z">
@@ -43265,6 +43345,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20170514T185923Z" creationid="Ragnar-F" creationdate="20170514T185923Z">
         <seg>&lt;a0&gt;UseTab&lt;/a0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Using a Class Definition&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.22+]&lt;/s1&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120919Z" creationid="Ragnar-F" creationdate="20270102T120913Z">
+        <seg>&lt;a0&gt;Verwendung einer Klassendefinition&lt;/a0&gt; &lt;s1&gt;[v2.1-alpha.22+]&lt;/s1&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -60149,6 +60237,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;s0&gt;Lazy:&lt;/s0&gt; Run the module only if referenced through an imported name.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120728Z" creationid="Ragnar-F" creationdate="20270102T120416Z">
+        <seg>&lt;s0&gt;Lazy:&lt;/s0&gt; Das Modul nur ausführen, wenn es über einen importierten Namen referenziert wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;s0&gt;Left:&lt;/s0&gt; Left-aligns the column's text, which is the initial default for every column.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230621T202447Z" creationid="Ragnar-F" creationdate="20230621T202447Z">
@@ -60937,6 +61033,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230621T124103Z" creationid="Ragnar-F" creationdate="20230621T124103Z">
         <seg>&lt;s0&gt;NoActivate:&lt;/s0&gt; Entminimiert oder entmaximiert das Fenster, falls nötig.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;s0&gt;NoRun:&lt;/s0&gt; Do not automatically run the module in relation to this directive.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120602Z" creationid="Ragnar-F" creationdate="20270102T120544Z">
+        <seg>&lt;s0&gt;NoRun:&lt;/s0&gt; Das Modul im Zusammenhang mit dieser Direktive nicht automatisch ausführen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -82393,6 +82497,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210212T101247Z" creationid="Ragnar-F" creationdate="20210212T101247Z">
         <seg>Grundlegende Verwendung.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Basics</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120806Z" creationid="Ragnar-F" creationdate="20270102T120806Z">
+        <seg>Grundlagen</seg>
       </tuv>
     </tu>
     <tu>
@@ -152417,6 +152529,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260921T172920Z" creationid="Ragnar-F" creationdate="20260921T172920Z">
         <seg>Erfahren Sie mehr darüber, wie man typisierte Eigenschaften verwendet und Strukturen definiert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Learn details about modules and how to use them.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120745Z" creationid="Ragnar-F" creationdate="20270102T120745Z">
+        <seg>Erfahren Sie mehr über Module und wie man sie verwendet.</seg>
       </tuv>
     </tu>
     <tu>
@@ -226925,6 +227045,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This document describes modules and how to use them.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120800Z" creationid="Ragnar-F" creationdate="20270102T120800Z">
+        <seg>Dieses Dokument beschreibt Module und wie man sie verwendet.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This document describes the language and also tries to point out common pitfalls.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20171227T214219Z" creationid="Ragnar-F" creationdate="20171227T214219Z">
@@ -226937,6 +227065,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210704T085720Z" creationid="Ragnar-F" creationdate="20210704T085720Z">
         <seg>Dieses Dokument beschreibt Änderungen zwischen AutoHotkey v1.0 und v1.1, die dazu führen können, dass sich Skripte anders verhalten, und deshalb beim Lesen oder Aktualisieren von altem Code beachtet werden sollten.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This document explains how to use typed properties and define structures.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T120910Z" creationid="Ragnar-F" creationdate="20270102T120910Z">
+        <seg>Dieses Dokument erklärt, wie man typisierte Eigenschaften verwendet und Strukturen definiert.</seg>
       </tuv>
     </tu>
     <tu>
