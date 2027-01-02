@@ -5950,6 +5950,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>#Import typically causes the imported module to execute before the current module, unless overridden with &lt;c0&gt;*Lazy&lt;/c0&gt; or &lt;c1&gt;*NoRun&lt;/c1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T095137Z" creationid="Ragnar-F" creationdate="20270102T095137Z">
+        <seg>#Import bewirkt in der Regel, dass das importierte Modul vor dem aktuellen Modul ausgeführt wird, sofern nicht mit &lt;c0&gt;*Lazy&lt;/c0&gt; oder &lt;c1&gt;*NoRun&lt;/c1&gt; überschrieben.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>#Include</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140305T161040Z" creationid="Ragnar-F" creationdate="20140305T161040Z">
@@ -39137,6 +39145,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260920T084121Z" creationid="Ragnar-F" creationdate="20260920T084121Z">
         <seg>&lt;a0&gt;HotIf&lt;/a0&gt; gibt nun den vorherigen Wert von &lt;a1&gt;A_HotIf&lt;/a1&gt; zurück.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;a0&gt;Hotkey definitions&lt;/a0&gt; and &lt;a1&gt;hotstring definitions&lt;/a1&gt; are now affected only by directives in the current module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T094300Z" creationid="Ragnar-F" creationdate="20270102T094300Z">
+        <seg>&lt;a0&gt;Hotkey-Definitionen&lt;/a0&gt; und &lt;a1&gt;Hotstring-Definitionen&lt;/a1&gt; werden nun nur noch von Direktiven im aktuellen Modul beeinflusst.</seg>
       </tuv>
     </tu>
     <tu>
@@ -87981,6 +87997,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Changed &lt;a0&gt;how modules are executed&lt;/a0&gt; on startup; mainly:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T094659Z" creationid="Ragnar-F" creationdate="20270102T094659Z">
+        <seg>Geändert: &lt;a0&gt;Die Ausführung von Modulen&lt;/a0&gt; beim Starten des Skripts; insbesondere:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Changed &lt;c0&gt;#Module __Init&lt;/c0&gt; to reopen the initial module of a file import.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T143252Z" creationid="Ragnar-F" creationdate="20260911T143252Z">
@@ -88607,8 +88631,8 @@
       <tuv lang="en">
         <seg>Changed the &lt;a0&gt;positional hotkey directives&lt;/a0&gt; and &lt;a1&gt;#Hotstring Options&lt;/a1&gt; to be module-specific.</seg>
       </tuv>
-      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093832Z" creationid="Ragnar-F" creationdate="20270102T093832Z">
-        <seg>Geändert: Die &lt;a0&gt;positionsabhängigen Hotkey-Direktiven&lt;/a0&gt; und &lt;a1&gt;#Hotstring-Optionen&lt;/a1&gt; sind nun modulspezifisch.</seg>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T094104Z" creationid="Ragnar-F" creationdate="20270102T093832Z">
+        <seg>Geändert: Die &lt;a0&gt;positionellen Hotkey-Direktiven&lt;/a0&gt; und &lt;a1&gt;#Hotstring Optionen&lt;/a1&gt; sind nun modulspezifisch.</seg>
       </tuv>
     </tu>
     <tu>
@@ -88657,6 +88681,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260912T175617Z" creationid="Ragnar-F" creationdate="20260911T142817Z">
         <seg>Geändert: Der RegExMatch-Negationsoperator wurde von &lt;c0&gt;~!=&lt;/c0&gt; zu &lt;c1&gt;!~=&lt;/c1&gt; geändert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Changed the order in which imported files are loaded (&lt;a0&gt;parse order&lt;/a0&gt;).</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T094553Z" creationid="Ragnar-F" creationdate="20270102T094553Z">
+        <seg>Geändert: Die Reihenfolge, in der importierte Dateien geladen werden (&lt;a0&gt;Reihenfolge beim Parsen&lt;/a0&gt;).</seg>
       </tuv>
     </tu>
     <tu>
@@ -105373,6 +105405,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Excluding __Main and AHK, each module executes in its own thread and does not affect thread defaults.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T094956Z" creationid="Ragnar-F" creationdate="20270102T094956Z">
+        <seg>Jedes Modul außer __Main und AHK wird in einem eigenen Thread ausgeführt und hat keinen Einfluss auf die Standardeinstellungen der Threads.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Excluding comments, directives and empty lines, a hotkey definition must be followed by one of the following:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20270101T102703Z" creationid="Ragnar-F" creationdate="20270101T102703Z">
@@ -108125,6 +108165,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Fixed #StructPack to be preserved when a module is closed/reopened.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T095509Z" creationid="Ragnar-F" creationdate="20270102T095509Z">
+        <seg>Behoben: #StructPack bleibt nun erhalten, wenn ein Modul geschlossen/geöffnet wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Fixed #SuspendExempt in an imported file to not affect Hotkey().</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261206T175457Z" creationid="Ragnar-F" creationdate="20261206T172207Z">
@@ -108209,6 +108257,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T150344Z" creationid="Ragnar-F" creationdate="20260911T150344Z">
         <seg>Behoben: &lt;c0&gt;#Include &lt;A_B&gt;&lt;/c0&gt; verursacht keinen Absturz mehr, wenn weder A_B.ahk noch A.ahk existieren.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed &lt;c0&gt;#Include &lt;Lib&gt;&lt;/c0&gt; and #Import's module name/path to relate to the module currently being loaded from file even when used under &lt;c1&gt;#Module __Main&lt;/c1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T095739Z" creationid="Ragnar-F" creationdate="20270102T095739Z">
+        <seg>Behoben: &lt;c0&gt;#Include &lt;Bibl&gt;&lt;/c0&gt; sowie der Modulname/-pfad von #Import beziehen sich nun auf das Modul, das aktuell aus einer Datei geladen wird, selbst bei Verwendung unter &lt;c1&gt;#Module __Main&lt;/c1&gt;.</seg>
       </tuv>
     </tu>
     <tu>
@@ -110881,6 +110937,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260911T100447Z" creationid="Ragnar-F" creationdate="20260911T100447Z">
         <seg>Behoben: Einfache &lt;c0&gt;a := b&lt;/c0&gt;-Zuweisungen, wobei b eine virtuelle Referenz ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Fixed simple references such as &lt;c0&gt;(r)&lt;/c0&gt; and &lt;c1&gt;Loop r&lt;/c1&gt; not executing the module &lt;c2&gt;r&lt;/c2&gt; is imported from.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T095559Z" creationid="Ragnar-F" creationdate="20270102T095559Z">
+        <seg>Behoben: Einfache Referenzen wie &lt;c0&gt;(r)&lt;/c0&gt; und &lt;c1&gt;Loop r&lt;/c1&gt; führen nun das Modul aus, aus dem &lt;c2&gt;r&lt;/c2&gt; importiert wurde.</seg>
       </tuv>
     </tu>
     <tu>
@@ -202765,6 +202829,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Sub-modules which are not imported are typically executed in order of definition after __Init executes.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T095254Z" creationid="Ragnar-F" creationdate="20270102T095254Z">
+        <seg>Nicht importierte Untermodule werden grundsätzlich in der Reihenfolge ihrer Definition ausgeführt, nachdem __Init ausgeführt wurde.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>SubFunction, Value1</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231202T112444Z" creationid="Ragnar-F" creationdate="20231202T112444Z">
@@ -206297,6 +206369,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260223T215129Z" creationid="Ragnar-F" creationdate="20260223T215129Z">
         <seg>Die &lt;a0&gt;eindeutige ID (HWND)&lt;/a0&gt; des Fensters oder Steuerelements, das die Meldung empfangen hat.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The &lt;a0&gt;Hotkey&lt;/a0&gt; and &lt;a1&gt;Hotstring&lt;/a1&gt; functions are now affected only by directives in __Main.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T094357Z" creationid="Ragnar-F" creationdate="20270102T094357Z">
+        <seg>Die Funktionen &lt;a0&gt;Hotkey&lt;/a0&gt; und &lt;a1&gt;Hotstring&lt;/a1&gt; werden nun nur noch von Direktiven in __Main beeinflusst.</seg>
       </tuv>
     </tu>
     <tu>
@@ -272337,6 +272417,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20190820T094653Z" creationid="Ragnar-F" creationdate="20190820T094653Z">
         <seg>__Item[x, y] {</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>__Main and AHK never execute early due to a reference or #Import.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T095354Z" creationid="Ragnar-F" creationdate="20270102T095354Z">
+        <seg>__Main und AHK werden niemals vorzeitig wegen einer Referenz oder eines #Import ausgeführt.</seg>
       </tuv>
     </tu>
     <tu>
