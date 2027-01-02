@@ -1,7 +1,7 @@
 <!DOCTYPE HTML>
 <html lang="de">
 <head>
-  <title>Strukturen | AutoHotkey v2</title>
+<title>Strukturen | AutoHotkey v2</title>
 <meta name="description" content="Erfahren Sie mehr darüber, wie man typisierte Eigenschaften verwendet und Strukturen definiert." />
 <meta name="ahk:equiv-v1" content="lib/DllCall.htm#struct" />
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
@@ -15,10 +15,41 @@
 <body><script>site.init();</script>
 
 <h1>Strukturen</h1>
+<p>Dieses Dokument erklärt, wie man typisierte Eigenschaften verwendet und Strukturen definiert.</p>
+<p class="warning"><strong>Warnung:</strong> Dies ist eine Vorabdokumentation für v2.1. Details können sich mit jeder Alpha-Version ändern.</p>
+
+<h2 id="toc">Inhaltsverzeichnis</h2>
+<ul>
+  <li><a href="#Basics">Grundlagen</a></li>
+  <li><a href="#classdef">Verwendung einer Klassendefinition</a> <span class="ver">[v2.1-alpha.22+]</span>
+  <ul>
+    <li><a href="#classdef-union">Unionsblock</a> <span class="ver">[v2.1-alpha.34+]</span></li>
+  </ul></li>
+  <li><a href="#defprop">Verwendung von DefineProp</a></li>
+  <li><a href="#type-specs">Typbezeichner</a> <span class="ver">[v2.1-alpha.30+]</span>
+  <ul>
+    <li><a href="#numeric-types">Zahlentypen</a> <span class="ver">[v2.1-alpha.23+]</span></li>
+  </ul></li>
+  <li><a href="#open-structures">Offene Strukturen</a> <span class="ver">[v2.1-alpha.38+]</span></li>
+  <li><a href="#nested-structs">Verschachtelte Strukturen</a>
+  <ul>
+    <li><a href="#abstract">Abstrakte Typen</a></li>
+  </ul></li>
+  <li><a href="#pointers">Pointer auf Strukturen</a> <span class="ver">[v2.1-alpha.22+]</span>
+  <ul>
+    <li><a href="#Boxed_Pointer">Gekapselter Pointer</a></li>
+    <li><a href="#pointers_DllCall">DllCall</a></li>
+    <li><a href="#pointers_fields">Pointer in Strukturen</a></li>
+  </ul></li>
+  <li><a href="#arrays">Strukturierte Arrays</a> <span class="ver">[v2.1-alpha.23+]</span></li>
+  <li><a href="#Related">Siehe auch</a></li>
+  <li><a href="#Examples">Beispiele</a></li>
+</ul>
+
+<h2 id="Basics">Grundlagen</h2>
 <p>Eine Struktur oder <em>struct</em> ist eine Sammlung von <em>Elementen</em> (Feldern), die nebeneinander im Speicher abgelegt sind.</p>
 <p>Strukturen werden häufig bei externen Funktionen via <a href="lib/DllCall.htm">DllCall</a> oder bei GUI-Steuerelementen via <a href="lib/SendMessage.htm">SendMessage</a> verwendet. In solchen Fällen muss der Speicher-Offset jedes Feldes relativ zum Anfang der Struktur genau mit dem Offset übereinstimmen, den die externe Funktion oder das Steuerelement erwartet – in der Regel so, wie er in einem SDK oder in der Dokumentation für C/C++-Entwickler definiert ist.</p>
 <p>In AutoHotkey v2.0 und älteren Versionen wurden Strukturen in der Regel "definiert", indem man Speicher mit z.B. <a href="lib/Buffer.htm">Buffer</a> reservierte und diesen anschließend direkt mit <a href="lib/NumPut.htm">NumPut</a> und <a href="lib/NumGet.htm">NumGet</a> manipulierte. Für diesen Vorgang müssen die Offsets für jedes einzelne Feld berechnet werden. Das ist ziemlich mühsam und fehleranfällig. Felder werden grundsätzlich nicht per Name referenziert, was die Lesbarkeit und Pflege des Codes erschwert.</p>
-<p class="warning"><strong>Warnung:</strong> Dies ist eine Vorabdokumentation für v2.1. Details können sich mit jeder Alpha-Version ändern.</p>
 <p>Ab v2.1 ist es möglich, eine Struktur in Form einer Sequenz typisierter Eigenschaften zu definieren. Dies ermöglicht es, Felder per Name anzusteuern, unterstützt durch die automatische Berechnung von Offsets und Strukturgrößen. In der Regel wird dafür eine <a href="#classdef">Strukturklassendefinition</a> verwendet. Allerdings können Strukturklassen auch <a href="#defprop">während der Skriptausführung konstruiert werden</a>.</p>
 
 <h2 id="classdef">Verwendung einer Klassendefinition <span class="ver">[v2.1-alpha.22+]</span></h2>
@@ -110,7 +141,7 @@ MsgBox AB().Size
 <ul>
   <li>Eine Instanz oder ein gekapselter Pointer wird konstruiert.</li>
   <li>Eine Struktur, die diese Struktur enthält oder erweitert, wird geschlossen.</li>
-  <li>Die Größe der Struktur wird durch Übergabe des Prototyps an <a href="lib/Object.htm#ObjGetDataSize">ObjGetDataSize</a> angefordert.</li>
+  <li>Die Größe der Struktur wird durch Übergabe des Prototyps an <a href="lib/Object.htm#GetDataSize">ObjGetDataSize</a> angefordert.</li>
   <li>Die Klasse wird als Parameter- oder Rückgabetyp bei <a href="lib/DllCall.htm">DllCall</a>, <a href="lib/ComCall.htm">ComCall</a> oder <a href="lib/CallbackCreate.htm">CallbackCreate</a> verwendet.</li>
 </ul>
 <p>Eine Struktur kann sich weder direkt noch indirekt selbst enthalten, aber sie kann über einen Pointer auf sich selbst verweisen. Zum Beispiel:</p>

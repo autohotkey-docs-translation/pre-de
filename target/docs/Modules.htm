@@ -1,7 +1,7 @@
 <!DOCTYPE HTML>
 <html lang="de">
 <head>
-  <title>Module | AutoHotkey v2</title>
+<title>Module | AutoHotkey v2</title>
 <meta name="description" content="Erfahren Sie mehr über Module und wie man sie verwendet." />
 <meta name="ahk:equiv-v1" content="index.htm" />
 <meta http-equiv="content-type" content="text/html; charset=UTF-8">
@@ -15,10 +15,25 @@
 <body><script>site.init();</script>
 
 <h1>Module <span class="ver">[v2.1-alpha.11+]</span></h1>
-<p>Ein Modul ist im Grunde ein Skript innerhalb des Skripts. Jedes Modul hat einen eigenen:</p>
+<p>Dieses Dokument beschreibt Module und wie man sie verwendet.</p>
+
+<h2 id="toc">Inhaltsverzeichnis</h2>
+<ul>
+  <li><a href="#Basics">Grundlagen</a></li>
+  <li><a href="#Module_Group">Modulgruppe</a> <span class="ver">[v2.1-alpha.21+]</span></li>
+  <li><a href="#Parse_Order">Reihenfolge beim Parsen</a> <span class="ver">[v2.1-alpha.41+]</span></li>
+  <li><a href="#Execution">Ausführung</a> <span class="ver">[v2.1-alpha.41+]</span></li>
+  <li><a href="#Search_Path">Suchpfad</a> <span class="ver">[v2.1-alpha.35+]</span></li>
+  <li><a href="#Class">Module-Klasse</a></li>
+  <li><a href="#Examples">Beispiele</a></li>
+</ul>
+
+<h2 id="Basics">Grundlagen</h2>
+<p>Ein Modul ist ein Teilbereich des Skripts. Jedes Modul hat einen eigenen:</p>
 <ul>
   <li><em>Globalen Namensraum</em> für Variablen, Funktionen und Klassen.</li>
   <li><em>Körper</em>, der manchmal auch als automatischer Ausführungsbereich bezeichnet wird.</li>
+  <li>Zustand oder eigene Einstellungen bezüglich bestimmter Direktiven.</li>
 </ul>
 <p>Durch die Aufteilung eines Skripts in Module lassen sich seine Bestandteile leichter wiederverwenden und pflegen.</p>
 <p>Standardmäßig werden alle Codezeilen und globalen Variablen (einschließlich Funktionen und Klassen) einem implizit definierten Modul namens "__Main" hinzugefügt. Das Skript kann mit <a href="lib/_Module.htm">#Module</a> ein neues Modul starten oder mit <a href="lib/_Import.htm">#Import</a> ein Modul aus einer Datei laden.</p>
@@ -28,9 +43,46 @@
 <p><a href="lib/_Include.htm">#Include</a> kann jeweils nur eine Datei pro Modul inkludieren.</p>
 <p>Mit <a href="lib/_Warn.htm">#Warn</a> können Warnungen innerhalb des aktuellen Moduls aktiviert oder deaktiviert werden, ohne dass andere Module davon betroffen sind. Weitere Informationen finden Sie in den <a href="lib/_Warn.htm#Remarks">#Warn-Bemerkungen</a>.</p>
 <p><a href="lib/_HotIf.htm">#HotIf</a> beeinflusst nur das aktuelle Modul. #HotIf und <a href="lib/HotIf.htm">HotIf</a>-Ausdrücke gelten nur innerhalb ihres Moduls, da sie Referenzen enthalten können, die auf Variablen im Modul verweisen. Zum Beispiel ist der Effekt von <code>#HotIf meinSchalter</code> davon abhängig, welchen Wert <em>meinSchalter</em> im aktuellen Modul hat.</p>
+<p><span class="ver">[v2.1-alpha.41+]</span>: <a href="lib/_Hotstring.htm">#Hotstring Optionen</a>, <a href="lib/_InputLevel.htm">#InputLevel</a>, <a href="lib/_MaxThreadsBuffer.htm">#MaxThreadsBuffer</a>, <a href="lib/_MaxThreadsPerHotkey.htm">#MaxThreadsPerHotkey</a>, <a href="lib/_SuspendExempt.htm">#SuspendExempt</a> und <a href="lib/_UseHook.htm">#UseHook</a> werden nur auf <a href="Language.htm#hotkeys">Hotkey-Definitionen</a> und <a href="Language.htm#hotstrings">Hotstring-Definitionen</a> innerhalb des aktuellen Moduls angewendet. Wenn diese im __Main-Modul verwendet werden, beeinflussen sie auch die Standardeinstellungen der Funktionen <a href="lib/Hotkey.htm">Hotkey</a> und <a href="lib/Hotstring.htm">Hotstring</a>, die von Direktiven in anderen Modulen nicht beeinflusst werden.</p>
+<p><span class="ver">[v2.1-alpha.41+]</span>: <a href="lib/_StructPack.htm">#StructPack</a> hat keinen Einfluss auf Klassen, die außerhalb des aktuellen Moduls definiert sind.</p>
 
-<h2 id="Execution">Ausführung</h2>
-<p>Sobald das Programm gestartet wird, wird der Körper jedes Moduls vom <a href="Scripts.htm#auto">Auto-Execute-Thread</a> ausgeführt. Die Ausführung startet mit dem zuletzt definierten oder geladenen Modul. Enthält das Modul keine Importe, wird als Nächstes das vorletzte Modul ausgeführt. Dies wiederholt sich, bis alle Module ausgeführt wurden.</p>
+<h2 id="Module_Group">Modulgruppe <span class="ver">[v2.1-alpha.21+]</span></h2>
+<p>Wenn ein Modul aus einer Datei geladen wird, entweder als Hauptskriptdatei oder mit der #Import-Direktive, wird eine Modulgruppe erstellt, die das Modul selbst sowie alle <a href="lib/_Module.htm">Untermodule</a>, die in dieser Datei oder einer inkludierten Datei definiert sind, umfasst. Jedes Untermodul muss einen einzigartigen Namen innerhalb der Gruppe haben. Der Name <code class="no-highlight">__Init</code> ist für das initiale Modul jeder Gruppe reserviert.</p>
+<p>Ein Modul kann nur innerhalb derselben Gruppe allein über seinen Namen importiert werden; von überall sonst aus erfolgt der Import über einen pfadqualifizierten Namen in Form "Pfad:ModulName".</p>
+
+<h2 id="Parse_Order">Reihenfolge beim Parsen <span class="ver">[v2.1-alpha.41+]</span></h2>
+<p>Bei Direktiven mit programmweiter Wirkung, wie z.B. <a href="lib/_ClipboardTimeout.htm">#ClipboardTimeout</a>, kann die Reihenfolge, in der Dateien geladen und die einzelnen Zeilen geparst werden, darüber entscheiden, welche Direktive wirksam wird.</p>
+<p>In der Regel werden Skriptdateien von oben nach unten geparst, wobei Direktiven unmittelbar nach dem Einlesen der Zeile aus der Datei geparst werden. <a href="lib/_Include.htm">#Include</a>-Direktiven werden sofort geparst, und die entsprechende Datei wird rekursiv eingelesen – grundsätzlich verhält es sich so, als befände sich der Inhalt der Datei genau an dieser Stelle.</p>
+<p>Da eine <a href="lib/_Import.htm">#Import</a>-Direktive vor der <a href="lib/_Module.htm">#Module</a>-Direktive, die ihr Zielmodul definiert, geparst werden kann, werden alle Dateien innerhalb einer Modulgruppe geladen und geparst, bevor Importe aufgelöst werden. Folglich wird jede Modulgruppe als Ganzes geladen und nicht mit den Modulen oder Include-Dateien anderer Gruppen vermischt. Innerhalb einer Gruppe werden importierte Module in derselben Reihenfolge aufgelöst, in der die #Import-Direktiven aus der Datei gelesen werden.</p>
+<p>Wenn mehrere Module aus Dateien importiert werden und jede dieser Dateien wiederum andere Dateien importiert, ist die Reihenfolge der zweiten Serie von Gruppen im Verhältnis zur ersten Serie unbestimmt. Wenn zum Beispiel das Hauptskript A, B und C importiert, werden die drei Dateien in dieser Reihenfolge geladen; importiert B jedoch BB, ist nicht garantiert, ob BB vor oder nach C geladen wird. Ebenso kann A, wenn es C importiert, vor oder nach B geladen werden.</p>
+<p>In der Regel können wiederverwendbare Module in verschiedenen Skripten in unterschiedlichen Kombinationen verwendet oder in unterschiedlicher Reihenfolge importiert werden. Dies ist ein weiterer Grund, sich nicht auf die Ladereihenfolge einzelner Modulgruppen zu verlassen. Vermeiden Sie stattdessen programmweite Direktiven in wiederverwendbaren Modulen und nutzen Sie <a href="#Execution">Ausführungsoptionen</a>, um die Ausführung eines importierten Moduls zu kontrollieren.</p>
+
+<h2 id="Execution">Ausführung <span class="ver">[v2.1-alpha.41+]</span></h2>
+<p>Das Programm beginnt mit der Ausführung der Module AHK und __Main. Standardmäßig erfolgt die Ausführung jedes Moduls in folgender Reihenfolge:</p>
+<ul>
+  <li><a href="lib/_Import.htm">Importierte</a> Module.</li>
+  <li>Der Körper des Moduls.</li>
+  <li><a href="lib/_Module.htm">Untermodule</a> des aktuellen Moduls, die noch nicht ausgeführt wurden.</li>
+</ul>
+<p>Innerhalb jeder dieser Gruppen werden die Module gemäß der <a href="#Parse_Order">Reihenfolge beim Parsen</a> von #Import- oder #Module-Direktiven sortiert. Die zugehörigen Module eines Moduls werden rekursiv ausgeführt. Nur die erste Ausführung jedes Moduls hat einen Effekt; nachfolgende Ausführungen werden ignoriert, selbst wenn die erste Ausführung noch nicht abgeschlossen ist.</p>
+<p>Standardmäßig wird bei der ersten Auswertung eines Namens, der durch eine <a href="lib/_Import.htm">#Import</a>-Direktive gebunden ist, das importierte Modul vor der Auswertung der Variablen, an die dieser Name gebunden ist, ausgeführt. Dies kann trotz des Standardverhaltens, das Modul vor dem Körper des aktuellen Moduls auszuführen, aus mindestens folgenden Gründen geschehen:</p>
+<ul>
+  <li>Ein zirkulärer Import kann verwendet werden, um ins ursprüngliche Modul zurückzurufen, bevor dessen Körper ausgeführt wurde.</li>
+  <li>Hotkeys und Hotstrings können auslösen, bevor das Modul ausgeführt wird.</li>
+  <li>In Funktionen verwendete #Import-Direktiven sind standardmäßig verzögert (lazy).</li>
+</ul>
+<p>Das Standardverhalten kann überschrieben werden, indem eine der folgenden Optionen nach dem Modulnamen in der #Module- oder #Import-Direktive angegeben wird:</p>
+<ul>
+  <li><code>#Import MeinMod *Lazy</code> verhindert, dass diese Direktive MeinMod vor dem aktuellen Modul ausführen lässt. Allerdings kann ein Verweis auf <code>MeinMod</code> weiterhin dessen Ausführung auslösen.</li>
+  <li><code>#Import MeinMod *NoRun</code> verhindert, dass diese Direktive MeinMod ausführen lässt, selbst wenn das aktuelle Modul auf <code>MeinMod</code> oder andere Namen verweist, die von derselben Direktive importiert wurden.</li>
+  <li><code>#Module MeinMod *NoRun</code> verhindert, dass MeinMod automatisch nach __Init ausgeführt wird, hat jedoch keinen Einfluss auf #Import-Direktiven.</li>
+</ul>
+<p>Im Falle eines Importzyklus (bei dem zwei oder mehr Module gegenseitig voreinander ausgeführt werden sollen) ist das erste Modul, das für die Ausführung in Betracht gezogen wird, in der Regel das Modul, dessen Körper als letztes ausgeführt wird. Denn sobald ein Modul mit der Ausführung seiner Importe beginnt, können weder die verbleibenden Importe noch der Körper des Moduls selbst in Betracht gezogen werden, von einem verschachtelten Import ausgeführt zu werden. Für eine konsistentere Reihenfolge können Sie <em>Lazy</em> oder <em>NoRun</em> bei einem #Import verwenden.</p>
+<p>Doppelpunktpaar-<a href="Hotkeys.htm">Hotkeys</a> und -<a href="Hotstrings.htm">Hotstrings</a> in allen Modulen werden vor der Ausführung der Module registriert und können die entsprechende Funktion ohne Ausführung des Moduls aufrufen. Ebenso kann eine Funktion mit einem <em>NoRun</em>-Import abgerufen und direkt oder indirekt ohne Ausführung des Moduls aufgerufen werden. Nur die Referenzierung eines Namens, der ohne die <em>NoRun</em>-Option importiert wurde, führt dazu, dass das Modul ausgeführt wird.</p>
+<p>AHK und __Main werden im <a href="Scripts.htm#auto">Auto-Execute-Thread</a> ausgeführt. Andernfalls wird der Körper jedes Moduls in einem eigenständigen Thread ausgeführt, der nicht auf das <a href="lib/_MaxThreads.htm">#MaxThreads</a>-Limit angerechnet wird. Jeder Thread erbt die aktuellen Einstellungen des Auto-Execute-Threads, und Änderungen wirken sich nur auf diesen Thread aus. <code>#Module AHK</code> oder <code>#Module __Main</code> können verwendet werden, um die Standardeinstellungen innerhalb einer importierten Datei zu ändern.</p>
+
+<h3 id="Execution_Prev">Ausführung in älteren Builds</h3>
+<p><span class="ver">[v2.1-alpha.40]</span> und älter: Sobald das Programm gestartet wird, wird der Körper jedes Moduls vom <a href="Scripts.htm#auto">Auto-Execute-Thread</a> ausgeführt. Die Ausführung startet mit dem zuletzt definierten oder geladenen Modul. Enthält das Modul keine Importe, wird als Nächstes das vorletzte Modul ausgeführt. Dies wiederholt sich, bis alle Module ausgeführt wurden.</p>
 <p><span class="ver">[v2.1-alpha.21+]</span>: Wird eine Variable oder Konstante eines Moduls referenziert, bevor dessen Ausführung begonnen hat, wird das Modul sofort ausgeführt. Die #Import-Direktive selbst hat keinen Einfluss auf die Reihenfolge. Zum Beispiel:</p>
 <pre>#Module A
 MsgBox "A wird ausgeführt"  <em>; wird als Zweites angezeigt.</em>

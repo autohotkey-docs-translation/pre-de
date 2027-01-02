@@ -19,7 +19,7 @@
 <p>Importiert ein <a href="../Modules.htm">Modul</a> und optional Namen aus einem Modul.</p>
 
 <pre class="Syntax">
-<span class="func">#Import <span class="optional">Export</span></span> ModulName <span class="optional"><span class="func">as</span> ModulAlias</span> <span class="optional">{ *, ExportName ... }</span>
+<span class="func">#Import <span class="optional">Export</span></span> ModulName <span class="optional"><span class="func">as</span> ModulAlias</span> <span class="optional">*Option</span> <span class="optional">{ *, ExportName ... }</span>
 </pre>
 
 <h2 id="Parameters">Parameter</h2>
@@ -34,6 +34,13 @@
   <dt>ModulAlias</dt>
   <dd>
     <p>Ein Identifikator, der innerhalb des aktuellen Moduls verwendet werden soll, um auf das importierte Modul zu verweisen.</p>
+  </dd>
+  <dt>Option</dt>
+  <dd>
+    <p><span class="ver">[v2.1-alpha.41+]</span>: Eines der folgenden Wörter, optional vorangestellt mit einem Sternchen (<code>*</code>):</p>
+    <p><strong>Lazy:</strong> Das Modul nur ausführen, wenn es über einen importierten Namen referenziert wird.</p>
+    <p><strong>NoRun:</strong> Das Modul im Zusammenhang mit dieser Direktive nicht automatisch ausführen.</p>
+    <p>Wenn keine dieser Optionen verwendet wird, versucht das aktuelle Modul, das importierte Modul auszuführen, bevor es seinen eigenen Körper ausführt oder sobald zum ersten Mal ein importierter Name referenziert wird. Weitere Informationen finden Sie unter <a href="../Modules.htm#Execution">Ausführung</a>.</p>
   </dd>
   <dt>ExportName</dt>
   <dd>

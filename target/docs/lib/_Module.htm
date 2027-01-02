@@ -18,7 +18,7 @@
 
 <p>Startet ein neues <a href="../Modules.htm">Modul</a> oder öffnet ein existierendes Modul.</p>
 
-<pre class="Syntax"><span class="func">#Module</span> ModulName</pre>
+<pre class="Syntax"><span class="func">#Module</span> ModulName <span class="optional">*Option</span></pre>
 
 <h2 id="Parameters">Parameter</h2>
 <dl>
@@ -26,6 +26,10 @@
   <dd>
     <p>Ein eindeutiger Name, der für <a href="_Import.htm">#Import</a> verwendet wird.</p>
     <p><span class="ver">[v2.1-alpha.21+]</span>: Dies muss ein gültiger <a href="../Concepts.htm#names">Identifikator</a> sein. Jedes aus einer Datei importierte Modul besitzt einen eigenen Satz von Modulnamen, die unabhängig vom Hauptskript sind.</p>
+  </dd>
+  <dt>Option</dt>
+  <dd>
+    <p><span class="ver">[v2.1-alpha.41+]</span>: Geben Sie <code class="no-highlight">*NoRun</code> oder <code class="no-highlight">*Lazy</code> an, um zu verhindern, dass das Untermodul nach dem Ausführen von __Init automatisch ausgeführt wird. Das Sternchen ist optional. Weitere Informationen finden Sie unter <a href="../Modules.htm#Execution">Ausführung</a>.</p>
   </dd>
 </dl>
 

@@ -21,6 +21,36 @@
 </ul>
 <p>Alle technischen Einzelheiten zu den Änderungen finden Sie auf <a href="https://github.com/AutoHotkey/AutoHotkey">GitHub</a>.</p>
 
+<h2 id="v2.1-alpha.41">2.1-alpha.41 - 20. Dezember 2026</h2>
+<p><strong>Änderungen, die nur für Alpha-Nutzer gelten:</strong></p>
+<p>Geändert: Die <a href="Hotkeys.htm#Directives">positionellen Hotkey-Direktiven</a> und <a href="lib/_Hotstring.htm">#Hotstring Optionen</a> sind nun modulspezifisch.</p>
+<ul>
+  <li><a href="Language.htm#hotkeys">Hotkey-Definitionen</a> und <a href="Language.htm#hotstrings">Hotstring-Definitionen</a> werden nun nur noch von Direktiven im aktuellen Modul beeinflusst.</li>
+  <li>Die Funktionen <a href="lib/Hotkey.htm">Hotkey</a> und <a href="lib/Hotstring.htm">Hotstring</a> werden nun nur noch von Direktiven in __Main beeinflusst.</li>
+</ul>
+<p>Geändert: Die Reihenfolge, in der importierte Dateien geladen werden (<a href="Modules.htm#Parse_Order">Reihenfolge beim Parsen</a>).</p>
+<p>Geändert: <a href="Modules.htm#Execution">Die Ausführung von Modulen</a> beim Starten des Skripts; insbesondere:</p>
+<ul>
+  <li>Jedes Modul außer __Main und AHK wird in einem eigenen Thread ausgeführt und hat keinen Einfluss auf die Standardeinstellungen der Threads.</li>
+  <li>#Import bewirkt in der Regel, dass das importierte Modul vor dem aktuellen Modul ausgeführt wird, sofern nicht mit <code class="no-highlight">*Lazy</code> oder <code class="no-highlight">*NoRun</code> überschrieben.</li>
+  <li>Nicht importierte Untermodule werden grundsätzlich in der Reihenfolge ihrer Definition ausgeführt, nachdem __Init ausgeführt wurde.</li>
+  <li>__Main und AHK werden niemals vorzeitig wegen einer Referenz oder eines #Import ausgeführt.</li>
+</ul>
+<p>Behoben: #StructPack bleibt nun erhalten, wenn ein Modul geschlossen/geöffnet wird.</p>
+<p>Behoben: Einfache Referenzen wie <code>(r)</code> und <code>Loop r</code> führen nun das Modul aus, aus dem <code>r</code> importiert wurde.</p>
+<p>Behoben: <code>#Include &lt;Bibl&gt;</code> sowie der Modulname/-pfad von #Import beziehen sich nun auf das Modul, das aktuell aus einer Datei geladen wird, selbst bei Verwendung unter <code>#Module __Main</code>.</p>
+
+<h2 id="v2.0.35">2.0.35 - 19. Dezember 2026</h2>
+<p>Behoben: FileExist gibt nicht mehr leer zurück, wenn eine Datei gesperrt ist.</p>
+<p>Behoben: FileGetTime und FileGetSize weisen nun Pfade mit Platzhaltern zurück.</p>
+<p>Behoben: FileGetAttrib schlägt nicht mehr fehl, wenn eine Datei gesperrt ist.</p>
+<p>Behoben: <code>Mod(-0x8000000000000000, -1)</code> löst unter x64 keinen kritischen Fehler mehr aus.</p>
+
+<h2 id="v2.0.34">2.0.34 - 11. Dezember 2026</h2>
+<p>Dieser Release enthält keine funktionalen Änderungen an den Haupt-Binärdateien von AutoHotkey.</p>
+<p>Behoben: setup.exe funktioniert nun auf Systemen ohne aktivierter ZIP-Ordner-Unterstützung (das Problem bestand seit v2.0.33).</p>
+<p>Behoben: UX\install-ahk2exe.ahk und UX\install-version.ahk fallen nun auf Expand-Archive (PowerShell 5.0+) zurück, wenn die Zip-Ordner-Unterstützung auf dem System deaktiviert ist. Dies sollte standardmäßig unter Windows 10 und höher funktionieren. Ältere OS-Versionen werden nicht vollständig unterstützt und erfordern möglicherweise spezielle Updates.</p>
+
 <h2 id="v2.1-alpha.40">2.1-alpha.40 - 6. Dezember 2026</h2>
 <p>Geändert: Fehlerdialogfenster zeigen nun einen Funktionsnamen an, wenn dessen geschweifte Startklammer sichtbar ist.</p>
 <p><strong>Änderungen, die nur für Alpha-Nutzer gelten:</strong></p>
