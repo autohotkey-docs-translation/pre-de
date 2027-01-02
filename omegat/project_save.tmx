@@ -12278,6 +12278,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>2.1-alpha.41 - December 20, 2026</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093622Z" creationid="Ragnar-F" creationdate="20270102T093622Z">
+        <seg>2.1-alpha.41 - 20. Dezember 2026</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>2.1-alpha.5 - September 17, 2023</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260912T064541Z" creationid="Ragnar-F" creationdate="20260912T064541Z">
@@ -34733,6 +34741,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;#Include&lt;/a0&gt; directives are parsed immediately and the corresponding file is read recursively, generally behaving as though the file's contents are present at that exact position.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T075829Z" creationid="Ragnar-F" creationdate="20270102T075829Z">
+        <seg>&lt;a0&gt;#Include&lt;/a0&gt;-Direktiven werden sofort geparst, und die entsprechende Datei wird rekursiv eingelesen – grundsätzlich verhält es sich so, als befände sich der Inhalt der Datei genau an dieser Stelle.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;#Include&lt;/a0&gt; is able to include a file once per module.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261006T125045Z" creationid="Ragnar-F" creationdate="20260918T164420Z">
@@ -39357,6 +39373,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Imported&lt;/a0&gt; modules.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T082036Z" creationid="Ragnar-F" creationdate="20270102T082036Z">
+        <seg>&lt;a0&gt;Importierte&lt;/a0&gt; Module.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;InProgress&lt;/a0&gt;:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20190929T204927Z" creationid="Ragnar-F" creationdate="20190929T204927Z">
@@ -42693,6 +42717,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;a0&gt;Sub-modules&lt;/a0&gt; of the current module which haven't yet run.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T082206Z" creationid="Ragnar-F" creationdate="20270102T082206Z">
+        <seg>&lt;a0&gt;Untermodule&lt;/a0&gt; des aktuellen Moduls, die noch nicht ausgeführt wurden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;a0&gt;Submit&lt;/a0&gt;:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140314T022717Z" creationid="Ragnar-F" creationdate="20140314T022717Z">
@@ -45753,6 +45785,30 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210725T072238Z" creationid="Ragnar-F" creationdate="20210725T072238Z">
         <seg>&lt;c0&gt;#DllLoad [DateiOderVerzName]&lt;/c0&gt;:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;c0&gt;#Import MyMod *Lazy&lt;/c0&gt; prevents this directive from causing MyMod to run before the current module, but referencing &lt;c1&gt;MyMod&lt;/c1&gt; can still cause it to run.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093224Z" creationid="Ragnar-F" creationdate="20270102T084934Z">
+        <seg>&lt;c0&gt;#Import MeinMod *Lazy&lt;/c0&gt; verhindert, dass diese Direktive MeinMod vor dem aktuellen Modul ausführen lässt. Allerdings kann ein Verweis auf &lt;c1&gt;MeinMod&lt;/c1&gt; weiterhin dessen Ausführung auslösen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;c0&gt;#Import MyMod *NoRun&lt;/c0&gt; prevents this directive from causing MyMod to run, even when the current module refers to &lt;c1&gt;MyMod&lt;/c1&gt; or other names imported by the same directive.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T085133Z" creationid="Ragnar-F" creationdate="20270102T085133Z">
+        <seg>&lt;c0&gt;#Import MeinMod *NoRun&lt;/c0&gt; verhindert, dass diese Direktive MeinMod ausführen lässt, selbst wenn das aktuelle Modul auf &lt;c1&gt;MeinMod&lt;/c1&gt; oder andere Namen verweist, die von derselben Direktive importiert wurden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;c0&gt;#Module MyMod *NoRun&lt;/c0&gt; prevents MyMod from automatically running after __Init, but does not affect #Import directives.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T085326Z" creationid="Ragnar-F" creationdate="20270102T085326Z">
+        <seg>&lt;c0&gt;#Module MeinMod *NoRun&lt;/c0&gt; verhindert, dass MeinMod automatisch nach __Init ausgeführt wird, hat jedoch keinen Einfluss auf #Import-Direktiven.</seg>
       </tuv>
     </tu>
     <tu>
@@ -48921,6 +48977,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231130T153546Z" creationid="Ragnar-F" creationdate="20210704T133204Z">
         <seg>&lt;c2&gt;#Include &lt;BiblName&gt;&lt;/c2&gt; funktioniert wie früher.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>&lt;c2&gt;#Module AHK&lt;/c2&gt; or &lt;c3&gt;#Module __Main&lt;/c3&gt; can be used to change default settings within an imported file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T092735Z" creationid="Ragnar-F" creationdate="20270102T092735Z">
+        <seg>&lt;c2&gt;#Module AHK&lt;/c2&gt; oder &lt;c3&gt;#Module __Main&lt;/c3&gt; können verwendet werden, um die Standardeinstellungen innerhalb einer importierten Datei zu ändern.</seg>
       </tuv>
     </tu>
     <tu>
@@ -64965,6 +65029,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>&lt;s0&gt;[v2.1-alpha.40]&lt;/s0&gt; and earlier:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093444Z" creationid="Ragnar-F" creationdate="20270102T093427Z">
+        <seg>&lt;s0&gt;[v2.1-alpha.40]&lt;/s0&gt; und älter:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>&lt;s0&gt;[v2.1-alpha.41+]&lt;/s0&gt;:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20270101T153726Z" creationid="Ragnar-F" creationdate="20270101T153726Z">
@@ -67305,6 +67377,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230805T085438Z" creationid="Ragnar-F" creationdate="20210211T201319Z">
         <seg>Nach einer Zeichenklasse kann &lt;s0&gt;*&lt;/s0&gt;, &lt;s1&gt;?&lt;/s1&gt;, &lt;s2&gt;+&lt;/s2&gt; oder &lt;s3&gt;{min,max}&lt;/s3&gt; folgen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>A circular import can be used to call back into the original module before its own body has run.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T083829Z" creationid="Ragnar-F" creationdate="20270102T083829Z">
+        <seg>Ein zirkulärer Import kann verwendet werden, um ins ursprüngliche Modul zurückzurufen, bevor dessen Körper ausgeführt wurde.</seg>
       </tuv>
     </tu>
     <tu>
@@ -70089,6 +70169,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200612T115949Z" creationid="Ragnar-F" creationdate="20200612T115949Z">
         <seg>AD_GETWP_LAST_APPLIED := 0x00000002</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>AHK and __Main run in the &lt;a0&gt;auto-execute thread&lt;/a0&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T090811Z" creationid="Ragnar-F" creationdate="20270102T090811Z">
+        <seg>AHK und __Main werden im &lt;a0&gt;Auto-Execute-Thread&lt;/a0&gt; ausgeführt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -79893,6 +79981,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>As an &lt;a0&gt;#Import&lt;/a0&gt; directive can be parsed before the &lt;a1&gt;#Module&lt;/a1&gt; directive which defines its target module, all files within a module group are loaded and parsed before imports are resolved.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T082017Z" creationid="Ragnar-F" creationdate="20270102T080049Z">
+        <seg>Da eine &lt;a0&gt;#Import&lt;/a0&gt;-Direktive vor der &lt;a1&gt;#Module&lt;/a1&gt;-Direktive, die ihr Zielmodul definiert, geparst werden kann, werden alle Dateien innerhalb einer Modulgruppe geladen und geparst, bevor Importe aufgelöst werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>As an alternative, call this function for each item in the array returned by &lt;a3&gt;ControlGetItems&lt;/a3&gt;:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260216T201438Z" creationid="Ragnar-F" creationdate="20260216T201438Z">
@@ -85221,6 +85317,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>By default, execution of each module follows this sequence:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T082024Z" creationid="Ragnar-F" creationdate="20270102T082024Z">
+        <seg>Standardmäßig erfolgt die Ausführung jedes Moduls in folgender Reihenfolge:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>By default, for the traditional &lt;a0&gt;SendEvent mode&lt;/a0&gt;, a short delay (sleep) of 10 milliseconds is done automatically after every keystroke sent by &lt;a1&gt;Send&lt;/a1&gt; or &lt;a2&gt;ControlSend&lt;/a2&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260309T110322Z" creationid="Ragnar-F" creationdate="20260309T110137Z">
@@ -85505,6 +85609,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231110T085413Z" creationid="Ragnar-F" creationdate="20191208T213550Z">
         <seg>Standardmäßig listet die Systemsteuerung nur Geräte auf, die aktiviert und angeschlossen sind (sofern möglich), was aber über das Rechtsklickmenü geändert werden kann.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>By default, the first evaluation of any name bound by an &lt;a0&gt;#Import&lt;/a0&gt; directive runs the imported module before evaluating the variable to which that name is bound.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T083246Z" creationid="Ragnar-F" creationdate="20270102T083246Z">
+        <seg>Standardmäßig wird bei der ersten Auswertung eines Namens, der durch eine &lt;a0&gt;#Import&lt;/a0&gt;-Direktive gebunden ist, das importierte Modul vor der Auswertung der Variablen, an die dieser Name gebunden ist, ausgeführt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -88489,6 +88601,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260922T072853Z" creationid="Ragnar-F" creationdate="20260911T184738Z">
         <seg>Geändert: Der Modus der &lt;a0&gt;Standard-DPI-Sensitivität&lt;/a0&gt; ist nun "Per Monitor v2" statt "System".</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Changed the &lt;a0&gt;positional hotkey directives&lt;/a0&gt; and &lt;a1&gt;#Hotstring Options&lt;/a1&gt; to be module-specific.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093832Z" creationid="Ragnar-F" creationdate="20270102T093832Z">
+        <seg>Geändert: Die &lt;a0&gt;positionsabhängigen Hotkey-Direktiven&lt;/a0&gt; und &lt;a1&gt;#Hotstring-Optionen&lt;/a1&gt; sind nun modulspezifisch.</seg>
       </tuv>
     </tu>
     <tu>
@@ -92257,6 +92377,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20201028T213512Z" creationid="Ragnar-F" creationdate="20170517T091223Z">
         <seg>Ruft man zum Beispiel &lt;c0&gt;LV.DeleteCol(2)&lt;/c0&gt; zweimal auf, würde dies dazu führen, dass die zweite und dritte Spalte gelöscht werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Consequently, each module group is loaded as a unit and not interspersed with the modules or include files of other groups.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T081855Z" creationid="Ragnar-F" creationdate="20270102T080228Z">
+        <seg>Folglich wird jede Modulgruppe als Ganzes geladen und nicht mit den Modulen oder Include-Dateien anderer Gruppen vermischt.</seg>
       </tuv>
     </tu>
     <tu>
@@ -100661,6 +100789,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Double-colon &lt;a0&gt;hotkeys&lt;/a0&gt; and &lt;a1&gt;hotstrings&lt;/a1&gt; in all modules are registered before any modules are executed, and are able to call the corresponding function without running the module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093017Z" creationid="Ragnar-F" creationdate="20270102T090449Z">
+        <seg>Doppelpunktpaar-&lt;a0&gt;Hotkeys&lt;/a0&gt; und -&lt;a1&gt;Hotstrings&lt;/a1&gt; in allen Modulen werden vor der Ausführung der Module registriert und können die entsprechende Funktion ohne Ausführung des Moduls aufrufen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Double-deref syntax is now also used to dereference VarRefs, such as &lt;c2&gt;ref := &amp;var, value := %ref%&lt;/c2&gt;.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231123T140410Z" creationid="Ragnar-F" creationdate="20210704T120208Z">
@@ -102389,6 +102525,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Each module's related modules execute recursively.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093123Z" creationid="Ragnar-F" creationdate="20270102T082745Z">
+        <seg>Die zugehörigen Module eines Moduls werden rekursiv ausgeführt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Each name exported from the module is exposed as a virtual property.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261006T123355Z" creationid="Ragnar-F" creationdate="20261006T123355Z">
@@ -102689,6 +102833,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20241022T163830Z" creationid="Ragnar-F" creationdate="20140308T000856Z">
         <seg>Jedes Textelement endet mit einem Wagenrücklauf-Zeilenvorschub-Paar (`r`n).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Each thread inherits the current settings of the auto-execute thread, and changes affect only that thread.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T091108Z" creationid="Ragnar-F" creationdate="20270102T091108Z">
+        <seg>Jeder Thread erbt die aktuellen Einstellungen des Auto-Execute-Threads, und Änderungen wirken sich nur auf diesen Thread aus.</seg>
       </tuv>
     </tu>
     <tu>
@@ -105333,10 +105485,26 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Execution &lt;s0&gt;[v2.1-alpha.41+]&lt;/s0&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T081614Z" creationid="Ragnar-F" creationdate="20270102T081614Z">
+        <seg>Ausführung &lt;s0&gt;[v2.1-alpha.41+]&lt;/s0&gt;</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Execution begins with the module which was defined or loaded last.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260918T170118Z" creationid="Ragnar-F" creationdate="20260918T170118Z">
         <seg>Die Ausführung startet mit dem zuletzt definierten oder geladenen Modul.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Execution in Previous Builds</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093450Z" creationid="Ragnar-F" creationdate="20270102T093420Z">
+        <seg>Ausführung in älteren Builds</seg>
       </tuv>
     </tu>
     <tu>
@@ -113653,6 +113821,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>For directives with a program-wide effect, such as &lt;a0&gt;#ClipboardTimeout&lt;/a0&gt;, the order in which files are loaded and each line is parsed can determine which directive takes effect.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T075339Z" creationid="Ragnar-F" creationdate="20270102T075339Z">
+        <seg>Bei Direktiven mit programmweiter Wirkung, wie z.B. &lt;a0&gt;#ClipboardTimeout&lt;/a0&gt;, kann die Reihenfolge, in der Dateien geladen und die einzelnen Zeilen geparst werden, darüber entscheiden, welche Direktive wirksam wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>For double byte character set versions of the system, this is the height of the Kanji window at the bottom of the screen, in pixels.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20140315T235006Z" creationid="Ragnar-F" creationdate="20140315T235006Z">
@@ -117133,6 +117309,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>For example, if the main script imports A, B and C, the three files are loaded in that order; but if B imports BB, no guarantee is given whether BB loads before or after C. Similarly, if A imports C, it may be loaded before or after B.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T081038Z" creationid="Ragnar-F" creationdate="20270102T081038Z">
+        <seg>Wenn zum Beispiel das Hauptskript A, B und C importiert, werden die drei Dateien in dieser Reihenfolge geladen; importiert B jedoch BB, ist nicht garantiert, ob BB vor oder nach C geladen wird. Ebenso kann A, wenn es C importiert, vor oder nach B geladen werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>For example, if the remapping &lt;c2&gt;a::b&lt;/c2&gt; is in effect, pressing &lt;k3&gt;Ctrl&lt;/k3&gt;+&lt;k4&gt;Alt&lt;/k4&gt;+&lt;k5&gt;A&lt;/k5&gt; would trigger the &lt;c6&gt;^!b&lt;/c6&gt; hotkey only if &lt;c7&gt;^!b&lt;/c7&gt; is not a hook hotkey.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230810T094536Z" creationid="Ragnar-F" creationdate="20180430T075841Z">
@@ -119205,6 +119389,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>For more consistent ordering, use &lt;e0&gt;Lazy&lt;/e0&gt; or &lt;e1&gt;NoRun&lt;/e1&gt; in one #Import.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093358Z" creationid="Ragnar-F" creationdate="20270102T090214Z">
+        <seg>Für eine konsistentere Reihenfolge können Sie &lt;e0&gt;Lazy&lt;/e0&gt; oder &lt;e1&gt;NoRun&lt;/e1&gt; bei einem #Import verwenden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>For more details of what these values mean, see &lt;a0&gt;Microsoft Docs:</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230425T132413Z" creationid="Ragnar-F" creationdate="20230302T173729Z">
@@ -120729,6 +120921,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20180429T190043Z" creationid="Ragnar-F" creationdate="20180429T190043Z">
         <seg>Funktion(Parameter1, Parameter2, Parameter3)</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Function-scoped #Import directives are lazy by default.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093314Z" creationid="Ragnar-F" creationdate="20270102T084249Z">
+        <seg>In Funktionen verwendete #Import-Direktiven sind standardmäßig verzögert (lazy).</seg>
       </tuv>
     </tu>
     <tu>
@@ -126057,6 +126257,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200815T151943Z" creationid="Ragnar-F" creationdate="20180218T132349Z">
         <seg>Hotkeys und Hotstrings können via &lt;a0&gt;Suspend&lt;/a0&gt;-Funktion, &lt;a1&gt;Tray-Symbol&lt;/a1&gt; oder &lt;a2&gt;Hauptfenster&lt;/a2&gt; suspendiert werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Hotkeys and hotstrings can fire before the module executes.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T083904Z" creationid="Ragnar-F" creationdate="20270102T083904Z">
+        <seg>Hotkeys und Hotstrings können auslösen, bevor das Modul ausgeführt wird.</seg>
       </tuv>
     </tu>
     <tu>
@@ -142685,6 +142893,22 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>In general, reusable modules may be used in different combinations or imported in a different order in different scripts.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T081113Z" creationid="Ragnar-F" creationdate="20270102T081113Z">
+        <seg>In der Regel können wiederverwendbare Module in verschiedenen Skripten in unterschiedlichen Kombinationen verwendet oder in unterschiedlicher Reihenfolge importiert werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>In general, script files are parsed from top to bottom, with directives being parsed immediately after the line is read from file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T075522Z" creationid="Ragnar-F" creationdate="20270102T075522Z">
+        <seg>In der Regel werden Skriptdateien von oben nach unten geparst, wobei Direktiven unmittelbar nach dem Einlesen der Zeile aus der Datei geparst werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>In general, v2 produces more consistent results with any code that depends on the type of a value.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231124T204710Z" creationid="Ragnar-F" creationdate="20210704T142754Z">
@@ -146217,6 +146441,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20211001T074723Z" creationid="Ragnar-F" creationdate="20140301T013551Z">
         <seg>Stattdessen vergehen durchschnittlich 5 Millisekunden, bevor eine Unterbrechung erfolgt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Instead, avoid using program-wide directives in reusable modules, and use &lt;a0&gt;execution options&lt;/a0&gt; to control the execution of an imported module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T081604Z" creationid="Ragnar-F" creationdate="20270102T081604Z">
+        <seg>Vermeiden Sie stattdessen programmweite Direktiven in wiederverwendbaren Modulen und nutzen Sie &lt;a0&gt;Ausführungsoptionen&lt;/a0&gt;, um die Ausführung eines importierten Moduls zu kontrollieren.</seg>
       </tuv>
     </tu>
     <tu>
@@ -172181,6 +172413,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Only referencing a name imported without the &lt;e3&gt;NoRun&lt;/e3&gt; option causes the module to run.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T090738Z" creationid="Ragnar-F" creationdate="20270102T090738Z">
+        <seg>Nur die Referenzierung eines Namens, der ohne die &lt;e3&gt;NoRun&lt;/e3&gt;-Option importiert wurde, führt dazu, dass das Modul ausgeführt wird.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Only syntax is checked, not semantics.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20220604T183342Z" creationid="Ragnar-F" creationdate="20220604T183342Z">
@@ -172233,6 +172473,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230621T202416Z" creationid="Ragnar-F" creationdate="20230621T202416Z">
         <seg>Nur die ersten 8190 Zeichen des Textes sind für die Sortierung relevant (es sei denn, die &lt;a1&gt;Logical&lt;/a1&gt;-Option wird verwendet, dann liegt das Limit bei 4094).</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Only the first run of each module has an effect; subsequent runs are ignored, even if the first run has not yet completed.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T082904Z" creationid="Ragnar-F" creationdate="20270102T082904Z">
+        <seg>Nur die erste Ausführung jedes Moduls hat einen Effekt; nachfolgende Ausführungen werden ignoriert, selbst wenn die erste Ausführung noch nicht abgeschlossen ist.</seg>
       </tuv>
     </tu>
     <tu>
@@ -173617,6 +173865,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230622T115554Z" creationid="Ragnar-F" creationdate="20140310T141153Z">
         <seg>Andernfalls das Menü öffnen.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Otherwise, each module's body runs in an independent thread which does not count toward the &lt;a1&gt;#MaxThreads&lt;/a1&gt; limit.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T090940Z" creationid="Ragnar-F" creationdate="20270102T090940Z">
+        <seg>Andernfalls wird der Körper jedes Moduls in einem eigenständigen Thread ausgeführt, der nicht auf das &lt;a1&gt;#MaxThreads&lt;/a1&gt;-Limit angerechnet wird.</seg>
       </tuv>
     </tu>
     <tu>
@@ -176737,6 +176993,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230328T142031Z" creationid="Ragnar-F" creationdate="20140316T131804Z">
         <seg>Die Priorität kann mit runden Klammern überschrieben werden. Zum Beispiel:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Parse Order &lt;s0&gt;[v2.1-alpha.41+]&lt;/s0&gt;</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T075245Z" creationid="Ragnar-F" creationdate="20270102T075245Z">
+        <seg>Reihenfolge beim Parsen &lt;s0&gt;[v2.1-alpha.41+]&lt;/s0&gt;</seg>
       </tuv>
     </tu>
     <tu>
@@ -196189,6 +196453,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Similarly, a function can be retrieved with a &lt;e2&gt;NoRun&lt;/e2&gt; import and can be called directly or indirectly without running the module.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T090603Z" creationid="Ragnar-F" creationdate="20270102T090603Z">
+        <seg>Ebenso kann eine Funktion mit einem &lt;e2&gt;NoRun&lt;/e2&gt;-Import abgerufen und direkt oder indirekt ohne Ausführung des Moduls aufgerufen werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Similarly, a line that ends with an expression operator is automatically merged with the line below it.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20231120T201947Z" creationid="Ragnar-F" creationdate="20210522T103748Z">
@@ -211109,6 +211381,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The body of each module is executed at program startup, by the &lt;a1&gt;auto-execute thread&lt;/a1&gt;.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T093502Z" creationid="Ragnar-F" creationdate="20270102T093502Z">
+        <seg>Sobald das Programm gestartet wird, wird der Körper jedes Moduls vom &lt;a1&gt;Auto-Execute-Thread&lt;/a1&gt; ausgeführt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The bold &lt;s0&gt;0&lt;/s0&gt; above is the zero-based part number.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230816T144912Z" creationid="Ragnar-F" creationdate="20140311T153710Z">
@@ -212425,6 +212705,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260912T192801Z" creationid="Ragnar-F" creationdate="20260912T192801Z">
         <seg>Der Modus der Standard-DPI-Sensitivität kann mit den Elementen "dpiAware" und "dpiAwareness" im Manifest des kompilierten Skripts (eine eingebettete XML-Ressource) gesetzt werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The default behavior can be overridden by specifying one of the following options after the module name in the #Module or #Import directive:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T084356Z" creationid="Ragnar-F" creationdate="20270102T084356Z">
+        <seg>Das Standardverhalten kann überschrieben werden, indem eine der folgenden Optionen nach dem Modulnamen in der #Module- oder #Import-Direktive angegeben wird:</seg>
       </tuv>
     </tu>
     <tu>
@@ -216733,6 +217021,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>The module's own body.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T082136Z" creationid="Ragnar-F" creationdate="20270102T082136Z">
+        <seg>Der Körper des Moduls.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>The most common activity of a macro is to send &lt;a0&gt;simulated keystrokes&lt;/a0&gt; and &lt;a1&gt;mouse clicks&lt;/a1&gt; to one or more windows.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230803T112255Z" creationid="Ragnar-F" creationdate="20140310T235850Z">
@@ -218665,6 +218961,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20210522T075222Z" creationid="Ragnar-F" creationdate="20210522T075222Z">
         <seg>Das Programm kann automatisch Skriptcode aus den folgenden Ressourcen laden, wenn diese in der Datei vorhanden sind:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>The program starts by executing the AHK and __Main modules.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T081655Z" creationid="Ragnar-F" creationdate="20270102T081655Z">
+        <seg>Das Programm beginnt mit der Ausführung der Module AHK und __Main.</seg>
       </tuv>
     </tu>
     <tu>
@@ -226077,6 +226381,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>This can happen even though the default behavior is to run the module before the current module's body, for at least these reasons:</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T083611Z" creationid="Ragnar-F" creationdate="20270102T083611Z">
+        <seg>Dies kann trotz des Standardverhaltens, das Modul vor dem Körper des aktuellen Moduls auszuführen, aus mindestens folgenden Gründen geschehen:</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>This can happen when a function does not directly generate an exception but yields something inappropriate, such as a bad pointer or a string that is not terminated.</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230409T110640Z" creationid="Ragnar-F" creationdate="20140301T023758Z">
@@ -229121,6 +229433,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20230720T082530Z" creationid="Ragnar-F" creationdate="20140307T195113Z">
         <seg>indem mehrfache automatische Größenanpassungen vermieden werden, wenn die endgültige Länge der Zeichenkette bereits bekannt ist.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This is because once a module starts executing its imports, neither its remaining imports nor the module's own body can be considered for execution by a nested import.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T090042Z" creationid="Ragnar-F" creationdate="20270102T090042Z">
+        <seg>Denn sobald ein Modul mit der Ausführung seiner Importe beginnt, können weder die verbleibenden Importe noch der Körper des Moduls selbst in Betracht gezogen werden, von einem verschachtelten Import ausgeführt zu werden.</seg>
       </tuv>
     </tu>
     <tu>
@@ -232537,6 +232857,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260921T072251Z" creationid="Ragnar-F" creationdate="20260921T072251Z">
         <seg>Dies bietet eine verkürzte Möglichkeit, eine Variable, eine Eigenschaft oder ein Array-/Map-Element nur zu initialisieren, wenn noch kein Wert gesetzt wurde.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>This provides another reason to avoid relying on the order in which separate module groups are loaded.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T081435Z" creationid="Ragnar-F" creationdate="20270102T081355Z">
+        <seg>Dies ist ein weiterer Grund, sich nicht auf die Ladereihenfolge einzelner Modulgruppen zu verlassen.</seg>
       </tuv>
     </tu>
     <tu>
@@ -249725,6 +250053,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>When multiple modules are imported from file and each of those files imports other files, the ordering of the second set of groups relative to the first set is unspecified.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T080842Z" creationid="Ragnar-F" creationdate="20270102T080842Z">
+        <seg>Wenn mehrere Module aus Dateien importiert werden und jede dieser Dateien wiederum andere Dateien importiert, ist die Reihenfolge der zweiten Serie von Gruppen im Verhältnis zur ersten Serie unbestimmt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>When non-null, the high-level value of the property is an instance of the target class (either a &lt;a0&gt;boxed pointer&lt;/a0&gt; or a &lt;a1&gt;boxed struct&lt;/a1&gt;).</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261012T090341Z" creationid="Ragnar-F" creationdate="20260919T163602Z">
@@ -250513,6 +250849,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20260216T083845Z" creationid="Ragnar-F" creationdate="20260216T083845Z">
         <seg>Wenn das Fenster zum ersten Mal angezeigt wird, bekommt das erste eingabefähige Steuerelement mit aktiviertem Tabstop-Style (den die meisten standardmäßig haben) den Tastaturfokus, es sei denn, dieses Steuerelement ist eine &lt;a2&gt;Schaltfläche&lt;/a2&gt; und es existiert eine Standardschaltfläche, dann wird stattdessen die Standardschaltfläche fokussiert.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>When there is an import cycle (where two or more modules should run before each other), the first module considered for execution is generally the last module to execute its body.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T092926Z" creationid="Ragnar-F" creationdate="20270102T085732Z">
+        <seg>Im Falle eines Importzyklus (bei dem zwei oder mehr Module gegenseitig voreinander ausgeführt werden sollen) ist das erste Modul, das für die Ausführung in Betracht gezogen wird, in der Regel das Modul, dessen Körper als letztes ausgeführt wird.</seg>
       </tuv>
     </tu>
     <tu>
@@ -254229,6 +254573,14 @@
     </tu>
     <tu>
       <tuv lang="en">
+        <seg>Within a group, imported modules are resolved in the same order that the #Import directives are read from file.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T080236Z" creationid="Ragnar-F" creationdate="20270102T080236Z">
+        <seg>Innerhalb einer Gruppe werden importierte Module in derselben Reihenfolge aufgelöst, in der die #Import-Direktiven aus der Datei gelesen werden.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
         <seg>Within a regular expression, special characters such as tab and newline can be escaped with either an accent (`) or a backslash (\).</seg>
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20200908T093124Z" creationid="Ragnar-F" creationdate="20140306T233605Z">
@@ -254313,6 +254665,14 @@
       </tuv>
       <tuv lang="de" changeid="Ragnar-F" changedate="20261011T091816Z" creationid="Ragnar-F" creationdate="20261011T091816Z">
         <seg>Das Programm sucht in jedem Verzeichnis nach einer exakten Übereinstimmung, bevor es die Dateiendung anhängt.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <tuv lang="en">
+        <seg>Within each of these groups, modules are ordered according to the &lt;a0&gt;parse order&lt;/a0&gt; of the #Import or #Module directives.</seg>
+      </tuv>
+      <tuv lang="de" changeid="Ragnar-F" changedate="20270102T082646Z" creationid="Ragnar-F" creationdate="20270102T082646Z">
+        <seg>Innerhalb jeder dieser Gruppen werden die Module gemäß der &lt;a0&gt;Reihenfolge beim Parsen&lt;/a0&gt; von #Import- oder #Module-Direktiven sortiert.</seg>
       </tuv>
     </tu>
     <tu>
